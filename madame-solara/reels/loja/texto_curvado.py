@@ -2,8 +2,8 @@
 inchado no meio, como no modelo (colunas do centro esticadas na vertical, bordas encolhidas),
 e vai para a parte de cima do quadro, junto com o logo embaixo.
 
-Uso: python texto_curvado.py <cor>   (precisa de node/playwright para o bloco de texto)
-Gera assets/camada-curvado-<cor>.png (1080x1920).
+Uso: python texto_curvado.py <cor> [fonte]   (precisa de node/playwright para o bloco de texto)
+Gera assets/camada-curvado-<cor>.png, ou -<fonte>-<cor>.png com fonte (1080x1920).
 """
 import subprocess
 import sys
@@ -12,13 +12,15 @@ import numpy as np
 from PIL import Image
 
 cor = sys.argv[1]
-bruto = f"/tmp/texto-curvado-{cor}.png"
+fonte = sys.argv[2] if len(sys.argv) > 2 else ""
+nome = f"{fonte}-{cor}" if fonte else cor
+bruto = f"/tmp/texto-curvado-{nome}.png"
 js = f"""
 const {{ chromium }} = require('playwright');
 (async () => {{
   const b = await chromium.launch();
   const p = await b.newPage({{ viewport: {{ width: 1080, height: 1000 }}, deviceScaleFactor: 2 }});
-  await p.goto('file://' + {repr(__file__.rsplit('/', 1)[0] + '/texto-curvado.html')} + '?cor={cor}');
+  await p.goto('file://' + {repr(__file__.rsplit('/', 1)[0] + '/texto-curvado.html')} + '?cor={cor}&fonte={fonte}');
   await p.waitForSelector('body[data-pronto="1"]');
   await p.screenshot({{ path: '{bruto}', omitBackground: true }});
   await b.close();
@@ -45,5 +47,5 @@ caixa = curvo.getbbox()
 alvo_centro = 520                          # centro do texto no alto do quadro (área segura do Reels)
 camada.alpha_composite(curvo, (0, alvo_centro - (caixa[1] + caixa[3]) // 2))
 camada.alpha_composite(Image.open("assets/camada-logo.png").convert("RGBA"))
-camada.save(f"assets/camada-curvado-{cor}.png")
-print(cor, "texto de", alvo_centro - (caixa[3] - caixa[1]) // 2, "a", alvo_centro + (caixa[3] - caixa[1]) // 2)
+camada.save(f"assets/camada-curvado-{nome}.png")
+print(nome, "texto de", alvo_centro - (caixa[3] - caixa[1]) // 2, "a", alvo_centro + (caixa[3] - caixa[1]) // 2)

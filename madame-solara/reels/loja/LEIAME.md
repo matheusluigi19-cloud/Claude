@@ -21,12 +21,17 @@ Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html
 
 ## Biquínis por R$ 76,00 (IMG_5110)
 
-Logo embaixo, igual aos outros, e a frase "biquínis por apenas R$76,00" no alto, no estilo do
-"texto curvado" que a cliente mandou de referência: Instrument Serif (serifa estreita), "biquínis"
-em itálico, as duas linhas no mesmo tamanho e o bloco inchado no meio. O bloco é desenhado por
-`texto-curvado.html` e curvado por `texto_curvado.py <cor>`, que gera
-`assets/camada-curvado-<cor>.png` (texto e logo juntos). Três cores:
-`renders/madame-solara-biquinis-76-azul.mp4`, `-branco.mp4` e `-dourado.mp4`.
+`renders/madame-solara-biquinis-so-logo.mp4`: só o logo, igual aos outros.
+
+A frase "biquínis por apenas R$76,00" no alto, no estilo do "texto curvado" que a cliente mandou
+de referência: duas linhas no mesmo tamanho, "biquínis" em itálico (quando a fonte tem) e o bloco
+inchado no meio. A primeira versão em Instrument Serif (azul, branco e dourado) foi recusada.
+Agora há quatro fontes, em dourado: DM Serif Display, Fraunces, Gloock e Abril Fatface,
+em `renders/madame-solara-biquinis-76-fonte-N-<fonte>.mp4`, com a comparação em
+`renders/biquinis-76-opcoes-de-fonte.jpg`.
+
+O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte]`, que
+gera `assets/camada-curvado-<fonte>-<cor>.png` (texto e logo juntos).
 
 ## Triconjunto (IMG_5114)
 
