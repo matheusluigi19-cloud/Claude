@@ -17,10 +17,14 @@ Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html
 
 ## Triconjunto (IMG_5114)
 
-O mesmo logo, mais a frase "Triconjunto disponível no marrom e off white": "Triconjunto" em
-Imperial Script e a linha de baixo em Italiana (com contorno da mesma cor, para engrossar o
-traço), logo acima do logo. Três versões de cor da frase, para a cliente escolher:
-`renders/madame-solara-triconjunto-azul.mp4`, `-dourado.mp4` e `-branco.mp4`.
+O mesmo logo, mais a frase "Triconjunto disponível no marrom e off white", em dourado claro, logo
+acima do logo. A primeira versão (Imperial Script + Italiana, em azul, dourado e branco) foi
+recusada pela fonte. Agora há quatro opções de fonte, a mesma fonte nas duas linhas:
 
-Para refazer: `node exportar-triconjunto.js <cor> assets/camada-triconjunto-<cor>.png` e
-`./montar.sh original.mov renders/saida.mp4 assets/camada-triconjunto-<cor>.png`.
+1. DM Serif Display  2. Cinzel (maiúsculas)  3. Marcellus  4. Cormorant Garamond negrito
+
+`renders/madame-solara-triconjunto-fonte-N-<fonte>.mp4`, e uma comparação lado a lado em
+`renders/triconjunto-opcoes-de-fonte.jpg`.
+
+Para refazer: `node exportar-triconjunto.js <cor> assets/camada-triconjunto-<fonte>.png - <fonte>`
+e `./montar.sh original.mov renders/saida.mp4 assets/camada-triconjunto-<fonte>.png`.
