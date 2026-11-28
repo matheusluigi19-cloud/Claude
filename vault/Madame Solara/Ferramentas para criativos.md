@@ -38,7 +38,7 @@ Pesquisa feita para montar a estrutura de criação de posts e anúncios do Inst
 - A skill `product-imagery` separa o que preserva os pixels da peça (recorte, troca de fundo, upscale) do que regenera a peça (cena nova). Para biquíni com estampa isso importa muito.
 - Exige plano pago; as skills mostram o custo em créditos antes de gastar.
 
-### Higgsfield — alternativa forte para vídeo
+### Higgsfield, alternativa forte para vídeo
 - Conector: `https://mcp.higgsfield.ai/mcp`. No Claude Code: `claude mcp add higgsfield https://mcp.higgsfield.ai/mcp`.
 - Modelos de vídeo Seedance, Kling, Veo, Hailuo. Gera em créditos; exige assinatura paga.
 - Escolher um dos dois para não pagar duas assinaturas. Magnific cobre imagem e vídeo; Higgsfield é mais forte só em vídeo.
