@@ -51,3 +51,7 @@ camada com `exportar-triconjunto.js`, caso a frase volte.
 (nome azul, sol dourado), 250 px de largura, embaixo à direita, dentro de um único ladrilho branco do piso (sem passar por cima das juntas nem do tripé),
 no tamanho original da foto (1448x2576). A cliente pediu o logo azul e no canto; a primeira versão
 usava o logo branco dos vídeos, centralizado.
+
+`fotos/madame-solara-biquini-azul.png`: biquíni azul no cabide (IMG_4246) com o logo colorido
+(nome azul, sol dourado) centralizado embaixo, na faixa de parede livre abaixo do cabide, no
+tamanho original da foto (1450x2576).
