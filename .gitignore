@@ -1,2 +1,8 @@
 madame-solara/*.zip
 __pycache__/
+
+# Obsidian: estado local de cada computador
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/

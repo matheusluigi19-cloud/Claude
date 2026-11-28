@@ -1,0 +1,11 @@
+{
+  "commitMessage": "Atualiza notas do vault: {{date}}",
+  "autoCommitMessage": "Atualiza notas do vault: {{date}}",
+  "autoSaveInterval": 10,
+  "autoPullInterval": 10,
+  "autoPullOnBoot": true,
+  "pullBeforePush": true,
+  "syncMethod": "merge",
+  "disablePopupsForNoChanges": true,
+  "showStatusBar": true
+}

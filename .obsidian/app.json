@@ -1,0 +1,17 @@
+{
+  "newFileLocation": "folder",
+  "newFileFolderPath": "vault",
+  "attachmentFolderPath": "vault/anexos",
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    ".claude/",
+    ".impeccable/",
+    "camisa/modelos/",
+    "madame-solara/identidade-visual/paginas/",
+    "madame-solara/identidade-visual/fotos-originais/",
+    "madame-solara/site/",
+    "madame-solara/destaques/",
+    "madame-solara/etiquetas/",
+    "madame-solara/cartao-agradecimento/"
+  ]
+}
