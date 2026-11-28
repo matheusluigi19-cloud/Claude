@@ -31,7 +31,7 @@ Noto Serif Display, Bodoni Moda, Cormorant Garamond e Instrument Serif engrossad
 A cliente recusou a curva: agora o texto é reto, em dourado, em quatro fontes novas: Libre
 Baskerville, Prata, Tenor Sans e Josefin Sans, em
 `renders/madame-solara-biquinis-76-reto-N-<fonte>.mp4`, com a comparação em
-`renders/biquinis-76-opcoes-texto-reto.jpg`.
+`renders/biquinis-76-fontes-e-cores.jpg`, que também mostra cada fonte em branco e nas cores exatas do logo (azul #5598b3 do nome e dourado #d2a84a do sol).
 
 O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte] [reto]`, que
 gera `assets/camada-curvado-<fonte>-<cor>[-reto].png` (texto e logo juntos).
