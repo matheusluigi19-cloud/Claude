@@ -58,4 +58,4 @@ tamanho original da foto (1450x2576).
 
 `fotos/madame-solara-trio-gold.png` (IMG_4250) e `fotos/madame-solara-preto-gold.png` (IMG_4251):
 logo todo branco (`logo-vertical-branco.png` da identidade visual), com sombra suave, centralizado
-embaixo, no tamanho original das fotos (1450x2576).
+no alto, sobre a parede, no tamanho original das fotos (1450x2576).
