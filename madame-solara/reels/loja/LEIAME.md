@@ -15,6 +15,10 @@ cliente pediu embaixo; pode ficar perto da legenda quando ela for longa.
 Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html`) e depois
 `./montar.sh original.mov renders/saida.mp4`.
 
+## IMG_5134
+
+`renders/madame-solara-loja-4.mp4`: só o logo, igual aos outros (`./montar.sh original.mov renders/madame-solara-loja-4.mp4`).
+
 ## Triconjunto (IMG_5114)
 
 `renders/madame-solara-triconjunto.mp4`: só o logo, como nos outros três vídeos da loja
