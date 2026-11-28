@@ -26,14 +26,15 @@ Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html
 A frase "biquínis por apenas R$76,00" no alto, no estilo do "texto curvado" que a cliente mandou
 de referência: duas linhas no mesmo tamanho, "biquínis" em itálico (quando a fonte tem) e o bloco
 inchado no meio. A primeira versão em Instrument Serif (azul, branco e dourado) foi recusada.
-Depois DM Serif Display, Fraunces, Gloock e Abril Fatface, recusadas por serem arredondadas.
-Agora há quatro fontes de serifa reta, como na referência, em dourado: Noto Serif Display
-condensada, Bodoni Moda, Cormorant Garamond e Instrument Serif engrossada, em
-`renders/madame-solara-biquinis-76-fonte-N-<fonte>.mp4`, com a comparação em
-`renders/biquinis-76-opcoes-de-fonte.jpg`.
+Depois DM Serif Display, Fraunces, Gloock e Abril Fatface (recusadas por serem arredondadas) e
+Noto Serif Display, Bodoni Moda, Cormorant Garamond e Instrument Serif engrossada, todas curvadas.
+A cliente recusou a curva: agora o texto é reto, em dourado, em quatro fontes novas: Libre
+Baskerville, Prata, Tenor Sans e Josefin Sans, em
+`renders/madame-solara-biquinis-76-reto-N-<fonte>.mp4`, com a comparação em
+`renders/biquinis-76-opcoes-texto-reto.jpg`.
 
-O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte]`, que
-gera `assets/camada-curvado-<fonte>-<cor>.png` (texto e logo juntos).
+O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte] [reto]`, que
+gera `assets/camada-curvado-<fonte>-<cor>[-reto].png` (texto e logo juntos).
 
 ## Triconjunto (IMG_5114)
 

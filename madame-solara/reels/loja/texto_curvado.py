@@ -2,7 +2,7 @@
 inchado no meio, como no modelo (colunas do centro esticadas na vertical, bordas encolhidas),
 e vai para a parte de cima do quadro, junto com o logo embaixo.
 
-Uso: python texto_curvado.py <cor> [fonte]   (precisa de node/playwright para o bloco de texto)
+Uso: python texto_curvado.py <cor> [fonte] [reto]   (precisa de node/playwright para o bloco de texto)
 Gera assets/camada-curvado-<cor>.png, ou -<fonte>-<cor>.png com fonte (1080x1920).
 """
 import subprocess
@@ -13,7 +13,8 @@ from PIL import Image
 
 cor = sys.argv[1]
 fonte = sys.argv[2] if len(sys.argv) > 2 else ""
-nome = f"{fonte}-{cor}" if fonte else cor
+reto = len(sys.argv) > 3 and sys.argv[3] == "reto"
+nome = (f"{fonte}-{cor}" if fonte else cor) + ("-reto" if reto else "")
 bruto = f"/tmp/texto-curvado-{nome}.png"
 js = f"""
 const {{ chromium }} = require('playwright');
@@ -31,7 +32,7 @@ subprocess.run(["node", "-e", js], check=True)
 im = np.asarray(Image.open(bruto).convert("RGBA")).astype(np.float32)
 H, W = im.shape[:2]
 cx, cy = W / 2, H / 2
-K = 0.42                                   # quanto o centro estica em relação às bordas
+K = 0.0 if reto else 0.42                                   # quanto o centro estica em relação às bordas
 ys, xs = np.mgrid[0:H, 0:W].astype(np.float32)
 dx = np.clip((xs - cx) / (0.5 * 800 * 2 * 1.06), -1, 1)
 s = 1 + K * (1 - dx ** 2)                  # escala vertical de cada coluna

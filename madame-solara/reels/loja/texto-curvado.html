@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!-- Bloco de texto no estilo "texto curvado": serifa estreita, linhas justificadas na mesma largura,
-     uma palavra em itálico. A curvatura é aplicada depois, em texto_curvado.py. ?cor=azul|branco|dourado  &fonte=noto|bodoni|cormorant|instrument (antes: dm|fraunces|gloock|abril) (sem fonte: Instrument Serif) -->
+     uma palavra em itálico. A curvatura é aplicada depois, em texto_curvado.py (ou não, com "reto"). ?cor=azul|branco|dourado  &fonte=baskerville|prata|tenor|josefin (antes: noto|bodoni|cormorant|instrument, dm|fraunces|gloock|abril) (sem fonte: Instrument Serif) -->
 <style>
   @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); }
   @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/instrument-serif-latin-400-italic.woff2") format("woff2"); font-style: italic; }
@@ -19,6 +19,12 @@
   @font-face { font-family: "Bodoni Moda"; src: url("assets/fonts/bodoni-moda-latin-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
   @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
   @font-face { font-family: "Cormorant Garamond"; src: url("assets/fonts/cormorant-garamond-latin-700-italic.woff2") format("woff2"); font-weight: 700; font-style: italic; }
+  @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/libre-baskerville-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Libre Baskerville"; src: url("assets/fonts/libre-baskerville-latin-400-italic.woff2") format("woff2"); font-style: italic; }
+  @font-face { font-family: "Prata"; src: url("assets/fonts/prata-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Tenor Sans"; src: url("assets/fonts/tenor-sans-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Josefin Sans"; src: url("assets/fonts/josefin-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Josefin Sans"; src: url("assets/fonts/josefin-sans-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1080px; height: 1000px; background: transparent; overflow: hidden; }
   #bloco { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 800px; }
@@ -34,6 +40,12 @@
   .f-bodoni .l { font-family: "Bodoni Moda", serif; font-weight: 700; letter-spacing: 0; }
   .f-cormorant .l { font-family: "Cormorant Garamond", serif; font-weight: 700; letter-spacing: 0; }
   .f-instrument .l { -webkit-text-stroke: 1.6px currentColor; }
+  /* Texto reto: fontes da última rodada. */
+  .f-baskerville .l { font-family: "Libre Baskerville", serif; font-weight: 700; letter-spacing: 0; }
+  .f-baskerville .i { font-weight: 400; }
+  .f-prata .l { font-family: "Prata", serif; letter-spacing: 0; } .f-prata .i { font-style: normal; }
+  .f-tenor .l { font-family: "Tenor Sans", sans-serif; letter-spacing: 0.01em; -webkit-text-stroke: 0.8px currentColor; } .f-tenor .i { font-style: normal; }
+  .f-josefin .l { font-family: "Josefin Sans", sans-serif; font-weight: 600; letter-spacing: 0.01em; }
   .f-abril .l { font-family: "Abril Fatface", serif; letter-spacing: 0; } .f-abril .i { font-style: normal; }
   .branco  { color: #fffdf7; }
   .dourado { color: #f5e6a6; }
