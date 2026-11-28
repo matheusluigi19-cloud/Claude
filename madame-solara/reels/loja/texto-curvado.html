@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<!-- Bloco de texto no estilo "texto curvado": serifa estreita, linhas justificadas na mesma largura,
+     uma palavra em itálico. A curvatura é aplicada depois, em texto_curvado.py. ?cor=azul|branco|dourado -->
+<style>
+  @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); }
+  @font-face { font-family: "Instrument Serif"; src: url("assets/fonts/instrument-serif-latin-400-italic.woff2") format("woff2"); font-style: italic; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1000px; background: transparent; overflow: hidden; }
+  #bloco { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 800px; }
+  .l { display: block; white-space: nowrap; font-family: "Instrument Serif", serif; line-height: 0.9; text-align: center;
+       letter-spacing: -0.01em; text-shadow: 0 2px 4px rgba(10, 20, 30, 0.55), 0 0 20px rgba(10, 20, 30, 0.4); }
+  .i { font-style: italic; }
+  .branco  { color: #fffdf7; }
+  .dourado { color: #f5e6a6; }
+  .azul    { color: #8fcbe6; }
+</style>
+</head>
+<body>
+  <div id="bloco">
+    <span class="l"><span class="i">biquínis</span> por</span>
+    <span class="l">apenas R$76,00</span>
+  </div>
+<script>
+  document.getElementById("bloco").className = new URLSearchParams(location.search).get("cor") || "branco";
+  // todas as linhas no mesmo tamanho; a mais larga ocupa a largura do bloco
+  document.fonts.ready.then(() => {
+    const ls = [...document.querySelectorAll(".l")];
+    ls.forEach(l => { l.style.fontSize = "100px"; l.style.display = "inline-block"; });
+    const w = Math.max(...ls.map(l => l.getBoundingClientRect().width));
+    ls.forEach(l => { l.style.fontSize = (100 * 800 / w) + "px"; l.style.display = "block"; });
+    document.body.dataset.pronto = "1";
+  });
+</script>
+</body>
+</html>

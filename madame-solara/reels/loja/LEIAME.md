@@ -19,6 +19,15 @@ Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html
 
 `renders/madame-solara-loja-4.mp4`: só o logo, igual aos outros (`./montar.sh original.mov renders/madame-solara-loja-4.mp4`).
 
+## Biquínis por R$ 76,00 (IMG_5110)
+
+Logo embaixo, igual aos outros, e a frase "biquínis por apenas R$76,00" no alto, no estilo do
+"texto curvado" que a cliente mandou de referência: Instrument Serif (serifa estreita), "biquínis"
+em itálico, as duas linhas no mesmo tamanho e o bloco inchado no meio. O bloco é desenhado por
+`texto-curvado.html` e curvado por `texto_curvado.py <cor>`, que gera
+`assets/camada-curvado-<cor>.png` (texto e logo juntos). Três cores:
+`renders/madame-solara-biquinis-76-azul.mp4`, `-branco.mp4` e `-dourado.mp4`.
+
 ## Triconjunto (IMG_5114)
 
 `renders/madame-solara-triconjunto.mp4`: só o logo, como nos outros três vídeos da loja
