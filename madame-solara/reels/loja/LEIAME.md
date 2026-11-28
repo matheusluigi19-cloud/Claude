@@ -21,20 +21,19 @@ Para refazer: `node exportar-camadas.js` (se mudar o texto em `sobreposicao.html
 
 ## Biquínis por R$ 76,00 (IMG_5110)
 
-`renders/madame-solara-biquinis-so-logo.mp4`: só o logo, igual aos outros.
+`renders/madame-solara-biquinis-76.mp4`: versão escolhida. Frase "biquínis por apenas R$76,00!"
+em Josefin Sans negrito, branca, reta, 64 px, quebrando depois de "apenas", como o texto do
+próprio Instagram que a cliente mandou de modelo; logo embaixo, igual aos outros.
+`renders/madame-solara-biquinis-so-logo.mp4`: só o logo.
 
-A frase "biquínis por apenas R$76,00" no alto, no estilo do "texto curvado" que a cliente mandou
-de referência: duas linhas no mesmo tamanho, "biquínis" em itálico (quando a fonte tem) e o bloco
-inchado no meio. A primeira versão em Instrument Serif (azul, branco e dourado) foi recusada.
-Depois DM Serif Display, Fraunces, Gloock e Abril Fatface (recusadas por serem arredondadas) e
-Noto Serif Display, Bodoni Moda, Cormorant Garamond e Instrument Serif engrossada, todas curvadas.
-A cliente recusou a curva: agora o texto é reto, em dourado, em quatro fontes novas: Libre
-Baskerville, Prata, Tenor Sans e Josefin Sans, em
-`renders/madame-solara-biquinis-76-reto-N-<fonte>.mp4`, com a comparação em
-`renders/biquinis-76-fontes-e-cores.jpg`, que também mostra cada fonte em branco e nas cores exatas do logo (azul #5598b3 do nome e dourado #d2a84a do sol).
+Testes que saíram: texto curvado em Instrument Serif, DM Serif Display, Fraunces, Gloock, Abril
+Fatface, Noto Serif Display, Bodoni Moda, Cormorant Garamond; texto reto grande em Libre
+Baskerville, Prata, Tenor Sans e Josefin Sans, em branco e nas cores do logo
+(`renders/biquinis-76-fontes-e-cores.jpg`). A cliente escolheu a Josefin Sans branca, menor.
 
-O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte] [reto]`, que
-gera `assets/camada-curvado-<fonte>-<cor>[-reto].png` (texto e logo juntos).
+O bloco é desenhado por `texto-curvado.html` e curvado por `texto_curvado.py <cor> [fonte] [reto|ig]`, que
+gera `assets/camada-curvado-<fonte>-<cor>[-reto|-ig].png` (texto e logo juntos). A versão final é
+`python3 texto_curvado.py branco josefin ig`.
 
 ## Triconjunto (IMG_5114)
 

@@ -25,6 +25,7 @@
   @font-face { font-family: "Tenor Sans"; src: url("assets/fonts/tenor-sans-latin-400-normal.woff2") format("woff2"); }
   @font-face { font-family: "Josefin Sans"; src: url("assets/fonts/josefin-sans-latin-600-normal.woff2") format("woff2"); font-weight: 600; }
   @font-face { font-family: "Josefin Sans"; src: url("assets/fonts/josefin-sans-latin-600-italic.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+  @font-face { font-family: "Josefin Sans"; src: url("assets/fonts/josefin-sans-latin-700-normal.woff2") format("woff2"); font-weight: 700; }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1080px; height: 1000px; background: transparent; overflow: hidden; }
   #bloco { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 800px; }
@@ -46,6 +47,10 @@
   .f-prata .l { font-family: "Prata", serif; letter-spacing: 0; } .f-prata .i { font-style: normal; }
   .f-tenor .l { font-family: "Tenor Sans", sans-serif; letter-spacing: 0.01em; -webkit-text-stroke: 0.8px currentColor; } .f-tenor .i { font-style: normal; }
   .f-josefin .l { font-family: "Josefin Sans", sans-serif; font-weight: 600; letter-spacing: 0.01em; }
+  /* estilo=ig: como o texto do próprio Instagram que a cliente mandou de modelo; menor, sem itálico,
+     quebra depois de "apenas" e com exclamação. */
+  .ig .l { font-family: "Josefin Sans", sans-serif; font-weight: 700; font-size: 64px !important; line-height: 1.12;
+    letter-spacing: 0.005em; text-shadow: 0 1px 3px rgba(10, 20, 30, 0.55), 0 0 14px rgba(10, 20, 30, 0.35); }
   .f-abril .l { font-family: "Abril Fatface", serif; letter-spacing: 0; } .f-abril .i { font-style: normal; }
   .branco  { color: #fffdf7; }
   .dourado { color: #f5e6a6; }
@@ -64,8 +69,15 @@
   const q = new URLSearchParams(location.search);
   document.getElementById("bloco").className = q.get("cor") || "branco";
   if (q.get("fonte")) document.body.className = "f-" + q.get("fonte");
+  if (q.get("estilo") === "ig") {
+    document.body.className = "ig";
+    const ls = document.querySelectorAll(".l");
+    ls[0].textContent = "biquínis por apenas";
+    ls[1].textContent = "R$76,00!";
+  }
   // todas as linhas no mesmo tamanho; a mais larga ocupa a largura do bloco
   document.fonts.ready.then(() => {
+    if (document.body.className === "ig") { document.body.dataset.pronto = "1"; return; }
     const ls = [...document.querySelectorAll(".l")];
     ls.forEach(l => { l.style.fontSize = "100px"; l.style.display = "inline-block"; });
     const w = Math.max(...ls.map(l => l.getBoundingClientRect().width));

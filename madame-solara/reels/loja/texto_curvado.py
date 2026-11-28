@@ -2,7 +2,7 @@
 inchado no meio, como no modelo (colunas do centro esticadas na vertical, bordas encolhidas),
 e vai para a parte de cima do quadro, junto com o logo embaixo.
 
-Uso: python texto_curvado.py <cor> [fonte] [reto]   (precisa de node/playwright para o bloco de texto)
+Uso: python texto_curvado.py <cor> [fonte] [reto|ig]   (precisa de node/playwright para o bloco de texto)
 Gera assets/camada-curvado-<cor>.png, ou -<fonte>-<cor>.png com fonte (1080x1920).
 """
 import subprocess
@@ -13,15 +13,16 @@ from PIL import Image
 
 cor = sys.argv[1]
 fonte = sys.argv[2] if len(sys.argv) > 2 else ""
-reto = len(sys.argv) > 3 and sys.argv[3] == "reto"
-nome = (f"{fonte}-{cor}" if fonte else cor) + ("-reto" if reto else "")
+modo = sys.argv[3] if len(sys.argv) > 3 else ""
+reto = modo in ("reto", "ig")
+nome = (f"{fonte}-{cor}" if fonte else cor) + (f"-{modo}" if modo else "")
 bruto = f"/tmp/texto-curvado-{nome}.png"
 js = f"""
 const {{ chromium }} = require('playwright');
 (async () => {{
   const b = await chromium.launch();
   const p = await b.newPage({{ viewport: {{ width: 1080, height: 1000 }}, deviceScaleFactor: 2 }});
-  await p.goto('file://' + {repr(__file__.rsplit('/', 1)[0] + '/texto-curvado.html')} + '?cor={cor}&fonte={fonte}');
+  await p.goto('file://' + {repr(__file__.rsplit('/', 1)[0] + '/texto-curvado.html')} + '?cor={cor}&fonte={fonte}&estilo={modo}');
   await p.waitForSelector('body[data-pronto="1"]');
   await p.screenshot({{ path: '{bruto}', omitBackground: true }});
   await b.close();
