@@ -12,7 +12,7 @@ Nuvemshop (escolha do usuário). Plano ainda não definido. Nos planos de entrad
 
 ## Users
 
-Clientes da Madame Solara, marca de moda praia e resort que tem loja física e já vende pelo Instagram. O site passa a ser o canal online: a cliente chega pelo Instagram, vê a coleção, escolhe tamanho (P, M, G) e compra com carrinho e pagamento.
+Mulheres de todas as idades, de Salvador e região metropolitana. A Madame Solara é uma marca de moda praia e resort que tem loja física e já vende pelo Instagram. O site passa a ser o canal online: a cliente chega pelo Instagram, vê a coleção, escolhe tamanho (P, M, G) e compra com carrinho e pagamento.
 
 ## Product Purpose
 
@@ -20,14 +20,15 @@ Loja virtual com carrinho e pagamento para vender as peças da Madame Solara for
 
 ## Positioning
 
-Peças exclusivas e autorais, em produção própria, e uma linha resort (saídas, vestidos e peças de viagem) além de biquínis e maiôs.
+Loja nova em Salvador que revende biquínis, maiôs e uma linha resort (saídas, vestidos e peças de viagem). Produção própria é plano para o futuro; até lá, nada de "autoral", "produção própria" ou "exclusiva" nos textos.
 
 ## Capabilities and Constraints
 
 - Carrinho, pagamento, frete e estoque ficam com a Nuvemshop.
 - Tamanhos usados até agora: P, M e G (etiqueta da marca).
 - Contatos confirmados para peças impressas: Instagram @madamesolara_ e e-mail solaramadame@gmail.com. O telefone não entra nas peças.
-- Indefinidos: plano da Nuvemshop, catálogo, preços, frete, políticas de troca, endereço e horários.
+- Política: sem troca; reembolso se a peça tiver problema; frete a combinar.
+- Indefinidos: plano da Nuvemshop, catálogo, preços, valores de frete, endereço e horários.
 
 ## Brand Commitments
 
@@ -46,5 +47,5 @@ Peças exclusivas e autorais, em produção própria, e uma linha resort (saída
 
 1. A loja online tem que parecer a mesma marca da loja física e do Instagram.
 2. As peças são o centro: foto grande, informação de tamanho clara, compra sem atrito.
-3. Exclusividade se mostra com cuidado e calma, não com urgência ou desconto gritado.
+3. A marca se mostra com cuidado e calma, não com urgência ou desconto gritado.
 4. Tudo o que for aplicado na Nuvemshop tem que caber no que o plano escolhido permite.
