@@ -55,3 +55,7 @@ usava o logo branco dos vídeos, centralizado.
 `fotos/madame-solara-biquini-azul.png`: biquíni azul no cabide (IMG_4246) com o logo colorido
 (nome azul, sol dourado) centralizado embaixo, na faixa de parede livre abaixo do cabide, no
 tamanho original da foto (1450x2576).
+
+`fotos/madame-solara-trio-gold.png` (IMG_4250) e `fotos/madame-solara-preto-gold.png` (IMG_4251):
+logo todo branco (`logo-vertical-branco.png` da identidade visual), com sombra suave, centralizado
+embaixo, no tamanho original das fotos (1450x2576).
