@@ -24,3 +24,9 @@ A frase "Triconjunto disponível no marrom e off white" foi testada e saiu: prim
 Script + Italiana (azul, dourado e branco), depois em DM Serif Display, Cinzel, Marcellus e
 Cormorant Garamond. As opções continuam em `triconjunto.html` (`?cor=` e `?fonte=`), gerando a
 camada com `exportar-triconjunto.js`, caso a frase volte.
+
+## Fotos
+
+`fotos/madame-solara-saida-preta.png`: foto do provador (IMG_4225) com o mesmo logo, na mesma
+posição dos vídeos, no tamanho original da foto (1448x2576). A camada do logo em alta resolução
+sai de `node exportar-logo-foto.js assets/camada-logo-2x.png`.
