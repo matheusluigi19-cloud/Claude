@@ -28,6 +28,6 @@ camada com `exportar-triconjunto.js`, caso a frase volte.
 ## Fotos
 
 `fotos/madame-solara-saida-preta.png`: foto do provador (IMG_4225) com o logo colorido oficial
-(nome azul, sol dourado), 270 px de largura, no canto de baixo à direita, sobre o piso branco (sem encostar no pé do tripé),
+(nome azul, sol dourado), 250 px de largura, embaixo à direita, dentro de um único ladrilho branco do piso (sem passar por cima das juntas nem do tripé),
 no tamanho original da foto (1448x2576). A cliente pediu o logo azul e no canto; a primeira versão
 usava o logo branco dos vídeos, centralizado.
