@@ -314,12 +314,12 @@
 <use href="#sol" x="697.5" y="1826.0" width="150" height="75" opacity="0.9"/>
 <use href="#sol" x="930.0" y="1826.0" width="150" height="75" opacity="0.9"/>
 <use href="#logo" x="415.0" y="300" width="250" height="223.9"/>
-<text x="540.0" y="674" text-anchor="middle" font-family="Outfit" font-size="30" letter-spacing="12" fill="#5598B3">HOJE A LOJA ESTÁ</text>
-<text x="540.0" y="864" text-anchor="middle" font-family="Italiana" font-size="190" letter-spacing="14" fill="url(#ouro)">ABERTA</text>
+<text x="540.0" y="674" text-anchor="middle" font-family="Outfit" font-size="30" letter-spacing="8" fill="#5598B3">hoje a loja está</text>
+<text x="540.0" y="864" text-anchor="middle" font-family="Italiana" font-size="210" letter-spacing="10" fill="url(#ouro)">aberta</text>
 <path d="M540.0,923.9382239382239 Q541.8,932.138223938224 550.0,933.9382239382239 Q541.8,935.7382239382239 540.0,943.9382239382239 Q538.2,935.7382239382239 530.0,933.9382239382239 Q538.2,932.138223938224 540.0,923.9382239382239 Z" fill="#8A6420"/>
 <line x1="370.0" y1="933.9382239382239" x2="512.0" y2="933.9382239382239" stroke="#8A6420" stroke-width="1" opacity="0.6"/>
 <line x1="568.0" y1="933.9382239382239" x2="710.0" y2="933.9382239382239" stroke="#8A6420" stroke-width="1" opacity="0.6"/>
-<text x="540.0" y="1064" text-anchor="middle" font-family="Italiana" font-size="104" letter-spacing="6" fill="#5E3416">ATÉ 12:00</text>
-<text x="540.0" y="1174" text-anchor="middle" font-family="Outfit" font-size="32" fill="#5E3416">Dentro da loja Madame Dress</text>
-<text x="540.0" y="1715" text-anchor="middle" font-family="Italiana" font-size="50" letter-spacing="4" fill="url(#ouro)">VOCÊ É O SEU PADRÃO!</text>
+<text x="540.0" y="1064" text-anchor="middle" font-family="Italiana" font-size="104" letter-spacing="6" fill="#5E3416">até 12:00</text>
+<text x="540.0" y="1174" text-anchor="middle" font-family="Outfit" font-size="32" fill="#5E3416">dentro da loja Madame Dress</text>
+<text x="540.0" y="1715" text-anchor="middle" font-family="Italiana" font-size="50" letter-spacing="4" fill="url(#ouro)">você é o seu padrão!</text>
 </svg>
