@@ -14,6 +14,8 @@ Vault do projeto Madame Solara. A pasta inteira do repositório é o vault: as n
 ## Criativos
 - [[Ferramentas para criativos]]: pesquisa de skills, conectores e tendências.
 - [[Skills instaladas]]: o que está no projeto e quando usar cada uma.
+- [[Guia de fotos das peças]]: como fotografar cada peça com o celular e para onde vai cada foto.
+- [[Plano de lançamento do Instagram]]: perfil, primeiros posts com legenda pronta e ritmo semanal.
 
 ## Sincronização
 O plugin Git (já configurado) puxa as novidades ao abrir o Obsidian e a cada 10 minutos, e envia o que você escrever a cada 10 minutos. Tudo vai para o GitHub, então o que o Claude salva na nuvem chega aqui e o que você escreve aqui chega no Claude.

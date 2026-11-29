@@ -6,7 +6,7 @@ tags: [fotos, pecas, instagram, loja]
 
 # Guia de fotos das peças
 
-Passo a passo para fotografar as peças com o celular. Cada foto já tem destino: loja na Nuvemshop, feed, Stories ou Reels. Depois de prontas, elas também servem de base para o Magnific (troca de fundo, cena nova), então foto limpa agora economiza crédito depois. Contexto da marca: [[product-marketing]]. Onde as fotos entram: [[Plano de lançamento do Instagram]].
+Passo a passo para fotografar as peças com o celular. Cada foto já tem destino: loja na Nuvemshop, feed, Stories ou Reels. Depois de prontas, elas também servem de base para o Magnific (troca de fundo, cena nova), então foto limpa agora economiza crédito depois. Contexto da marca: `.agents/product-marketing.md` (pasta oculta, não aparece no Obsidian). Onde as fotos entram: [[Plano de lançamento do Instagram]].
 
 ## Antes de começar
 
