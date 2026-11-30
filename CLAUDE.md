@@ -38,11 +38,14 @@ Quem mantém estas notas é o Claude, por conta própria, sem esperar pedido. A 
 
 - **`vault/Madame Solara/Pendências da Solara.md`**: lista **única** de tudo o que falta (fotos que ela vai mandar, preços ou medidas a confirmar, peças de uma campanha ainda não feitas, ideias guardadas para depois). Não crie listas de pendência em outras notas; o plano de uma campanha aponta para cá. Leia antes de começar um pedido; ao terminar, risque o que foi feito e acrescente o que sobrou. Se ela perguntar "o que falta?", responda por esta nota.
 - **`vault/Madame Solara/Gosto da Stephanie.md`**: o que ela aprovou, recusou e pediu para mudar, com a data e a peça ("2026-12-02, story de horário: escolheu o fundo creme; achou o título grande demais"). Também as exceções que ela autorizou às regras da marca. Leia antes de criar as opções de uma peça nova, para acertar de primeira; atualize depois de cada aprovação ou recusa. Quando um gosto se repetir três vezes, pergunte a ela, em uma frase, se pode virar regra; se ela disser que sim, escreva no lugar certo (este arquivo, o `DESIGN.md` ou a skill da peça).
+- **`vault/Madame Solara/Peças feitas.md`**: catálogo de tudo o que já foi gerado. Toda peça final entra aqui **na hora da entrega**: data, o que é (com as palavras que alguém usaria para pedir de novo), onde estão os arquivos e a legenda. **Quando pedirem algo que já foi feito** ("me manda o story do horário", "cadê o carrossel?"), procure aqui (e, se não achar, em `criativos/` e `madame-solara/`) e entregue o arquivo, sem refazer. Só refaça se pedirem uma mudança.
 - Nunca guarde nas notas senha, dado de cliente ou conversa de DM com nome de cliente.
 
 ## Qual skill usar (sempre, antes de começar)
 
 **Regra:** todo pedido de peça, texto ou ideia para a marca começa abrindo a skill certa (ferramenta Skill), **antes** de perguntar, escrever ou desenhar qualquer coisa. Vale também para pedido pequeno ("muda o texto desse story", "faz uma legendinha"): é a skill que traz as regras, os modelos e a conferência final. **Na dúvida entre usar ou não, use.** Não diga à Stephanie qual skill está usando; só faça.
+
+**Conversa chefe:** quando disserem "chefe", "modo chefe" ou pedirem para delegar, use a skill `chefe`. Ela abre uma conversa de etapa por peça e entrega só o resultado. Se esta conversa foi aberta pela chefe (o pedido diz "Você é uma conversa de etapa"), siga o pedido dela: pare a cada prévia ou pergunta, grave o `relatorio.md` e não espere resposta na mesma vez.
 
 Skill nova para a marca: escreva na descrição as frases que a Stephanie costuma dizer para aquele pedido, para ela ser achada sem ninguém digitar o nome.
 
@@ -101,7 +104,7 @@ A lista completa, com o que cada uma faz, está em `vault/Madame Solara/Skills i
 | Peças prontas de referência (destaques, card de cuidados, cartão, perfil) | `madame-solara/` |
 | Foto da fachada da loja | `madame-solara/site/assets/fachada.jpg` |
 | Notas (plano do Instagram, guia de fotos, ferramentas, referências, planos de campanha em `Campanhas/`) | `vault/Madame Solara/` |
-| O que falta e o gosto da Stephanie (o Claude mantém) | `vault/Madame Solara/Pendências da Solara.md` e `Gosto da Stephanie.md` |
+| O que falta, o gosto da Stephanie e o catálogo do que já foi feito (o Claude mantém) | `vault/Madame Solara/Pendências da Solara.md`, `Gosto da Stephanie.md` e `Peças feitas.md` |
 | Referências de outros perfis | `Tiktoks que encontrei/` e `Referencias/` |
 | Kit de criação: cores e fontes em CSS, modelos de story, carrossel, anúncio e Reels, programa que gera os PNGs, checklist da marca | `ferramentas/` |
 | **Peças novas** | `criativos/` (ver abaixo) |

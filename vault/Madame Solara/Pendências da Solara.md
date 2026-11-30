@@ -19,7 +19,7 @@ _(vêm dos planos em `Campanhas/`)_
 ## Para criar no Claude (ferramentas e skills)
 - [ ] Prompt de imagem da Solara com trava de fidelidade da peça (de "Skills instaladas", 2026-11-30)
 - [ ] Solara Intel: resumo de moda praia e concorrentes; base possível: `last30days-skill`, precisa de chave do ScrapeCreators (de "Skills instaladas", 2026-11-30)
-- [ ] Ligar o conector Magnific (plano pago), se a marca quiser imagens e vídeos gerados por IA (de "Skills instaladas", 2026-11-30)
+- [ ] Magnific: **decisão de 2026-11-30: só assinar quando surgir um pedido que precise de imagem ou vídeo gerado por IA** (peça em cena nova, vídeo a partir da foto). Até lá, nada de assinatura. Quando chegar a hora: plano Premium (o mais barato com conector), conferir antes quantas imagens os créditos rendem, ligar o conector `https://mcp.magnific.com/mcp`. Para só aumentar a resolução de uma foto pequena, o Clarity AI por uso (clarityai.co, cerca de US$ 0,02 a imagem) resolve sem assinatura.
 
 ## Para depois
 - [ ] Loja online na Nuvemshop; protótipo em `madame-solara/site/` (do `CLAUDE.md`)

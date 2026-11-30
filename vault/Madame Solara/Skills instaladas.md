@@ -13,6 +13,7 @@ São as principais: já carregam a marca, o tom, os formatos e o fluxo de prévi
 
 | Skill | Quando usar | Como faz |
 |---|---|---|
+| `chefe` | "chefe", "modo chefe", delegar, várias peças de uma vez | Conversa onde se pede tudo: abre uma conversa por peça no modelo certo, leva prévia e perguntas, entrega só o resultado e limpa a própria conversa no fim |
 | `campanha-solara` | Ideia solta, campanha, semana de posts | Perguntas uma a uma → 2 ou 3 direções → plano de uma página salvo em `Campanhas/` |
 | `story-solara` | Story de imagem, aviso, capa de destaque | 3 opções de visual em HTML → prévia → PNG 1080×1920 |
 | `carrossel-solara` | Carrossel ou post de feed | Roteiro (capa, o ponto, resposta, chamada) → arte → PNGs 1080×1350 + legenda |

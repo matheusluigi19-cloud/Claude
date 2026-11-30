@@ -11,6 +11,7 @@ Vault do projeto Madame Solara. A pasta inteira do repositório é o vault: as n
 - As peças novas ficam em `criativos/`, uma pasta por peça.
 - [[Pendências da Solara]]: a lista única do que falta (fotos, preços a confirmar, peças de campanha). O Claude mantém.
 - [[Gosto da Stephanie]]: o que ela aprovou e recusou, para as próximas peças acertarem de primeira. O Claude mantém.
+- [[Peças feitas]]: catálogo de tudo o que já foi gerado, para achar e reenviar sem refazer. O Claude mantém.
 - Planos de campanha ficam em `vault/Madame Solara/Campanhas/`.
 
 ## Marca
