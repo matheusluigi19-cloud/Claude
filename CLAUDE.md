@@ -18,7 +18,19 @@ Esta pasta é o vault da **Madame Solara** e a área de trabalho da **Stephanie*
 2. Só faça o arquivo final (PNG ou MP4) depois que ela aprovar.
 3. Ajustes vêm em rodadas: mude só o que ela pediu e mostre de novo.
 4. Entregue mostrando o arquivo pronto e dizendo em que pasta ele está.
-5. Use as skills de `.claude/skills` quando couberem. A lista e o uso de cada uma estão em `vault/Madame Solara/Skills instaladas.md`. As do Magnific só funcionam depois que o conector pago for ligado.
+5. **Use as skills da marca** para cada tipo de peça. Elas já trazem o passo a passo, os modelos e as regras:
+
+| Pedido | Skill |
+|---|---|
+| Ideia ainda solta, campanha, "o que posto essa semana?", várias peças de uma vez | `campanha-solara` (planeja primeiro, depois chama as outras) |
+| Story de imagem, aviso, capa de destaque | `story-solara` |
+| Carrossel ou post de feed | `carrossel-solara` |
+| Reels, vídeo, story em vídeo | `reels-solara` |
+| Anúncio, impulsionar, "em todos os tamanhos" | `anuncio-solara` |
+| Legenda, texto, hashtags, bio, resposta de DM, revisão de texto | `legenda-solara` |
+
+   As outras skills de `.claude/skills` (marketing, Magnific, Remotion) servem de apoio. A lista completa está em `vault/Madame Solara/Skills instaladas.md`. As do Magnific só funcionam depois que o conector pago for ligado.
+6. Antes de mostrar qualquer prévia ou arquivo final, passe o `ferramentas/checklist-marca.md`.
 
 ## Onde está cada coisa
 
@@ -34,6 +46,7 @@ Esta pasta é o vault da **Madame Solara** e a área de trabalho da **Stephanie*
 | Foto da fachada da loja | `madame-solara/site/assets/fachada.jpg` |
 | Notas (plano do Instagram, guia de fotos, ferramentas, referências) | `vault/Madame Solara/` |
 | Referências de outros perfis | `Tiktoks que encontrei/` e `Referencias/` |
+| Kit de criação: cores e fontes em CSS, modelos de story, carrossel, anúncio e Reels, programa que gera os PNGs, checklist da marca | `ferramentas/` |
 | **Peças novas** | `criativos/` (ver abaixo) |
 
 Use sempre os arquivos de logo e nunca redesenhe o logo.
@@ -88,8 +101,8 @@ Meio-termo entre amigável e sofisticado: fala próxima, como de quem atende na 
 | Criativo de anúncio | 1080 × 1920 + 1080 × 1350 + 1080 × 1080 | PNG ou MP4 |
 
 - Em stories e reels, deixe os 250 px de cima e os 340 px de baixo sem texto importante, porque o Instagram cobre essas áreas.
-- Vídeos: texto na tela e música. Pergunte em cada vídeo se ele terá narração. Se tiver, use o VoiceStudio já instalado neste computador (o fluxo está em `C:\Users\User\Desktop\Videos animados\circunferencia-video\`).
-- Use só música sem direitos autorais (sintetizada aqui ou enviada pela Stephanie).
+- Vídeos: feitos com hyperframes (ver `reels-solara`). Pergunte em cada vídeo se ele terá narração. Se tiver, use o VoiceStudio já instalado neste computador (o fluxo está em `C:\Users\User\Desktop\Videos animados\circunferencia-video\`).
+- Música: por padrão, o vídeo sai sem música e a Stephanie escolhe uma na biblioteca do Instagram ao postar. Música dentro do arquivo só se ela enviar uma com direito de uso.
 - Use apenas as fotos de produto e de modelo que a Stephanie enviar. Não gere imagens de pessoas fingindo ser clientes ou modelos reais.
 - Referências de outros perfis servem só de inspiração: nunca copie a arte, o texto ou a marca d'água de ninguém.
 
@@ -103,7 +116,7 @@ criativos/
     trabalho/                    arquivos de montagem (HTML, scripts, áudio)
 ```
 
-As pastas `anteriores/` e `trabalho/` não vão para o GitHub, para o vault não ficar pesado. Só os arquivos finais sincronizam.
+As pastas `anteriores/` e `_previa/` não vão para o GitHub, para o vault não ficar pesado. A pasta `trabalho/` vai (para dar para ajustar a peça depois), menos as cópias do kit dentro dos Reels (fontes, logos e GSAP). Se elas faltarem, copie de `ferramentas/reels/modelo/assets/`.
 
 ## Dados da loja
 

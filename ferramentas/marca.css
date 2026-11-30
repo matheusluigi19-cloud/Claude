@@ -1,0 +1,85 @@
+/* Madame Solara: base visual comum a todas as peças (story, carrossel, anúncio, reels).
+   Fonte da verdade: DESIGN.md. Caminhos relativos a esta pasta (ferramentas/). */
+
+@font-face { font-family: "Italiana"; src: url("../madame-solara/site/fonts/Italiana-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Work Sans"; src: url("../madame-solara/site/fonts/WorkSans-Regular.ttf") format("truetype"); font-weight: 400; }
+@font-face { font-family: "Work Sans"; src: url("../madame-solara/site/fonts/WorkSans-Bold.ttf") format("truetype"); font-weight: 700; }
+@font-face { font-family: "Work Sans"; src: url("../madame-solara/site/fonts/WorkSans-Italic.ttf") format("truetype"); font-style: italic; }
+
+:root {
+  --creme: #FCFDF5;
+  --parede: #F7F3E8;
+  --azul: #64A6C9;        /* Azul Solara: fundos e blocos grandes */
+  --azul-logo: #5598B3;   /* acentos finos */
+  --azul-fundo: #2F5D74;  /* fundo escuro */
+  --marinho: #17323F;     /* texto sobre azul claro */
+  --marrom: #5E3416;      /* texto principal */
+  --marrom-suave: #7A5A44;
+  --ouro: #A57D2C;
+  --ouro-claro: #C9A132;
+  --ouro-escuro: #7A4E1C;
+  --degrade-ouro: linear-gradient(90deg, var(--ouro-claro), var(--ouro-escuro));
+
+  --titulo: "Italiana", Didot, serif;
+  --texto: "Work Sans", system-ui, sans-serif;
+
+  /* Áreas que o Instagram cobre em story e reels (1080 × 1920) */
+  --seguro-topo: 250px;
+  --seguro-base: 340px;
+  --seguro-lado: 90px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 100vw; height: 100vh; overflow: hidden; }
+body {
+  font-family: var(--texto);
+  color: var(--marrom);
+  background: var(--creme);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: geometricPrecision;
+}
+img { display: block; }
+
+/* ---------- Fundos ---------- */
+.fundo-creme   { background: var(--creme);  color: var(--marrom); }
+.fundo-parede  { background: var(--parede); color: var(--marrom); }
+.fundo-azul    { background: var(--azul);   color: var(--marinho); }   /* texto sobre Azul Solara é Marinho */
+.fundo-escuro  { background: var(--azul-fundo); color: var(--creme); }
+.fundo-marinho { background: var(--marinho); color: var(--creme); }
+
+/* ---------- Texto ---------- */
+.titulo   { font-family: var(--titulo); font-weight: 400; line-height: 1.02; letter-spacing: .01em; }
+.rotulo   { font-family: var(--texto); text-transform: uppercase; letter-spacing: .16em; font-size: 26px; }
+.texto    { font-family: var(--texto); line-height: 1.45; }
+.suave    { color: var(--marrom-suave); }
+.assinatura { font-family: var(--titulo); letter-spacing: .04em; }
+
+/* ---------- Detalhes dourados (ouro é só filete) ---------- */
+.filete { height: 2px; background: var(--degrade-ouro); border: 0; }
+.ponto  { width: 10px; height: 10px; border-radius: 50%; background: var(--ouro); }
+.moldura-fina { border: 2px solid var(--ouro); outline: 1px solid rgba(165,125,44,.45); outline-offset: -14px; }
+
+/* ---------- Botão / chamada ---------- */
+.chamada {
+  display: inline-block; font-family: var(--texto); text-transform: uppercase; letter-spacing: .14em;
+  background: var(--marrom); color: var(--creme); border-radius: 4px; padding: 22px 40px; font-size: 28px;
+}
+.fundo-escuro .chamada, .fundo-marinho .chamada { background: var(--creme); color: var(--marinho); }
+.chamada-clara { background: transparent; color: inherit; border: 2px solid currentColor; }
+
+/* ---------- Áreas seguras ---------- */
+.zona-segura {
+  position: absolute; inset: var(--seguro-topo) var(--seguro-lado) var(--seguro-base) var(--seguro-lado);
+}
+
+/* Guias de conferência: abra o HTML com ?guias=1 (nunca vão para a peça final) */
+body.guias::before, body.guias::after {
+  content: ""; position: fixed; left: 0; right: 0; z-index: 9999; pointer-events: none;
+  background: repeating-linear-gradient(45deg, rgba(220,0,0,.18) 0 12px, rgba(220,0,0,.06) 12px 24px);
+}
+body.guias::before { top: 0; height: var(--seguro-topo); }
+body.guias::after  { bottom: 0; height: var(--seguro-base); }
+
+/* ---------- Slides (carrossel) ---------- */
+.slide { position: absolute; inset: 0; overflow: hidden; }
+.slide:not(.ativo) { display: none !important; }  /* !important: o layout de cada slide (flex/grid) não pode reexibir os outros */

@@ -8,6 +8,26 @@ tags: [skills, criativos]
 
 Todas ficam em `.claude/skills` dentro do repositório, então funcionam tanto no PC quanto nas conversas na nuvem. Pesquisa que levou a essa escolha: [[Ferramentas para criativos]].
 
+## Skills da Madame Solara (próprias, criadas em 2026-11-30)
+São as principais: já carregam a marca, o tom, os formatos e o fluxo de prévia antes do final. Todas usam o kit em `ferramentas/` e passam pelo `ferramentas/checklist-marca.md`.
+
+| Skill | Quando usar | Como faz |
+|---|---|---|
+| `campanha-solara` | Ideia solta, campanha, semana de posts | Perguntas uma a uma → 2 ou 3 direções → plano de uma página salvo em `Campanhas/` |
+| `story-solara` | Story de imagem, aviso, capa de destaque | 3 opções de visual em HTML → prévia → PNG 1080×1920 |
+| `carrossel-solara` | Carrossel ou post de feed | Roteiro (capa, o ponto, resposta, chamada) → arte → PNGs 1080×1350 + legenda |
+| `reels-solara` | Reels, vídeo, story em vídeo | Roteiro em tabela → hyperframes → quadros de prévia → MP4 1080×1920 + capa + legenda |
+| `anuncio-solara` | Anúncio, impulsionar, "em todos os tamanhos" | 3 a 5 variações de texto + arte em 9:16, 4:5 e 1:1 |
+| `legenda-solara` | Legenda, hashtags, bio, DM, revisão de texto | Voz da marca + lista do que não escrever (regras da marca e cara de IA) |
+
+**Kit em `ferramentas/`:** `marca.css` (cores e fontes), `peca.js`, `modelos/` (story, carrossel, anúncio), `renderizar.py` (HTML → PNG no tamanho certo, com prévia e guias das áreas seguras), `reels/` (modelo hyperframes e `novo-reels.py`), `checklist-marca.md`.
+
+**Vídeo:** hyperframes (HeyGen, Apache-2.0) foi escolhido em vez do Remotion depois de testar os dois com o mesmo vídeo: resultado igual, mas usa o mesmo HTML das peças estáticas e cada projeto ocupa poucos MB. A telemetria do hyperframes foi desligada. As skills `remotion-*` continuam aqui, como alternativa.
+
+**Como as skills são escritas** (padrão copiado de `addyosmani/agent-skills`, MIT, em 2026-11-30): a descrição diz só quando usar; cada skill termina com **Desculpa × Realidade** (as desculpas que o Claude daria para pular uma regra, já respondidas), **Sinais de alerta** e **Conferência final** (marcada só com a prova na mão: imagem aberta, tamanho conferido). O `anuncio-solara` tem ainda uma **revisão com olhar de fora**, feita por outro Claude que não viu a conversa. O checklist da marca ganhou a parte "Leitura fácil" (contraste, tamanho de letra, legenda em vídeo, texto alternativo). As skills do repositório não foram instaladas: são todas de programação.
+
+Ideias tiradas da pesquisa no tópico agent-skills do GitHub (huashu-design para carrosséis, humanizer para texto sem cara de IA) foram incorporadas nessas skills, sem instalar os repositórios. Para depois: `last30days-skill` como base do "Solara Intel" (precisa de chave do ScrapeCreators para Instagram e TikTok).
+
 ## Marketing e texto (marketingskills, Corey Haines, MIT)
 | Skill | Quando usar |
 |---|---|
@@ -44,5 +64,5 @@ Só funcionam depois de conectar o Magnific (plano pago). Endereço do conector:
 
 ## Ainda falta criar (próprias da marca)
 - Prompt de imagem da Solara com trava de fidelidade da peça.
-- Roteiro e prompt de Reels.
+- ~~Roteiro e prompt de Reels~~: feito em `reels-solara`.
 - Solara Intel: resumo diário de moda praia e concorrentes.

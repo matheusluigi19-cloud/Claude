@@ -7,6 +7,10 @@ __pycache__/
 .obsidian/cache
 .trash/
 
-# Criativos: só os arquivos finais vão para o GitHub
+# Criativos: rascunhos, prévias e cópias do kit não vão para o GitHub
 criativos/**/anteriores/
-criativos/**/trabalho/
+criativos/**/_previa/
+criativos/**/trabalho/reels/assets/fontes/
+criativos/**/trabalho/reels/assets/marca/
+criativos/**/trabalho/reels/assets/gsap.min.js
+**/.hyperframes/

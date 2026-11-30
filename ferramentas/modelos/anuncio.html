@@ -1,0 +1,50 @@
+<!doctype html>
+<!-- MODELO DE ANÚNCIO: um HTML só que se adapta aos três formatos.
+     Renderize com --formato todos (gera -story 1080×1920, -feed 1080×1350, -quadrado 1080×1080).
+     A foto da peça vai em ../foto-peca.jpg (ou troque o caminho). Sem foto, aparece o campo de cor clara. -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../../ferramentas/marca.css">
+<style>
+  body { display: grid; }
+  .foto { background: var(--parede) center / cover no-repeat; position: relative; }
+  .foto::after { content: ""; position: absolute; inset: 28px; border: 2px solid rgba(201,161,50,.7); pointer-events: none; }
+  .info { display: flex; flex-direction: column; justify-content: center; gap: 28px; padding: 0 90px; }
+  .info .logo { width: 300px; }
+  .titulo { font-size: 96px; }
+  .titulo em { font-style: normal; color: var(--azul-logo); }
+  .texto { font-size: 36px; }
+  .tamanhos { display: flex; gap: 16px; }
+  .tamanhos span { width: 64px; height: 64px; border-radius: 50%; border: 2px solid var(--azul-logo); color: var(--azul-fundo);
+                   display: grid; place-items: center; font-family: var(--titulo); font-size: 34px; }
+
+  /* Story / Reels: foto em cima, texto embaixo, respeitando as áreas cobertas */
+  body.formato-story { grid-template-rows: 1100px 1fr; }
+  body.formato-story .info { padding-bottom: var(--seguro-base); padding-top: 50px; }
+  body.formato-story .foto::after { top: 250px; }
+
+  /* Feed 4:5: foto à esquerda, texto à direita */
+  body.formato-feed { grid-template-columns: 560px 1fr; }
+  body.formato-feed .info { padding: 0 64px; }
+  body.formato-feed .titulo { font-size: 80px; }
+
+  /* Quadrado 1:1 */
+  body.formato-quadrado { grid-template-columns: 540px 1fr; }
+  body.formato-quadrado .info { padding: 0 56px; gap: 22px; }
+  body.formato-quadrado .titulo { font-size: 72px; }
+  body.formato-quadrado .texto { font-size: 32px; }
+</style>
+</head>
+<body class="fundo-creme">
+  <div class="foto" style="background-image:url('../foto-peca.jpg')"></div>
+  <div class="info">
+    <img class="logo" src="../../../madame-solara/identidade-visual/logos-e-elementos/logo-horizontal-colorido.svg" alt="Madame Solara">
+    <h1 class="titulo">Chegou o<br><em>[nome da peça]</em></h1>
+    <p class="texto">[um detalhe verdadeiro da peça]</p>
+    <div class="tamanhos"><span>P</span><span>M</span><span>G</span></div>
+    <div><span class="chamada">Chame na DM</span></div>
+  </div>
+  <script src="../../../ferramentas/peca.js"></script>
+</body>
+</html>
