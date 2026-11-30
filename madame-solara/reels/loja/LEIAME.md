@@ -59,3 +59,7 @@ tamanho original da foto (1450x2576).
 `fotos/madame-solara-trio-gold.png` (IMG_4250) e `fotos/madame-solara-preto-gold.png` (IMG_4251):
 logo todo branco (`logo-vertical-branco.png` da identidade visual), com sombra suave, centralizado
 no alto, sobre a parede, no tamanho original das fotos (1450x2576).
+
+`fotos/madame-solara-saida-marrom-azul.png` e `-branco.png` (IMG_4273): teste de cor do logo.
+O azul (logo colorido) fica no alto do arco creme, acima da cabeça, porque sobre a parede lilás
+ele quase sumia; o branco (com sombra) fica no alto, centralizado, sobre a parede lilás.
