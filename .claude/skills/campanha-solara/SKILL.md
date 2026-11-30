@@ -58,7 +58,7 @@ Regras do plano:
 - As regras da marca valem no plano: sem urgência, sem "exclusiva", sem troca, sem preço inventado.
 
 ## 4. Salvar e seguir
-Só depois que ela aprovar, salve o plano em `vault/Madame Solara/Campanhas/AAAA-MM-DD-nome.md` (data de início), com o cabeçalho `tipo: campanha`. Pergunte por qual peça ela quer começar e chame a skill daquela peça. Ao terminar cada peça, marque no plano.
+Só depois que ela aprovar, salve o plano em `vault/Madame Solara/Campanhas/AAAA-MM-DD-nome.md` (data de início), com o cabeçalho `tipo: campanha`. Leve as peças ainda não feitas e os itens de "Precisamos de" para `vault/Madame Solara/Pendências da Solara.md` (é a lista única de pendências; o plano só aponta para lá). Pergunte por qual peça ela quer começar e chame a skill daquela peça. Ao terminar cada peça, risque nas Pendências e marque no plano.
 
 ## Desculpa × Realidade
 | Desculpa para pular uma regra | Realidade |

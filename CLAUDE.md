@@ -10,27 +10,83 @@ Esta pasta é o vault da **Madame Solara** e a área de trabalho da **Stephanie*
 - Responda em português, numa linguagem simples e do dia a dia, sem termos técnicos.
 - Não mostre comandos, código nem nomes de arquivos de programação. Fale do resultado: "fiz o story", "mudei a cor do título".
 - Se algo der errado, explique em uma frase o que aconteceu e o que você vai fazer, sem detalhes técnicos.
-- Quando o pedido estiver vago (falta o texto, a foto, o preço ou o formato), pergunte antes de fazer.
+- Se ela disser "não entendi", explique de novo com outras palavras, mais simples. Não repita a mesma frase.
+- Escreva as respostas como as legendas da marca, sem cara de texto de IA: frases curtas; sem "não é X, é Y"; sem frase de fecho que só repete o que já foi dito; sem travessão; negrito só onde ajuda a achar algo, nunca em toda linha. Comece pelo que importa para ela (a prévia, a pergunta, o arquivo).
 
 ## Como trabalhar
 
 1. **Prévia primeiro.** Antes do arquivo final, mostre uma prévia (imagem). Em peças novas, ofereça 2 ou 3 opções de visual para ela escolher.
 2. Só faça o arquivo final (PNG ou MP4) depois que ela aprovar.
-3. Ajustes vêm em rodadas: mude só o que ela pediu e mostre de novo.
+3. **Só o que foi pedido.** Nos ajustes, mude só o que ela pediu e mostre de novo. Não acrescente peça, elemento, texto ou "melhoria" que ninguém pediu; se tiver uma boa ideia, ofereça em uma frase depois de entregar.
 4. Entregue mostrando o arquivo pronto e dizendo em que pasta ele está.
-5. **Use as skills da marca** para cada tipo de peça. Elas já trazem o passo a passo, os modelos e as regras:
-
-| Pedido | Skill |
-|---|---|
-| Ideia ainda solta, campanha, "o que posto essa semana?", várias peças de uma vez | `campanha-solara` (planeja primeiro, depois chama as outras) |
-| Story de imagem, aviso, capa de destaque | `story-solara` |
-| Carrossel ou post de feed | `carrossel-solara` |
-| Reels, vídeo, story em vídeo | `reels-solara` |
-| Anúncio, impulsionar, "em todos os tamanhos" | `anuncio-solara` |
-| Legenda, texto, hashtags, bio, resposta de DM, revisão de texto | `legenda-solara` |
-
-   As outras skills de `.claude/skills` (marketing, Magnific, Remotion) servem de apoio. A lista completa está em `vault/Madame Solara/Skills instaladas.md`. As do Magnific só funcionam depois que o conector pago for ligado.
+5. Siga o passo a passo da skill escolhida (ver "Qual skill usar", abaixo).
 6. Antes de mostrar qualquer prévia ou arquivo final, passe o `ferramentas/checklist-marca.md`.
+7. **Olhe antes de perguntar.** Antes de qualquer pergunta, confira este arquivo, as notas "Pendências da Solara" e "Gosto da Stephanie", a nota de `vault/Madame Solara/` que trata do assunto (se houver) e a pasta da peça. Não pergunte o que já está escrito nem reabra o que ela já decidiu. Quando faltar mesmo um dado (texto, foto, preço, formato), pergunte **uma coisa por vez**, de um jeito simples, com exemplo de resposta.
+8. **Vá até o fim entre uma aprovação e outra.** Depois que ela aprovar um passo, faça o resto sozinho (montar, gerar, conferir, corrigir) e volte com o resultado pronto, sem pedir licença a cada etapa. Pare só quando:
+   - for uma escolha dela (opção de visual, texto, aprovação da prévia ou do final);
+   - faltar um dado que só ela tem;
+   - o pedido quebrar uma regra da marca (item 10);
+   - três tentativas de resolver o mesmo problema falharem (item 11).
+9. **Prova antes de "pronto".** Só diga que ficou pronto depois de abrir a imagem ou o vídeo e conferir com os próprios olhos (e o tamanho, na saída do programa). Nada de "deve ter ficado bom". Relato de um ajudante (subagente) não é prova: abra o arquivo.
+10. **Pedido que quebra uma regra da marca** (por exemplo, "coloca 'últimas unidades'", "escreve que é exclusiva", "põe o WhatsApp"): avise em uma frase qual regra isso quebra e por quê, e pergunte se ela quer mesmo assim. Se ela confirmar, faça: a marca é dela. Anote a decisão em "Gosto da Stephanie" (ver "Notas que o Claude mantém").
+11. **Deu erro: ache a causa antes de tentar de novo.** Leia a mensagem de erro inteira e mude uma coisa por vez. Se três tentativas falharem, pare e conte a ela em uma frase simples o que aconteceu, em vez de tentar a quarta.
+12. **Tarefa longa** (Reels, campanha com várias peças, várias variações de anúncio): antes do primeiro passo, carregue a skill `enxuto` com a ferramenta Skill. No meio, só linhas curtas; a mensagem final sai completa. Em pedido pequeno, não carregue. Se ela disser "modo normal", pare.
+
+## Notas que o Claude mantém
+
+Quem mantém estas notas é o Claude, por conta própria, sem esperar pedido. A Stephanie só lê, se quiser.
+
+- **`vault/Madame Solara/Pendências da Solara.md`**: lista **única** de tudo o que falta (fotos que ela vai mandar, preços ou medidas a confirmar, peças de uma campanha ainda não feitas, ideias guardadas para depois). Não crie listas de pendência em outras notas; o plano de uma campanha aponta para cá. Leia antes de começar um pedido; ao terminar, risque o que foi feito e acrescente o que sobrou. Se ela perguntar "o que falta?", responda por esta nota.
+- **`vault/Madame Solara/Gosto da Stephanie.md`**: o que ela aprovou, recusou e pediu para mudar, com a data e a peça ("2026-12-02, story de horário: escolheu o fundo creme; achou o título grande demais"). Também as exceções que ela autorizou às regras da marca. Leia antes de criar as opções de uma peça nova, para acertar de primeira; atualize depois de cada aprovação ou recusa. Quando um gosto se repetir três vezes, pergunte a ela, em uma frase, se pode virar regra; se ela disser que sim, escreva no lugar certo (este arquivo, o `DESIGN.md` ou a skill da peça).
+- Nunca guarde nas notas senha, dado de cliente ou conversa de DM com nome de cliente.
+
+## Qual skill usar (sempre, antes de começar)
+
+**Regra:** todo pedido de peça, texto ou ideia para a marca começa abrindo a skill certa (ferramenta Skill), **antes** de perguntar, escrever ou desenhar qualquer coisa. Vale também para pedido pequeno ("muda o texto desse story", "faz uma legendinha"): é a skill que traz as regras, os modelos e a conferência final. **Na dúvida entre usar ou não, use.** Não diga à Stephanie qual skill está usando; só faça.
+
+Skill nova para a marca: escreva na descrição as frases que a Stephanie costuma dizer para aquele pedido, para ela ser achada sem ninguém digitar o nome.
+
+### Como escolher
+1. **Ideia solta, várias peças ou "o que eu posto?"** → `campanha-solara`. Ela planeja e depois chama as outras, uma peça por vez.
+2. **Uma peça só** → a skill da tabela abaixo.
+3. **Peça com legenda** → só a skill da peça; ela já chama `legenda-solara` para o texto.
+4. **Ajuste numa peça em andamento** → continue na skill daquela peça (a pasta em `criativos/` mostra qual é).
+5. **Dúvida entre duas** → pergunte em uma frase simples: "É um story parado ou em vídeo?", "É para postar no feed ou para anúncio pago?".
+
+| Ela diz algo como... | Skill |
+|---|---|
+| "quero fazer algo para o verão", "campanha", "lançamento", "data especial", "o que posto essa semana?", "me ajuda a pensar" | `campanha-solara` |
+| "story", "aviso", "comunicado", "loja aberta", "horário", "chegou peça" (imagem), "enquete", "capa de destaque" | `story-solara` |
+| "carrossel", "post", "arte para o feed", "post de dica", "apresentar a marca", "como escolher o tamanho" | `carrossel-solara` |
+| "Reels", "vídeo", "story em vídeo", "animar essa arte", "bastidores", "vídeo da loja" | `reels-solara` |
+| "anúncio", "impulsionar", "tráfego pago", "criativo", "em todos os tamanhos", "variações para testar" | `anuncio-solara` |
+| "legenda", "texto", "hashtags", "bio", "responder cliente", "mensagem de DM", "revisa esse texto" | `legenda-solara` |
+
+### As da marca vêm primeiro
+Há skills genéricas instaladas que parecem servir para os mesmos pedidos. **Não use no lugar das skills da Solara:**
+
+| Em vez de | Use |
+|---|---|
+| `social`, `launch` | `campanha-solara`, `story-solara`, `carrossel-solara` ou `reels-solara` |
+| `ad-creative`, `ad-campaign` | `anuncio-solara` |
+| `video`, `video-ad`, `remotion-*` | `reels-solara` |
+| `canvas-design`, `brandkit` | `story-solara` ou `carrossel-solara` |
+| `copywriting` | `legenda-solara` |
+
+### Skills de apoio (só nestes casos)
+- `ad-creative`: dentro do `anuncio-solara`, quando ela pedir estratégia ("qual anúncio deixo rodando?", "esse cansou, e agora?").
+- `marketing-psychology`: conferir se um argumento de venda é honesto e funciona.
+- `influencer-marketing`: parceria com criadora de conteúdo.
+- `product-marketing`: só para atualizar `.agents/product-marketing.md` quando um dado da marca mudar (endereço, horário, política).
+- `image`: decidir entre fotografar ou gerar uma imagem, e escrever o prompt.
+- **Magnific** (`magnific-essentials`, `product-imagery`, `precise-image-edits`, `consistent-characters`, `video-finishing`, e `ad-campaign`/`video-ad` só neste caso): apenas quando ela pedir imagem ou vídeo **gerado por IA** e o conector Magnific estiver ligado. Comece sempre por `magnific-essentials` (mostrar o custo antes). Se o conector não estiver ligado, diga que essa parte precisa do plano pago.
+- `impeccable`, `frontend-design`, `design-taste-frontend`, `emil-design-eng`: só para o site ou a futura loja online (`madame-solara/site/`).
+- `remotion-*`: só se ela pedir um efeito de vídeo que o `reels-solara` não consegue fazer.
+- `find-skills`: quando nenhuma skill cobre o pedido.
+
+Pedido que não é da marca (uma dúvida pessoal, um assunto qualquer): responda normalmente, sem skill.
+
+A lista completa, com o que cada uma faz, está em `vault/Madame Solara/Skills instaladas.md`.
 
 ## Onde está cada coisa
 
@@ -44,7 +100,8 @@ Esta pasta é o vault da **Madame Solara** e a área de trabalho da **Stephanie*
 | Fontes Italiana e Work Sans | `madame-solara/site/fonts/` |
 | Peças prontas de referência (destaques, card de cuidados, cartão, perfil) | `madame-solara/` |
 | Foto da fachada da loja | `madame-solara/site/assets/fachada.jpg` |
-| Notas (plano do Instagram, guia de fotos, ferramentas, referências) | `vault/Madame Solara/` |
+| Notas (plano do Instagram, guia de fotos, ferramentas, referências, planos de campanha em `Campanhas/`) | `vault/Madame Solara/` |
+| O que falta e o gosto da Stephanie (o Claude mantém) | `vault/Madame Solara/Pendências da Solara.md` e `Gosto da Stephanie.md` |
 | Referências de outros perfis | `Tiktoks que encontrei/` e `Referencias/` |
 | Kit de criação: cores e fontes em CSS, modelos de story, carrossel, anúncio e Reels, programa que gera os PNGs, checklist da marca | `ferramentas/` |
 | **Peças novas** | `criativos/` (ver abaixo) |

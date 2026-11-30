@@ -63,6 +63,4 @@ Só funcionam depois de conectar o Magnific (plano pago). Endereço do conector:
 `impeccable`, `design-taste-frontend`, `frontend-design`, `emil-design-eng` (site e interface), `brandkit` (pranchas de identidade), `find-skills` (achar skills novas).
 
 ## Ainda falta criar (próprias da marca)
-- Prompt de imagem da Solara com trava de fidelidade da peça.
-- ~~Roteiro e prompt de Reels~~: feito em `reels-solara`.
-- Solara Intel: resumo diário de moda praia e concorrentes.
+Fica em [[Pendências da Solara]], a lista única do que falta.
