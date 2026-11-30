@@ -23,3 +23,8 @@ Formato de cada linha: data · peça · o que é (com as palavras-chave que algu
 | Etiquetas | etiqueta da peça, azul e off-white, frente e verso; versão dobrável e folha A4 | `madame-solara/etiquetas/` | Pronto |
 | Foto de perfil do Instagram | logo para o perfil | `madame-solara/perfil-instagram.png` (prévia redonda em `perfil-instagram-previa-redonda.png`) | Pronto |
 | Logo e monograma | arquivos oficiais da marca | `madame-solara/identidade-visual/logos-e-elementos/` | Oficial, nunca redesenhar |
+
+## Madame Dress (marca parceira, fora do vault)
+| Data | Peça | O que é / como pedem | Arquivos | Situação |
+|---|---|---|---|---|
+| 2026-11-29 | Story loja aberta (Dress) | story de horário / loja aberta da Madame Dress | `C:\Users\User\Desktop\Videos animados\story-dressmadame\story-loja-aberta.png` (versões antigas em `anteriores/`) | Pronto |

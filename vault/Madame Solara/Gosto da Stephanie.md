@@ -18,12 +18,21 @@ Quando um gosto aparecer três vezes, o Claude pergunta a ela se pode virar regr
 
 ## Visual
 _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
+- 2026-11-30, três testes de Reels com o vídeo da embalagem: **recusou o cartão creme atrás das frases** ("Não gostei desse fundo branco nas fontes"). Quer algo mais inovador, com coisas diferentes como na referência da Usee Sirena ("procure inovar").
 
 ## Texto
 _(palavras, aberturas, chamadas, emojis que ela gosta ou corta)_
+- 2026-11-30, pedido direto, vale para todas as peças: **emoji sempre no estilo do iPhone** ("Quando usar emojis use emojis estilo iphone"). O emoji do teste de Natal saiu em outro estilo. Avisada de que o desenho é da Apple e não tem permissão oficial para uso em vídeo, autorizou baixar a imagem do emoji ("Pode baixar").
+- 2026-11-30, mesmos testes de Reels: achou o texto "muito simples" ("Oi, madames! Assim a sua peça chega até você", "Cuidado em cada detalhe", "Não sabe o que me dar de Natal?").
 
 ## Vídeo
 _(ritmo, duração, transições)_
+- 2026-11-30, versões 2 dos três testes de Reels do unboxing: **não gostou de nenhum**, "não por conta das ideias ou roteiro em si" (as ideias e os roteiros agradaram). Reclamou de:
+  - o **gradiente** (o escurecido no vídeo atrás do texto);
+  - a **fonte muito fina e engessada** (Italiana);
+  - **cortes bruscos e malfeitos**;
+  - **vídeos descentralizados** (enquadramento torto ou fora do centro).
 
 ## Exceções às regras da marca que ela autorizou
 _(data, peça, qual regra e o que ela decidiu)_
+- 2026-11-30, **Reels**: liberado não se prender totalmente ao visual da marca. "Para os reels a fonte e algumas cores podem ser diferentes, precisamos mudar bastante." Continuam valendo o logo oficial e as regras de texto (sem urgência, sem troca, nada inventado, sem telefone).

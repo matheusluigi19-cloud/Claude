@@ -1,0 +1,173 @@
+<!doctype html>
+<!-- REELS "Como chega pra você" (teste 1 de 3), versão 2. 1080 × 1920, 30 fps, 14,5 s.
+     Pedido da Stephanie (2026-11-30): sem cartão creme atrás das frases, texto com mais graça e virada, visual mais inventivo.
+     Ideia: "Você pediu uma peça." → "Chegou:" uma lista que vai crescendo (ecobag, saquinho, a peça), cada item com um
+     visto em filete dourado que se desenha → "Tudo isso por uma peça só?" → "Sim, madame." com coração em filete.
+     Base: assets/fotos/base.mp4 (montada por ../cortes.sh). Cortes na base (s): 0 ecobag | 2,3 saquinho | 4,4 zíper |
+     6,1 peça saindo | 8,3 amarrações | 10,0 etiqueta Solara | 12,2 fim.
+     Áreas seguras: nada importante nos 250 px de cima e nos 340 px de baixo. -->
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Italiana"; src: url("assets/fontes/Italiana-Regular.ttf"); }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Bold.ttf"); font-weight: 700; }
+
+  :root {
+    --creme: #FCFDF5; --parede: #F7F3E8; --azul: #64A6C9; --azul-logo: #5598B3; --azul-fundo: #2F5D74;
+    --marinho: #17323F; --marrom: #5E3416; --marrom-suave: #7A5A44;
+    --ouro: #A57D2C; --ouro-claro: #C9A132; --ouro-escuro: #7A4E1C;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--creme); }
+  #root { position: relative; width: 100%; height: 100%; font-family: "Work Sans", sans-serif; color: var(--marrom); }
+
+  #base { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+  /* Leve escurecido só no alto do vídeo, para o texto creme ler sobre a parede clara (sem cartão). */
+  #veu { position: absolute; inset: 0; pointer-events: none;
+         background: linear-gradient(to bottom, rgba(23,50,63,.6) 0%, rgba(23,50,63,.46) 24%, rgba(23,50,63,.2) 40%, rgba(23,50,63,0) 54%); }
+
+  .bloco { position: absolute; left: 96px; right: 80px; top: 280px; color: var(--creme);
+           text-shadow: 0 2px 18px rgba(23,50,63,.72), 0 0 3px rgba(23,50,63,.5); }
+  .serif { font-family: "Italiana", serif; font-weight: 400; line-height: 1.02; }
+  .p { display: inline-block; }                  /* palavra que entra sozinha */
+  .grande { font-size: 112px; }
+  .enorme { font-size: 158px; }
+  .azul { color: var(--creme); }   /* destaque pelo tamanho e pelo filete dourado (azul não lia sobre a parede clara) */
+  .rotulo { font-family: "Work Sans", sans-serif; text-transform: uppercase; letter-spacing: .2em; font-size: 40px; }
+
+  /* filete dourado que se desenha */
+  svg.ouro { overflow: visible; filter: drop-shadow(0 1px 3px rgba(23,50,63,.45)); }
+  svg.ouro path { fill: none; stroke: url(#gradOuro); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
+                  stroke-dasharray: 1; stroke-dashoffset: 1; }
+
+  /* lista */
+  .item { display: flex; align-items: center; gap: 26px; margin-top: 14px; }
+  .item svg { width: 64px; height: 64px; flex: none; }
+  .item .serif { font-size: 92px; }
+  .item.destaque .serif { font-size: 124px; }
+
+  .brilho { position: absolute; width: 84px; height: 84px; }
+  svg.brilho path { stroke-width: 5; }
+
+  .cena { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+          text-align: center; gap: 44px; padding: 250px 90px 340px; }
+  .fundo-creme { background: var(--creme); color: var(--marrom); }
+  .logo { width: 560px; }
+  .filete { width: 200px; height: 2px; background: linear-gradient(90deg, var(--ouro-claro), var(--ouro-escuro)); }
+  .assinatura { font-family: "Italiana", serif; font-size: 80px; }
+  .chamada { text-transform: uppercase; letter-spacing: .14em; font-size: 40px; color: var(--marrom-suave); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="gradOuro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E2C163"/><stop offset=".5" stop-color="#C9A132"/><stop offset="1" stop-color="#A57D2C"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div id="root" data-composition-id="main" data-start="0" data-duration="14.5" data-width="1080" data-height="1920">
+
+  <!-- VÍDEO REAL DA EMBALAGEM (0 s a 12,2 s) -->
+  <video id="base" class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="12.2" data-track-index="0" muted playsinline></video>
+  <div id="veu" class="clip" data-start="0" data-duration="12.2" data-track-index="1"></div>
+
+  <!-- 1. O GANCHO (0 s a 2,6 s): "Você pediu uma peça." -->
+  <div id="t1" class="bloco clip" data-start="0" data-duration="2.6" data-track-index="2">
+    <div class="serif grande"><span class="p">Você</span> <span class="p" id="w-pediu">pediu</span></div>
+    <div class="serif enorme azul" style="position:relative; display:inline-block">
+      <span class="p" id="w-uma">uma</span> <span class="p" id="w-peca">peça.</span>
+      <svg class="ouro" id="t1-traco" viewBox="0 0 600 40" style="position:absolute; left:0; bottom:-26px; width:560px; height:38px">
+        <path pathLength="1" d="M6 28 C 120 6, 260 34, 380 18 S 560 10, 594 22"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- 2. A LISTA QUE CRESCE (2,4 s a 8,7 s) -->
+  <div id="t2" class="bloco clip" data-start="2.4" data-duration="6.3" data-track-index="3">
+    <div class="rotulo" id="t2-rot">Chegou:</div>
+    <div class="item" id="i1">
+      <svg class="ouro" viewBox="0 0 64 64"><path pathLength="1" d="M10 34 L 26 50 L 56 14"/></svg>
+      <div class="serif">uma ecobag,</div>
+    </div>
+    <div class="item" id="i2">
+      <svg class="ouro" viewBox="0 0 64 64"><path pathLength="1" d="M10 34 L 26 50 L 56 14"/></svg>
+      <div class="serif">saquinho com zíper,</div>
+    </div>
+    <div class="item destaque" id="i3" style="position:relative">
+      <svg class="ouro" viewBox="0 0 64 64"><path pathLength="1" d="M10 34 L 26 50 L 56 14"/></svg>
+      <div class="serif azul">e a sua peça</div>
+      <svg class="ouro brilho" id="b1" viewBox="0 0 70 70" style="left:700px; top:-44px"><path pathLength="1" d="M35 4 C 37 26, 44 33, 66 35 C 44 37, 37 44, 35 66 C 33 44, 26 37, 4 35 C 26 33, 33 26, 35 4 Z"/></svg>
+      <svg class="ouro brilho" id="b2" viewBox="0 0 70 70" style="left:800px; top:34px; width:56px; height:56px"><path pathLength="1" d="M35 4 C 37 26, 44 33, 66 35 C 44 37, 37 44, 35 66 C 33 44, 26 37, 4 35 C 26 33, 33 26, 35 4 Z"/></svg>
+      <svg class="ouro brilho" id="b3" viewBox="0 0 70 70" style="left:640px; top:112px; width:44px; height:44px"><path pathLength="1" d="M35 4 C 37 26, 44 33, 66 35 C 44 37, 37 44, 35 66 C 33 44, 26 37, 4 35 C 26 33, 33 26, 35 4 Z"/></svg>
+    </div>
+  </div>
+
+  <!-- 3. A VIRADA (8,6 s a 11,9 s): "Tudo isso por uma peça só?" → "Sim, madame." -->
+  <div id="t3" class="bloco clip" data-start="8.6" data-duration="3.3" data-track-index="4">
+    <div class="serif grande" id="t3-perg"><span class="p">Tudo</span> <span class="p">isso</span><br><span class="p">por</span> <span class="p">uma</span> <span class="p">peça</span> <span class="p">só?</span></div>
+    <div class="serif azul" id="t3-resp" style="font-size:138px; margin-top:26px; position:relative; display:inline-block">Sim, madame.
+      <svg class="ouro" id="coracao" viewBox="0 0 80 72" style="position:absolute; right:-92px; top:30px; width:72px; height:66px">
+        <path pathLength="1" d="M40 66 C 18 50, 4 38, 4 22 C 4 10, 14 4, 23 4 C 31 4, 37 9, 40 16 C 43 9, 49 4, 57 4 C 66 4, 76 10, 76 22 C 76 38, 62 50, 40 66 Z"/>
+      </svg>
+    </div>
+  </div>
+
+  <!-- FECHO (11,7 s a 14,5 s): logo + assinatura -->
+  <div id="fim" class="cena fundo-creme clip" data-start="11.7" data-duration="2.8" data-track-index="5">
+    <img class="logo" src="assets/marca/logo-vertical-colorido.svg" alt="Madame Solara">
+    <div class="filete"></div>
+    <div class="assinatura">Você é o seu padrão!</div>
+    <div class="chamada">Chame a gente na DM</div>
+  </div>
+</div>
+
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const desenha = (alvo, dur) => ({ strokeDashoffset: 0, duration: dur || .7, ease: "power2.inOut" });
+  // Movimentos calmos (power2/power3.out, 0,5 s a 1 s). Nada de tremer, girar ou piscar.
+
+  // 1. Gancho: "Você" já está no primeiro quadro; o resto entra palavra por palavra.
+  tl.fromTo("#t1 .grande", { y: 12 }, { y: 0, duration: .8, ease: "power2.out" }, 0)
+    .from("#w-uma", { opacity: 0, y: 30, duration: .6, ease: "power3.out" }, .35)
+    .from("#w-peca", { opacity: 0, y: 30, duration: .6, ease: "power3.out" }, .6)
+    .to("#t1-traco path", desenha(null, .8), 1.05)
+    .to("#t1", { opacity: 0, y: -20, duration: .35, ease: "power2.in" }, 2.05)
+
+  // 2. Lista: cada item com o visto dourado se desenhando, no ritmo dos cortes.
+    .from("#t2-rot", { opacity: 0, x: -20, duration: .5, ease: "power2.out" }, 2.45)
+    .from("#i1 .serif", { opacity: 0, x: 30, duration: .6, ease: "power3.out" }, 2.65)
+    .to("#i1 path", desenha(null, .55), 2.75)
+    .from("#i2 .serif", { opacity: 0, x: 30, duration: .6, ease: "power3.out" }, 4.5)
+    .to("#i2 path", desenha(null, .55), 4.6)
+    .to("#i1, #i2", { opacity: .82, duration: .6 }, 6.4)
+    .from("#i3 .serif", { opacity: 0, x: 30, scale: .96, transformOrigin: "left center", duration: .7, ease: "power3.out" }, 6.45)
+    .to("#i3 > svg:first-child path", desenha(null, .55), 6.55)
+    .to("#b1 path", desenha(null, .6), 7.0)
+    .to("#b2 path", desenha(null, .5), 7.25)
+    .to("#b3 path", desenha(null, .5), 7.45)
+    .to("#t2", { opacity: 0, y: -20, duration: .35, ease: "power2.in" }, 8.25)
+
+  // 3. Virada.
+    .from("#t3-perg .p", { opacity: 0, y: 22, duration: .5, ease: "power2.out", stagger: .14 }, 8.65)
+    .to("#t3-perg", { opacity: .85, duration: .5 }, 10.0)
+    .from("#t3-resp", { opacity: 0, y: 30, duration: .7, ease: "power3.out" }, 10.05)
+    .to("#coracao path", desenha(null, .9), 10.5)
+
+  // Fecho.
+    .from("#fim", { opacity: 0, duration: .6, ease: "power1.inOut" }, 11.7)
+    .from("#fim .logo", { scale: .94, opacity: 0, duration: 1, ease: "power2.out" }, 11.9)
+    .from("#fim .filete", { scaleX: 0, duration: .7, ease: "power2.inOut" }, 12.4)
+    .from("#fim .assinatura", { y: 20, opacity: 0, duration: .7, ease: "power2.out" }, 12.6)
+    .from("#fim .chamada", { opacity: 0, duration: .6 }, 13.0);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

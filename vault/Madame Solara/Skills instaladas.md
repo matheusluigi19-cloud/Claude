@@ -54,6 +54,24 @@ Só funcionam depois de conectar o Magnific (plano pago). Endereço do conector:
 | `consistent-characters` | Mesma modelo em várias peças da campanha |
 | `video-finishing` | Upscale, cor e reenquadramento de vídeo pronto |
 
+## Vídeo e roteiro (instaladas em 2026-11-30)
+Escolhidas na [[Pesquisa de skills (2026-11-30)]], que tem o motivo, a fonte e a licença de cada uma. Instaladas no projeto com `npx skills add <pacote> -a claude-code --copy -y` (registro em `skills-lock.json`). Todas grátis. Elas **apoiam** o `reels-solara`: ele continua mandando no formato (1080×1920), nas regras da marca e no fluxo de prévia.
+
+| Skill | Para que serve na Solara |
+|---|---|
+| `hyperframes` e `hyperframes-cli` | Manual oficial do hyperframes, que monta e gera os Reels. Recusar o "aviso de uso" para a HeyGen, como a telemetria |
+| `hyperframes-registry` | Uns 450 efeitos prontos de texto animado, legenda e transição |
+| `media-use` | Tirar fundo de foto e vídeo, dar cor igual aos vídeos. Usar só as ferramentas locais, sem login na HeyGen |
+| `ffmpeg-skill` | Cortar, desacelerar, enquadrar, corrigir cor do iPhone e conferir se o MP4 está no padrão do Instagram. Demonstrações, site e testes do repositório ficam fora do GitHub (`.gitignore`) |
+| `beat-sync-editing` | Cortes no ritmo da música (só quando a Stephanie disser o áudio antes) |
+| `hook-writer-sms` | Opções de frase do primeiro segundo; o `legenda-solara` passa o tom da marca por cima |
+| `reels-script`, `short-form-video-script`, `short-form-video` | Roteiro de Reels: quem encaminha o vídeo, 5 ganchos, final que volta ao começo, ritmo de cortes, capa e palavra de busca |
+| `trend-jacking` | Filtro antes de entrar numa trend: combina com a marca, é seguro, ainda está em alta |
+| `storytelling-and-narrative` | Reels que contam uma história (bastidores, a loja) |
+| `insta-audit` | Análise dos Reels da própria loja com os números reais. Só quando houver uns 15 Reels postados; precisa instalar o Treg e conectar o Instagram, decisão da Stephanie |
+
+As skills do repositório social-media-skills mandam ler arquivos de marca próprios (`brand-profile`, `voice-builder`) e falam em publicar pelo WoopSocial. Na Solara, a marca vem de `.agents/product-marketing.md` e do `legenda-solara`, e quem posta é a Stephanie.
+
 ## Vídeo por código (Remotion)
 `remotion-best-practices`, `remotion-create`, `remotion-render`, `remotion-captions`. Reels com texto animado, legendas e fotos reais, renderizados sem gastar crédito. A licença do Remotion é gratuita para pessoas físicas e empresas pequenas; conferir os termos em remotion.dev antes de crescer o time.
 

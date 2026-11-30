@@ -1,0 +1,158 @@
+<!doctype html>
+<!-- Reels "frase para mandar a alguém" (teste 3, versão 2), Madame Solara, 2026-11-30.
+     10 s: recado com lista de presentes riscada (ecobag) -> "Este ano, só aceito Madame Solara" (peça saindo do saquinho) -> logo + assinatura.
+     Texto direto sobre o vídeo (sem cartão), com véu marinho suave no alto; riscos, círculo e brilhos em filete dourado.
+     Trechos convertidos de "Material para criação/IMG_7553.MOV" (HDR para cores normais, enquadramento sem o telefone da ecobag). -->
+<html lang="pt-BR" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<style>
+  @font-face { font-family: "Italiana"; src: url("assets/fontes/Italiana-Regular.ttf"); }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Bold.ttf"); font-weight: 700; }
+
+  :root {
+    --creme: #FCFDF5; --parede: #F7F3E8; --azul: #64A6C9; --azul-logo: #5598B3; --azul-fundo: #2F5D74;
+    --marinho: #17323F; --marrom: #5E3416; --marrom-suave: #7A5A44;
+    --ouro: #A57D2C; --ouro-claro: #C9A132; --ouro-escuro: #7A4E1C;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--creme); }
+  #root { position: relative; width: 100%; height: 100%; font-family: "Work Sans", sans-serif; color: var(--creme); }
+
+  .video { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+
+  /* Véu marinho suave no alto, para o texto claro ler bem sem cartão */
+  .veu { position: absolute; left: 0; right: 0; top: 0; height: 1000px;
+         background: linear-gradient(180deg, rgba(23,50,63,.62) 0%, rgba(23,50,63,.50) 32%, rgba(23,50,63,.24) 58%, rgba(23,50,63,0) 100%); }
+
+  .sombra { text-shadow: 0 2px 16px rgba(23,50,63,.55), 0 0 3px rgba(23,50,63,.35); }
+  .emoji { display: inline-block; }  /* emoji no estilo do iPhone (PNG da Apple, via Emojipedia, autorizado em 2026-11-30) */
+
+  /* Cena 1: recado + lista riscada */
+  #recado { position: absolute; left: 110px; right: 80px; top: 280px; }
+  .rotulo { font-size: 40px; letter-spacing: .16em; text-transform: uppercase; line-height: 1.45; color: var(--creme); }
+  .rotulo b { font-weight: 400; color: var(--azul); }
+  .lista { margin-top: 34px; display: flex; flex-direction: column; gap: 6px; }
+  .item { position: relative; display: inline-block; align-self: flex-start;
+          font-family: "Italiana", serif; font-size: 84px; line-height: 1.12; color: var(--creme); }
+  .item .risco { position: absolute; left: -14px; top: 50%; width: calc(100% + 28px); height: 40px; margin-top: -14px; overflow: visible; }
+  .item .letra { display: inline-block; white-space: pre; }
+
+  /* Cena 2: a resposta */
+  #resposta { position: absolute; left: 0; right: 0; top: 300px; text-align: center; }
+  .aceito { font-family: "Italiana", serif; font-size: 70px; color: var(--creme); }
+  .nome-wrap { position: relative; display: inline-block; margin-top: 18px; padding: 10px 40px; }
+  .nome { font-family: "Italiana", serif; font-size: 138px; line-height: 1; color: var(--azul); }
+  .nome.sombra { text-shadow: 0 2px 24px rgba(23,50,63,.85), 0 0 4px rgba(23,50,63,.5); }
+  .nome-wrap .circulo { position: absolute; left: -30px; top: -34px; width: calc(100% + 60px); height: calc(100% + 68px); overflow: visible; }
+  .tamanho { margin-top: 34px; font-size: 42px; letter-spacing: .12em; text-transform: uppercase; color: var(--creme); }
+  .brilho { position: absolute; width: 54px; height: 54px; overflow: visible; }
+
+  /* Fecho */
+  .fecho { position: absolute; inset: 0; background: var(--creme); display: flex; flex-direction: column;
+           align-items: center; justify-content: center; gap: 56px; padding: 250px 90px 340px; text-align: center; }
+  .logo { width: 560px; }
+  .filete { width: 220px; height: 2px; background: linear-gradient(90deg, var(--ouro-claro), var(--ouro-escuro)); }
+  .assinatura { font-family: "Italiana", serif; font-size: 84px; color: var(--marrom); }
+
+  .traco { fill: none; stroke: url(#ouro); stroke-linecap: round; stroke-linejoin: round; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D9B44A" /><stop offset=".55" stop-color="#C9A132" /><stop offset="1" stop-color="#A57D2C" />
+    </linearGradient>
+  </defs>
+</svg>
+
+<div id="root" data-composition-id="main" data-start="0" data-duration="10.5" data-width="1080" data-height="1920">
+
+  <!-- CENA 1 (0 a 3,9 s): ecobag com o logo -->
+  <video id="v1" class="video clip" src="assets/fotos/ecobag.mp4" data-start="0" data-duration="4.4" data-track-index="0" muted playsinline></video>
+  <!-- CENA 2 (3,6 a 7,4 s): a peça saindo do saquinho -->
+  <video id="v2" class="video clip" src="assets/fotos/peca-saindo.mp4" data-start="4.1" data-duration="3.77" data-track-index="1" muted playsinline></video>
+
+  <div id="veu" class="veu clip" data-start="0" data-duration="7.9" data-track-index="2"></div>
+
+  <!-- Recado com a lista riscada (0 a 3,9 s) -->
+  <div id="recado" class="clip" data-start="0" data-duration="4.4" data-track-index="3">
+    <div class="rotulo sombra">Recado para quem vai<br>me dar <b>presente de Natal</b>:</div>
+    <div class="lista">
+      <div class="item sombra" id="i1"><span class="txt">Meia</span>
+        <svg class="risco" viewBox="0 0 100 40" preserveAspectRatio="none"><path class="traco" pathLength="1" stroke-width="4.5" d="M1,22 C25,17 50,25 75,19 C85,17 93,19 99,17"/></svg></div>
+      <div class="item sombra" id="i2"><span class="txt">Kit de sabonete</span>
+        <svg class="risco" viewBox="0 0 100 40" preserveAspectRatio="none"><path class="traco" pathLength="1" stroke-width="4.5" d="M1,19 C20,24 45,16 70,21 C83,23 92,18 99,20"/></svg></div>
+      <div class="item sombra" id="i3"><span class="txt">Panetone, de novo</span> <img class="emoji" src="assets/grinning-face-with-sweat_1f605.png" alt="" style="width:68px; height:68px; vertical-align:-8px">
+        <svg class="risco" viewBox="0 0 100 40" preserveAspectRatio="none"><path class="traco" pathLength="1" stroke-width="4.5" d="M1,21 C22,16 48,24 72,18 C84,16 92,21 99,18"/></svg></div>
+    </div>
+  </div>
+
+  <!-- A resposta (3,6 a 7,4 s) -->
+  <div id="resposta" class="clip" data-start="4.1" data-duration="3.8" data-track-index="4">
+    <div class="aceito sombra">Este ano, só aceito</div>
+    <div class="nome-wrap">
+      <div class="nome sombra">Madame Solara</div>
+      <svg class="circulo" viewBox="0 0 200 100" preserveAspectRatio="none"><path class="traco" pathLength="1" stroke-width="1.1"
+        d="M38,84 C14,74 4,52 16,32 C32,8 90,3 135,7 C178,11 199,30 196,52 C192,78 150,95 98,95 C60,95 28,88 22,70 C17,55 32,42 52,36"/></svg>
+      <svg class="brilho" id="b1" style="left:-46px; top:-58px" viewBox="0 0 20 20"><path class="traco" pathLength="1" stroke-width="1" d="M10,0 C10.8,7 13,9.2 20,10 C13,10.8 10.8,13 10,20 C9.2,13 7,10.8 0,10 C7,9.2 9.2,7 10,0Z"/></svg>
+      <svg class="brilho" id="b2" style="right:-40px; top:-30px; width:36px; height:36px" viewBox="0 0 20 20"><path class="traco" pathLength="1" stroke-width="1" d="M10,0 C10.8,7 13,9.2 20,10 C13,10.8 10.8,13 10,20 C9.2,13 7,10.8 0,10 C7,9.2 9.2,7 10,0Z"/></svg>
+      <svg class="brilho" id="b3" style="right:-70px; bottom:-48px; width:44px; height:44px" viewBox="0 0 20 20"><path class="traco" pathLength="1" stroke-width="1" d="M10,0 C10.8,7 13,9.2 20,10 C13,10.8 10.8,13 10,20 C9.2,13 7,10.8 0,10 C7,9.2 9.2,7 10,0Z"/></svg>
+    </div>
+    <div class="tamanho sombra">No meu tamanho, por favor.</div>
+  </div>
+
+  <!-- FECHO (7,1 a 10 s): logo + assinatura -->
+  <div id="fecho" class="fecho clip" data-start="7.6" data-duration="2.9" data-track-index="5">
+    <img class="logo" src="assets/marca/logo-vertical-colorido.svg" alt="Madame Solara">
+    <div class="filete"></div>
+    <div class="assinatura">Você é o seu padrão!</div>
+  </div>
+</div>
+
+<script>
+  // Quebra o texto de cada item em letras, para "digitar" na tela
+  document.querySelectorAll(".item .txt").forEach(el => {
+    const t = el.textContent; el.textContent = "";
+    for (const ch of t) { const s = document.createElement("span"); s.className = "letra"; s.textContent = ch; el.appendChild(s); }
+  });
+  document.querySelectorAll(".traco").forEach(p => { p.style.strokeDasharray = "1 2"; p.style.strokeDashoffset = "1"; p.style.opacity = "0"; });
+
+  const tl = gsap.timeline({ paused: true });
+  const digitar = (sel, t) => tl.from(sel + " .letra", { opacity: 0, duration: .01, stagger: .045 }, t);
+  const desenhar = (sel, t, d, ease) => { tl.set(sel, { opacity: 1 }, t); tl.to(sel, { strokeDashoffset: 0, duration: d, ease: ease }, t); };
+  const riscar  = (sel, t) => desenhar(sel + " .risco .traco", t, .45, "power2.inOut");
+
+  tl.fromTo("#v1", { scale: 1 }, { scale: 1.05, duration: 4.4, ease: "none" }, 0)
+    .from("#veu", { opacity: 0, duration: .3 }, 0)
+    .from("#recado .rotulo", { y: 14, opacity: 0, duration: .5, ease: "power2.out" }, .05);
+  digitar("#i1", .75);  riscar("#i1", 1.05);
+  digitar("#i2", 1.45); riscar("#i2", 2.05);
+  digitar("#i3", 2.45); tl.from("#i3 .emoji", { opacity: 0, scale: .6, duration: .35, ease: "back.out(2)" }, 3.2);
+  riscar("#i3", 3.3);
+
+  // troca para a resposta
+  tl.from("#v2", { opacity: 0, duration: .4, ease: "power1.inOut" }, 4.1)
+    .to("#recado", { opacity: 0, y: -16, duration: .35, ease: "power1.in" }, 4.05)
+    .from("#resposta .aceito", { y: 18, opacity: 0, duration: .6, ease: "power2.out" }, 4.3)
+    .from("#resposta .nome", { y: 24, opacity: 0, scale: .96, duration: .8, ease: "power3.out" }, 4.75)
+    .to(".brilho", { scale: 1.12, duration: .7, ease: "sine.inOut", yoyo: true, repeat: 1, transformOrigin: "50% 50%" }, 6.5);
+  desenhar("#resposta .circulo .traco", 5.3, .9, "power2.inOut");
+  desenhar("#b1 .traco", 5.95, .5, "power2.out");
+  desenhar("#b2 .traco", 6.1, .5, "power2.out");
+  desenhar("#b3 .traco", 6.25, .5, "power2.out");
+  tl.from("#resposta .tamanho", { y: 14, opacity: 0, duration: .6, ease: "power2.out" }, 6.2)
+    // fecho
+    .from("#fecho", { opacity: 0, duration: .5, ease: "power1.inOut" }, 7.6)
+    .from("#fecho .logo", { scale: .94, opacity: 0, duration: .9, ease: "power2.out" }, 7.8)
+    .from("#fecho .filete", { scaleX: 0, duration: .6, ease: "power2.inOut" }, 8.3)
+    .from("#fecho .assinatura", { y: 16, opacity: 0, duration: .7, ease: "power2.out" }, 8.5);
+  window.__timelines["main"] = tl;
+  tl.seek(0);
+</script>
+</body>
+</html>

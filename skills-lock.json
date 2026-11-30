@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "skills": {
+    "beat-sync-editing": {
+      "source": "iart-ai/motion-design-skills",
+      "commit": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "sourceType": "github",
+      "skillPath": "skills/beat-sync-editing/SKILL.md",
+      "computedHash": "0d5cbde0dd3707e9fd688fdaf407648dbbb5792da3513d5abc6f5dc0a108640b",
+      "installMode": "copy"
+    },
+    "ffmpeg-skill": {
+      "source": "kajisho5/ffmpeg-skill",
+      "commit": "dfe62322bb7302a49ad162d0543a89e08928da25",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "e2c6d4122fe052394b467ab15ee1783148071c27f7bd1b8fd19b180f57281b82",
+      "installMode": "copy"
+    },
+    "hook-writer-sms": {
+      "source": "blacktwist/social-media-skills",
+      "commit": "4f85b07069983b3b0b9bbe6519fed7017edcce81",
+      "sourceType": "github",
+      "skillPath": "skills/hook-writer-sms/SKILL.md",
+      "computedHash": "7ed4eaacbc2d8875e4b94de7983a85fe6eebb37e5beaca05d75c06c17d58e780",
+      "installMode": "copy"
+    },
+    "hyperframes": {
+      "source": "heygen-com/hyperframes",
+      "commit": "740b389c62de414cd5fdf184979910a6f63bd9dd",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "computedHash": "34a98746f7e7574c02e54b96353bc4a5a082eae18804ff67c35047d0f3457d72",
+      "installMode": "copy"
+    },
+    "hyperframes-cli": {
+      "source": "heygen-com/hyperframes",
+      "commit": "740b389c62de414cd5fdf184979910a6f63bd9dd",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "computedHash": "6efc9093486f52f30e578a91f597d8b8a9b07bb29ec639487d811e5097c2fcc6",
+      "installMode": "copy"
+    },
+    "hyperframes-registry": {
+      "source": "heygen-com/hyperframes",
+      "commit": "740b389c62de414cd5fdf184979910a6f63bd9dd",
+      "sourceType": "github",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "computedHash": "6867a66011b2cda40600cc9bff07e89197b756e6aa77861d884285ba7a869361",
+      "installMode": "copy"
+    },
+    "insta-audit": {
+      "source": "Melvynx/video-agent-skills",
+      "commit": "a14ea2d00d86cf18e1e4727f4206d6454545a625",
+      "sourceType": "github",
+      "skillPath": "skills/insta-audit/SKILL.md",
+      "computedHash": "980de2fd8b12fb640f09f53f728a6e69000fdda46f15f040530f61d70b62fe99",
+      "installMode": "copy"
+    },
+    "media-use": {
+      "source": "heygen-com/hyperframes",
+      "commit": "740b389c62de414cd5fdf184979910a6f63bd9dd",
+      "sourceType": "github",
+      "skillPath": "skills/media-use/SKILL.md",
+      "computedHash": "da6553f14acfd8b1e66382657ec9945476e819ce84da939f9cba8bec072136bd",
+      "installMode": "copy"
+    },
+    "reels-script": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/reels-script/SKILL.md",
+      "computedHash": "86b79cd2c5bfc5787b685750ab5724fc523c4393680b2594ac9d4fdbf96358b7",
+      "installMode": "copy"
+    },
+    "short-form-video": {
+      "source": "iart-ai/tiktok-video-skills",
+      "commit": "88e7152fc2710fa16852d013959cfd988a8adc8b",
+      "sourceType": "github",
+      "skillPath": "skills/short-form-video/SKILL.md",
+      "computedHash": "f55f26c6bb88e7391044300c8db24e732a7ba3e4f632b392201526fdf7a87e86",
+      "installMode": "copy"
+    },
+    "short-form-video-script": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/short-form-video-script/SKILL.md",
+      "computedHash": "e9c86bee46801139b7271ccb382687db14a5e41de446f63dfe151fc8b9e4ddfd",
+      "installMode": "copy"
+    },
+    "storytelling-and-narrative": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/storytelling-and-narrative/SKILL.md",
+      "computedHash": "f06207b9ad8c60a9fed1309e39a333b0723c782b8c4c3ffb52252084363cc1b8",
+      "installMode": "copy"
+    },
+    "trend-jacking": {
+      "source": "social-media-skills/skills",
+      "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+      "sourceType": "github",
+      "skillPath": "skills/trend-jacking/SKILL.md",
+      "computedHash": "138609f74132ace63b55983d91da9948d1c50f5a70fe0b2a7ca4688a05088f64",
+      "installMode": "copy"
+    }
+  }
+}

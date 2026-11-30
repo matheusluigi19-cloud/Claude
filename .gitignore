@@ -14,3 +14,14 @@ criativos/**/trabalho/reels/assets/fontes/
 criativos/**/trabalho/reels/assets/marca/
 criativos/**/trabalho/reels/assets/gsap.min.js
 **/.hyperframes/
+
+# Material bruto enviado pela Stephanie (vídeos grandes passam do limite do GitHub)
+Material para criação/
+
+# ffmpeg-skill: vídeos de demonstração, site e testes do repositório original (não são usados pela skill)
+.claude/skills/ffmpeg-skill/demos/
+.claude/skills/ffmpeg-skill/site/
+.claude/skills/ffmpeg-skill/docs/
+.claude/skills/ffmpeg-skill/tests/
+.claude/skills/ffmpeg-skill/assets/
+.claude/skills/ffmpeg-skill/evals/
