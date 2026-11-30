@@ -28,7 +28,8 @@ Loja nova em Salvador que revende biquínis, maiôs e uma linha resort (saídas,
 - Tamanhos usados até agora: P, M e G (etiqueta da marca).
 - Contatos confirmados para peças impressas: Instagram @madamesolara_ e e-mail solaramadame@gmail.com. O telefone não entra nas peças.
 - Política: sem troca; reembolso se a peça tiver problema; frete a combinar.
-- Indefinidos: plano da Nuvemshop, catálogo, preços, valores de frete, endereço e horários.
+- Loja física: Estrada do Coqueiro Grande, Fazenda Grande 2, Cajazeiras, Salvador. Segunda a sábado, das 9h às 18h; domingo, das 9h às 13h. Envia para todo o Brasil. Link da bio: bio.site/madamesolara (ainda sem loja online).
+- Indefinidos: plano da Nuvemshop, catálogo, preços e valores de frete.
 
 ## Brand Commitments
 

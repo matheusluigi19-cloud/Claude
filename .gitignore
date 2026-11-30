@@ -6,3 +6,7 @@ __pycache__/
 .obsidian/workspace-mobile.json
 .obsidian/cache
 .trash/
+
+# Criativos: só os arquivos finais vão para o GitHub
+criativos/**/anteriores/
+criativos/**/trabalho/

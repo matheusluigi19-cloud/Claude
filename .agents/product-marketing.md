@@ -1,7 +1,7 @@
 # Product Marketing Context
 
-**Document version:** v2
-**Last updated:** 2026-11-28
+**Document version:** v3
+**Last updated:** 2026-11-30
 
 > Montado a partir do material do repositório e das respostas da marca em 2026-11-28. O que está marcado **A preencher** não existe ainda e não deve ser inventado por nenhuma skill. O que está marcado **(inferido)** é hipótese e precisa da confirmação da marca.
 
@@ -10,7 +10,8 @@
 - Não inventar peça, preço, parcelamento, prazo, frete, depoimento, avaliação ou número de vendas. Sem dado real, o criativo usa espaço marcado ou fica sem a informação.
 - Não prometer troca. A política é: sem troca; reembolso se a peça tiver problema; frete a combinar.
 - Toda imagem gerada de peça precisa ser conferida com a peça real (estampa e caimento mudam na geração) antes de ir para post ou anúncio.
-- Contatos que podem aparecer: Instagram @madamesolara_ e e-mail solaramadame@gmail.com. O telefone não entra.
+- Contatos que podem aparecer: Instagram @madamesolara_, e-mail solaramadame@gmail.com e o link da bio (bio.site/madamesolara). O telefone não entra.
+- Loja física: Estrada do Coqueiro Grande, Fazenda Grande 2, Cajazeiras, Salvador (em frente à loja D Casa, próximo da Clínica DN Master). Segunda a sábado, das 9h às 18h; domingo, das 9h às 13h. Envia para todo o Brasil.
 - Sem travessão (—) nos textos da marca.
 - Os nomes e preços do protótipo da loja (Biquíni Aurora, Maré, Duna, Maiô Solara, Brisa, Kaftan Horizonte, Vestido Entardecer, Saída Concha; R$ 219 a R$ 389) são exemplos de layout, não o catálogo.
 
@@ -82,7 +83,7 @@ Loja nova: ainda não há frases reais de clientes. Coletar de DMs, comentários
 - **A preencher**
 **How they describe us:**
 - **A preencher**
-**Words to use:** peça, resort, escolhida com carinho, dias de sol, com calma, Salvador (quando fizer sentido).
+**Words to use:** madames (como a marca chama as clientes: "Oi, madames!", "Bem-vindas, madames!"), peça, resort, escolhida com carinho, dias de sol, com calma, Salvador (quando fizer sentido).
 **Words to avoid:**
 - autoral, produção própria, feito por nós, pequena produção, exclusiva (as peças são de revenda).
 - últimas unidades, corre, imperdível, só hoje, mega promoção, ofertas gritadas (PRODUCT.md: a marca se mostra com calma, não com urgência ou desconto gritado).
@@ -120,12 +121,12 @@ Os exemplos abaixo vêm das peças feitas neste projeto e aprovadas (cartão de 
 **Value themes:**
 | Theme | Proof |
 |-------|-------|
-| Marca de verdade, com endereço | Loja física em Salvador (endereço e horários: **A preencher**) |
+| Marca de verdade, com endereço | Loja física em Cajazeiras, Salvador, aberta todos os dias (segunda a sábado das 9h às 18h, domingo das 9h às 13h) |
 | Cuidado com a cliente | Embalagem, cartão de agradecimento e card de cuidados já prontos |
 
 ## Goals
 **Business goal:** Vender as peças online, fora da loja física, com a mesma cara da marca.
-**Conversion action:** Compra na loja Nuvemshop (cliente chega pelo Instagram, escolhe o tamanho e paga).
+**Conversion action:** Hoje: mensagem na DM do Instagram ou visita à loja física. Depois: compra na loja Nuvemshop (cliente chega pelo Instagram, escolhe o tamanho e paga).
 **Current metrics:** Nenhuma ainda (loja nova).
 
 ## Paid Ads (optional)
@@ -141,5 +142,6 @@ Ainda não roda anúncio. Preencher quando começar. Público inicial provável:
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-11-30): Endereço, horários, envio para todo o Brasil, link da bio e o tratamento "madames", tirados do perfil do Instagram. Ainda não há loja online: a venda é pela DM e na loja física.
 - v2 (2026-11-28): Corrigido o posicionamento de "autoral, produção própria" para revenda; público definido (mulheres de todas as idades, Salvador e região); política de troca, reembolso e frete; concorrentes, frases de clientes e legendas marcados como inexistentes por ser loja nova.
 - v1 (2026-11-28): Contexto inicial, rascunhado a partir do PRODUCT.md, DESIGN.md e das peças já feitas.
