@@ -1,15 +1,23 @@
-// Ajudante da skill referencias-solara.
-// Cole este arquivo inteiro no javascript_tool do navegador embutido, numa página do instagram.com
-// (perfil ou Reels). Ele cria window.__solara com quatro funções:
+// Ajudante da skill referencias-solara. Só lê o que a página pública já mostra.
+// Não clica em seguir, curtir nem comentar, e não chama nenhuma API interna do Instagram.
 //
+// COMO CARREGAR (o Instagram bloqueia eval nas páginas de Reels, mas aceita script "blob:"):
+// 1) Uma vez por pesquisa, guarde o arquivo no navegador: no javascript_tool, rode
+//      localStorage.setItem('__solara_js', String.raw`<cole aqui o texto deste arquivo, da linha "window.__solara" até o fim>`)
+//    (o arquivo não tem crase nem "${", então cabe inteiro no String.raw).
+// 2) Em cada página nova do instagram.com, carregue com:
+//      await new Promise(r=>{const s=document.createElement('script');s.src=URL.createObjectURL(new Blob([localStorage.getItem('__solara_js')],{type:'text/javascript'}));s.onload=r;s.onerror=r;document.head.appendChild(s)})
+//
+// FUNÇÕES (window.__solara):
 //   await __solara.perfil()          na grade /<perfil>/reels/: seguidores + views de cada Reels,
-//                                    mediana e quanto cada um rende em relação aos seguidores
-//   await __solara.legenda(id)       legenda, curtidas e data de um Reels (pela og:description)
-//   await __solara.cortes()          na página de um Reels: duração e momentos de corte
-//   await __solara.folha(tempos)     na página de um Reels: desenha uma folha de quadros na tela
-//                                    (depois: screenshot; clicar na folha fecha)
-//
-// Só lê o que a página pública já mostra. Não clica em seguir, curtir nem comentar.
+//                                    mediana e quanto cada um rende em relação aos seguidores e à mediana
+//   await __solara.legenda(id)       legenda, curtidas, comentários, data e dono de um Reels (og:description)
+//   __solara.cortes()                na página do Reels: duração, momentos de corte, tamanho de cada tomada
+//   await __solara.folha(tempos, colunas, largura)
+//                                    desenha uma folha de quadros por cima da página (depois: screenshot).
+//                                    Sem tempos: 12 quadros espalhados. Para ler a fonte: folha([t1, t2], 2, 600)
+//                                    e use computer zoom na região [0,0,800,600]. Clicar na folha fecha.
+//   __solara.audio()                 nome e link do áudio (/reels/audio/<id>/)
 
 window.__solara = {
   esperar(ms) { return new Promise(r => setTimeout(r, ms)); },
@@ -73,11 +81,12 @@ window.__solara = {
   },
 
   async cortes(passo) {
-    // passo padrão: 0,1 s em vídeos de até 20 s; 0,2 s nos mais longos (fica rápido mesmo com o painel escondido).
+    // passo padrão: 0,1 s até 20 s de vídeo; 0,2 s até 60 s; 0,5 s acima disso.
+    // Leva uns 0,25 s por quadro: vídeo de 20 s ~ 50 s. Rode SEM await (ver SKILL.md) para não estourar o limite de 45 s.
     // Compara quadros pequenos (36x64) a cada 0,1 s. Corte = salto de imagem bem maior que o
     // movimento normal ao redor. Mudanças que duram vários quadros seguidos são fusão ou câmera mexendo.
     const v = this.video();
-    if (!passo) passo = v.duration > 20 ? 0.2 : 0.1;
+    if (!passo) passo = v.duration > 60 ? 0.5 : v.duration > 20 ? 0.2 : 0.1;
     const c = document.createElement('canvas'); c.width = 36; c.height = 64;
     const x = c.getContext('2d', { willReadFrequently: true });
     let prev = null; const difs = [];

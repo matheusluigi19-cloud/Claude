@@ -45,6 +45,8 @@ Quem mantém estas notas é o Claude, por conta própria, sem esperar pedido. A 
 
 **Regra:** todo pedido de peça, texto ou ideia para a marca começa abrindo a skill certa (ferramenta Skill), **antes** de perguntar, escrever ou desenhar qualquer coisa. Vale também para pedido pequeno ("muda o texto desse story", "faz uma legendinha"): é a skill que traz as regras, os modelos e a conferência final. **Na dúvida entre usar ou não, use.** Não diga à Stephanie qual skill está usando; só faça.
 
+**Sempre em conversa separada (regra fixa, pedida em 2026-11-30):** todo pedido feito na conversa principal vai para uma conversa separada (subconversa), aberta na hora, sem perguntar. A conversa principal serve só para receber os resultados: ela repassa as prévias, as perguntas e a entrega final, e não faz o trabalho em si. Exceção: se esta conversa já foi aberta por outra (é uma subconversa), faça o trabalho aqui mesmo, sem abrir outra.
+
 **Conversa chefe:** quando disserem "chefe", "modo chefe" ou pedirem para delegar, use a skill `chefe`. Ela abre uma conversa de etapa por peça e entrega só o resultado. Se esta conversa foi aberta pela chefe (o pedido diz "Você é uma conversa de etapa"), siga o pedido dela: pare a cada prévia ou pergunta, grave o `relatorio.md` e não espere resposta na mesma vez.
 
 Skill nova para a marca: escreva na descrição as frases que a Stephanie costuma dizer para aquele pedido, para ela ser achada sem ninguém digitar o nome.
