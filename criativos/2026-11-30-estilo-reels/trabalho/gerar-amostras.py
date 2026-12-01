@@ -66,10 +66,60 @@ C = [
               f'<div class="c-sticker" style="left:750px;top:1150px;transform:rotate(-10deg)">{EMO["coracao"]}</div>'),
 ]
 
+
+# ---------- CAMINHO D: legenda que acende (palavra da vez em cor) ----------
+D = [
+    ("cena1", '<p class="d-leg" style="top:1250px">VOCÊ PEDIU<br>UMA <span class="aceso">PEÇA.</span></p>'),
+    ("cena2", '<p class="d-leg" style="top:1330px">TUDO <span class="aceso">ISSO</span> POR<br>UMA PEÇA SÓ?</p>'),
+    ("cena3", '<p class="d-leg" style="top:1250px">SIM, <span class="aceso">MADAME.</span></p>'),
+]
+
+# ---------- CAMINHO E: palavra gigante vazada + frase pequena ----------
+E = [
+    ("cena1", '<div class="e-giga" style="top:255px">1 PEÇA</div><p class="e-peq" style="top:540px">Você pediu uma peça.</p>'),
+    ("cena2", '<div class="e-giga" style="top:255px">TUDO</div><p class="e-peq" style="top:540px">isso por uma peça só?</p>'),
+    ("cena3", '<div class="e-giga claro" style="top:1220px">SIM,</div><p class="e-peq claro" style="top:1495px">madame. ' + EMO["coracao"] + '</p>'),
+]
+
+
+def rabisco_circulo(cx, cy, rx, ry, cor, sombra=False):
+    f = "filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));" if sombra else ""
+    d = (f"M{cx - rx*0.15:.0f} {cy - ry:.0f} "
+         f"C {cx + rx*1.05:.0f} {cy - ry*1.05:.0f}, {cx + rx*1.1:.0f} {cy + ry*0.95:.0f}, {cx:.0f} {cy + ry:.0f} "
+         f"C {cx - rx*1.1:.0f} {cy + ry*1.0:.0f}, {cx - rx*1.15:.0f} {cy - ry*0.9:.0f}, {cx + rx*0.25:.0f} {cy - ry*1.08:.0f}")
+    return (f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;{f}">'
+            f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="8" stroke-linecap="round"/></svg>')
+
+
+def sublinhado(x0, x1, y, cor):
+    pts = " ".join(f"{'M' if i == 0 else 'L'}{x0 + i*(x1-x0)/12:.0f} {y + (10 if i % 2 else -6)}" for i in range(13))
+    return (f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px">'
+            f'<path d="{pts}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def estrelas(lista, cor):
+    paths = "".join(f'<path d="M{x} {y-r} L{x} {y+r} M{x-r} {y} L{x+r} {y}" stroke="{cor}" stroke-width="6" stroke-linecap="round"/>'
+                    for x, y, r in lista)
+    return f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px">{paths}</svg>'
+
+
+# ---------- CAMINHO F: rabisco à mão (tudo escrito e desenhado à mão) ----------
+F = [
+    ("cena1", '<p class="f-mao" style="top:262px">você pediu uma peça...</p>'
+              + sublinhado(330, 760, 372, "#3A1F0E") + estrelas([(240, 520, 22), (850, 470, 16), (880, 560, 10)], "#3A1F0E")),
+    ("cena2", '<p class="f-mao" style="top:262px">tudo isso por uma peça só?</p>'
+              + rabisco_circulo(730, 1290, 235, 190, "#FCFDF5", sombra=True)),
+    ("cena3", rabisco_circulo(305, 965, 195, 265, "#FCFDF5", sombra=True)
+              + '<p class="f-mao claro" style="top:1300px">sim, madame ♡</p>'),
+]
+
 CAMINHOS = [
     ("A", "pa", A),
     ("B", "pb", B),
     ("C", "pc", C),
+    ("D", "pd", D),
+    ("E", "pe", E),
+    ("F", "pf", F),
 ]
 
 
@@ -84,6 +134,12 @@ FOLHA_TOPO = {
          '<div class="f-desc">Como os carrosséis da pasta de TikToks salvos: título grande, palavra em itálico e nota escrita à mão.</div>',
     "C": '<div class="f-rotulo">Caminho C</div><div class="f-nome"><span class="tag">Etiquetas</span></div>'
          '<div class="f-desc">A frase vira uma etiqueta, igual à que vai presa na peça. Emoji do iPhone como adesivo.</div>',
+    "D": '<div class="f-rotulo">Caminho D</div><div class="f-nome d-nome">LEGENDA QUE <span class="aceso">ACENDE</span></div>'
+         '<div class="f-desc">Frase grande em caixa alta com contorno; a palavra da vez acende em amarelo, como legenda de criadora.</div>',
+    "E": '<div class="f-rotulo">Caminho E</div><div class="f-nome e-nome">GIGANTE</div>'
+         '<div class="f-desc">Uma palavra enorme só no contorno, como capa de revista, e a frase pequena embaixo.</div>',
+    "F": '<div class="f-rotulo">Caminho F</div><div class="f-nome fm-nome">rabisco à mão</div>'
+         '<div class="f-desc">Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado, estrelinhas.</div>',
 }
 
 FOLHA_KIT = {
@@ -116,6 +172,34 @@ FOLHA_KIT = {
       <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}</span><span class="k-mini">etiqueta com furinho, como a que vai presa na peça · emoji grande como adesivo</span></div>
       <div class="k-regra">Etiqueta entra pendurada, com um balanço leve · uma etiqueta por ideia</div>
     """,
+    "D": """
+      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:900 50px 'Inter Tight';letter-spacing:-.02em">INTER TIGHT 900</span></div>
+      <div class="k-cores">
+        <span><i style="background:#FCFDF5"></i>Creme<br><small>letra</small></span>
+        <span><i style="background:#3A1F0E"></i>Cacau<br><small>contorno</small></span>
+        <span><i style="background:#F2C14E"></i>Sol<br><small>palavra da vez</small></span>
+      </div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">contorno grosso na letra (lê em qualquer fundo) · palavra da vez em amarelo</span></div>
+      <div class="k-regra">As palavras acendem uma a uma, no ritmo da fala · ótimo para vídeo com narração</div>
+    """,
+    "E": """
+      <div class="k-linha"><span class="k-t">Fontes</span><span style="font:900 50px 'Inter Tight'">INTER TIGHT</span><span style="font:600 46px 'Instrument Sans'">Instrument Sans</span></div>
+      <div class="k-cores">
+        <span><i style="background:#3A1F0E"></i>Cacau<br><small>contorno no claro</small></span>
+        <span><i style="background:#FCFDF5"></i>Creme<br><small>contorno no escuro</small></span>
+      </div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">palavra gigante só no contorno, de ponta a ponta · frase pequena logo abaixo</span></div>
+      <div class="k-regra">O contorno da palavra gigante corre e se fecha · a frase pequena aparece depois</div>
+    """,
+    "F": """
+      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:700 60px 'Caveat'">Caveat</span></div>
+      <div class="k-cores">
+        <span><i style="background:#3A1F0E"></i>Cacau<br><small>no claro</small></span>
+        <span><i style="background:#FCFDF5"></i>Creme<br><small>no escuro, com sombra</small></span>
+      </div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">círculo feito à mão em volta da peça ou da etiqueta · sublinhado tremidinho · estrelinhas</span></div>
+      <div class="k-regra">Os traços se desenham como caneta no papel · a frase aparece letra por letra</div>
+    """,
 }
 
 
@@ -125,7 +209,7 @@ def folha(letra, classe, cenas):
         for i, (foto, miolo) in enumerate(cenas)
     )
     kit = FOLHA_KIT[letra].format(**EMO) + (
-        '<div class="k-regra"><b>Cortes e enquadramento (nos três):</b> câmera parada, peça no centro e na mesma escala; '
+        '<div class="k-regra"><b>Cortes e enquadramento (em todos):</b> câmera parada, peça no centro e na mesma escala; '
         'corte só quando a mão sai do quadro, sem escurecer a tela.</div>')
     return (f'<div class="topo">{FOLHA_TOPO[letra]}</div>'
             f'<div class="minis">{minis}</div>'
@@ -168,6 +252,24 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 .tag2 { background:#64A6C9; color:#17323F; transform:rotate(1.5deg); font-weight:700; }
 .tag2::before { background:#FCFDF5; }
 .c-sticker { position:absolute; font-size:150px; filter:drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
+
+
+/* D: legenda que acende */
+.d-leg { position:absolute; left:50px; right:50px; text-align:center; font:900 92px/1.02 "Inter Tight"; letter-spacing:-.02em;
+         color:#FCFDF5; -webkit-text-stroke:14px #3A1F0E; paint-order:stroke fill; }
+.aceso { color:#F2C14E; }
+/* E: palavra gigante vazada */
+.e-giga { position:absolute; left:0; right:0; text-align:center; font:900 270px/1 "Inter Tight"; letter-spacing:-.04em;
+          color:transparent; -webkit-text-stroke:9px #3A1F0E; white-space:nowrap; word-spacing:.18em; }
+.e-giga.claro { -webkit-text-stroke-color:#FCFDF5; filter:drop-shadow(0 2px 4px rgba(0,0,0,.45)); }
+.e-peq { position:absolute; left:80px; right:80px; text-align:center; font:600 58px/1.1 "Instrument Sans"; color:#3A1F0E; }
+.e-peq.claro { color:#FCFDF5; text-shadow:0 2px 6px rgba(0,0,0,.55); }
+/* F: rabisco à mão */
+.f-mao { position:absolute; left:60px; right:60px; text-align:center; font:700 96px/1 "Caveat"; color:#3A1F0E; }
+.f-mao.claro { color:#FCFDF5; text-shadow:0 2px 6px rgba(0,0,0,.55); }
+.f-nome.d-nome { font:900 74px/1.05 "Inter Tight"; color:#FCFDF5; -webkit-text-stroke:10px #3A1F0E; paint-order:stroke fill; letter-spacing:-.02em; }
+.f-nome.e-nome { font:900 150px/1 "Inter Tight"; color:transparent; -webkit-text-stroke:4px #3A1F0E; letter-spacing:-.04em; }
+.f-nome.fm-nome { font:700 124px/1 "Caveat"; letter-spacing:0; }
 
 /* folhas */
 .folha { background:#FCFDF5; color:#3A1F0E; font-family:"Instrument Sans"; padding:100px 50px 0; }

@@ -1,37 +1,58 @@
 ---
 tipo: referencia
 data: 2026-11-30
-tags: [reels, referencias, viral, moda-praia]
+tags: [reels, tiktok, youtube-shorts, referencias, viral, moda-praia]
 ---
 
-# Referências: Reels virais de moda praia e lojas pequenas
+# Referências: vídeos virais de moda praia e lojas pequenas (Instagram, TikTok e YouTube)
 
-**Pergunta da pesquisa:** como os Reels de moda feminina que viralizam resolvem o texto (sem cartão e sem gradiente), a fonte, os cortes e o enquadramento?
-**Por que agora:** a Stephanie recusou as versões 2 dos três Reels de teste do unboxing (2026-11-30) pelo acabamento: gradiente atrás do texto, fonte fina e engessada (Italiana), cortes bruscos, vídeo descentralizado. As ideias e os roteiros agradaram. Ver [[Gosto da Stephanie]].
-**Onde procurei:** páginas "Popular" do Instagram (`moda-praia`, `moda-resort`, `embalando-pedidos`), grades de Reels de 9 perfis, trends da semana da Later, fontes equivalentes da Kapwing. Tudo sem login.
+**Pergunta da pesquisa:** como os vídeos curtos de moda feminina que viralizam resolvem o texto (sem cartão e sem gradiente), a fonte, os cortes e o enquadramento?
+**Por que agora:** a Stephanie recusou as versões 2 dos três Reels de teste do unboxing (2026-11-30) pelo acabamento. Os problemas foram:
+- gradiente atrás do texto;
+- fonte fina e engessada (Italiana);
+- cortes bruscos;
+- vídeo descentralizado.
+
+As ideias e os roteiros agradaram. Ver [[Gosto da Stephanie]].
+
+**Onde procurei** (tudo sem login):
+- **Instagram:** páginas "Popular" (`moda-praia`, `moda-resort`, `embalando-pedidos`) e a grade de Reels de 9 perfis.
+- **TikTok:** páginas `/discover/` (`moda-praia`, `moda-resort`, `look-de-praia`, `embalando-pedidos`). Medi uns 200 vídeos pela página pública de cada um.
+- **YouTube:** busca de Shorts com 13 termos ("loja de biquini", "embalando pedidos loja de roupas", "provador loja de roupas feminina" e outros). Medi uns 360 Shorts e a mediana de 15 canais.
+- **Apoio:** trends da semana da Later e as fontes equivalentes da Kapwing.
+
 **Feita com:** a skill `referencias-solara` (primeiro uso, como teste).
 
 Só inspiração: nada de copiar arte, frase, música ou marca de ninguém. As folhas de quadros estão em `Referências/quadros/` e ficam só neste computador.
 
 ## Resumo em 3 lições
-1. **Câmera parada, peça no centro, quase nenhum corte.** Quatro dos nove vídeos são uma tomada só, e os outros cortam de 2 a 6 vezes. O corte não aparece porque a câmera nunca mexe: o que muda é a cena (a mão traz a peça, a cortina abre, a roupa troca na mesma pose).
-2. **Texto pequeno, fonte do próprio Instagram, letra branca com sombra curta.** Ninguém usa cartão nem escurecido na tela. A frase tem 1 ou 2 linhas, fica no meio da tela, por cima da peça ou das mãos, e termina com emoji do iPhone. Três dos nove nem têm texto.
-3. **O gancho é a ação já começando mais uma frase em primeira pessoa**, de história ou convite ("embalando o primeiro pedido", "vem embalar comigo?", "como chega pra mim"). Nada de anúncio nem de logo no começo.
+1. **Câmera parada (ou uma caminhada contínua), peça no centro, quase nenhum corte.** Nas três plataformas, 6 dos 16 vídeos são uma tomada só, e os outros cortam de 1 a 6 vezes. O corte não aparece porque a câmera nunca muda de lugar. O que muda é a cena: a mão traz a peça, a cortina abre, a roupa troca na mesma pose.
+2. **Texto pequeno com a fonte do próprio aplicativo, letra branca com sombra curta ou contorno fino.** Ninguém usa cartão nem escurece a tela. A frase tem 1 ou 2 linhas e fica no meio da tela, por cima da peça ou das mãos. No TikTok, o contorno escuro é um pouco mais forte. Cinco dos dezesseis vídeos nem têm texto na tela.
+3. **O gancho é a ação já começando, com uma frase em primeira pessoa**, de história, convite ou pergunta de cliente ("embalando o primeiro pedido", "vem embalar comigo?"). O "embalando pedido" viralizou nas três plataformas. E um formato do TikTok e do YouTube serve direto para a Solara, que é loja física: o **caminho até a loja numa tomada só**. Foi 122× os seguidores numa loja do TikTok, 47× em outra e 211× os inscritos no YouTube.
 
 ## As referências
-| # | Perfil | O que é | Views | Conta | Duração | Cortes |
-|---|---|---|---|---|---|---|
-| 1 | @cris___closet | primeiro pedido embalado | 450 mil | 180× os seguidores | 26 s | 0 |
-| 2 | @veraomoda.praia | look de praia montado na mesa | 483 mil | 106× os seguidores | 41 s | 5 |
-| 3 | @useanaq | convite para embalar um pedido | 328 mil | 37× os seguidores | 23 s | 5 |
-| 4 | @meulookplusofc | trocas de look no mesmo lugar | 499 mil | 36× os seguidores | 13 s | 6 |
-| 5 | @usee_sirena | como chega pra mim × pra vocês | 7,7 mil | 4× os seguidores | 16 s | 2 |
-| 6 | @lojado_mano | maiô mostrado de perto | 23,6 mil | 3× os seguidores | 10 s | 0 |
-| 7 | @adorofarm | caixa de presente vista de cima | 926 mil | 4× a mediana do perfil | 18 s | 3 |
-| 8 | @mondayswimwear | loop curto na praia | 487 mil | 28× a mediana do perfil | 6 s | 3 |
-| 9 | @biquinisdafabi | cortina do provador abrindo | 62,7 mil | 5× a mediana do perfil | 10 s | 0 |
+| # | Plataforma | Perfil | O que é | Views | Conta | Duração | Cortes |
+|---|---|---|---|---|---|---|---|
+| 1 | Instagram | @cris___closet | primeiro pedido embalado | 450 mil | 180× os seguidores | 26 s | 0 |
+| 2 | Instagram | @veraomoda.praia | look de praia montado na mesa | 483 mil | 106× os seguidores | 41 s | 5 |
+| 3 | Instagram | @useanaq | convite para embalar um pedido | 328 mil | 37× os seguidores | 23 s | 5 |
+| 4 | Instagram | @meulookplusofc | trocas de look no mesmo lugar | 499 mil | 36× os seguidores | 13 s | 6 |
+| 5 | Instagram | @usee_sirena | como chega pra mim × pra vocês | 7,7 mil | 4× os seguidores | 16 s | 2 |
+| 6 | Instagram | @lojado_mano | maiô mostrado de perto | 23,6 mil | 3× os seguidores | 10 s | 0 |
+| 7 | Instagram | @adorofarm | caixa de presente vista de cima | 926 mil | 4× a mediana do perfil | 18 s | 3 |
+| 8 | Instagram | @mondayswimwear | loop curto na praia | 487 mil | 28× a mediana do perfil | 6 s | 3 |
+| 9 | Instagram | @biquinisdafabi | cortina do provador abrindo | 62,7 mil | 5× a mediana do perfil | 10 s | 0 |
+| 10 | TikTok | @brasilmodapraia | como chegar na loja, andando | 54,7 mil | 122× os seguidores | 43 s | 0 |
+| 11 | TikTok | @brasilmodapraia | pergunta de cliente + resposta na letra da música | 27,7 mil | 62× os seguidores | 13 s | 1 |
+| 12 | TikTok | @_nyedsstore | embalando pedido, câmera fixa | 165,8 mil | 188× os seguidores | 60 s | 2 |
+| 13 | TikTok | @sissiconfeccoes | caminho pelo shopping até a loja, falando | 33,1 mil | 47× os seguidores | 62 s | 0 |
+| 14 | YouTube | @Loja.gracieli | entrando na lojinha em casa | 253 mil | 211× os inscritos | 15 s | 0 |
+| 15 | YouTube | @bemviverfeminino | tela dividida "casual × elegante" | 750 mil | 278× os inscritos (300× a mediana) | 16 s | 3 |
+| 16 | YouTube | @_vitrinedadri | embalando pedido de cima | 50 mil | 982× os inscritos | 26 s | 5 |
 
-"Conta" = views ÷ seguidores (lojas pequenas) ou views ÷ mediana de views do próprio perfil (marcas com mais de 100 mil seguidores). Cortes medidos quadro a quadro pelo ajudante da skill e conferidos na folha.
+"Conta" = views ÷ seguidores ou inscritos (lojas pequenas), ou views ÷ mediana de views do próprio perfil (marcas com mais de 100 mil seguidores). Os cortes foram medidos quadro a quadro pelo ajudante da skill e conferidos na folha. No TikTok e no YouTube, também conferi as curtidas: todos os aprovados têm entre 1,6% e 5,8% de curtidas por view, sinal de que as views não vieram de anúncio pago.
+
+## Fichas do Instagram (Reels)
 
 ### 1. @cris___closet: o primeiro pedido
 Link: https://www.instagram.com/cris___closet/reel/Da0lZv_uOoB/ · 15/07/2026 · 450 mil views, 2,5 mil seguidores (180×), 16 mil curtidas · folha: `quadros/2026-11-30-cris_closet-primeiro-pedido.jpg` e `quadros/2026-11-30-cris_closet-texto.jpg`
@@ -195,11 +216,154 @@ Link: https://www.instagram.com/biquinisdafabi/reel/Db3VIzexC9l/ · 10/08/2026 �
 | Legenda e chamada final | "A saia que combina com qualquer momento, da praia ao rolê" e chamada de compra. |
 | Por que funcionou | A revelação acontece sem corte nenhum; a simetria deixa a cena calma e centralizada. |
 
+## Fichas do TikTok
+Achados nas páginas públicas `/discover/moda-praia`, `/discover/look-de-praia` e `/discover/embalando-pedidos`. Números tirados da página pública de cada vídeo.
+
+### 10. @brasilmodapraia: como chegar na loja
+Plataforma: TikTok · Link: https://www.tiktok.com/@brasilmodapraia/video/7575208282822905096 · 21/11/2025 · 54,7 mil views, 448 seguidores (122×), 1,7% de curtidas · folha: `quadros/2026-11-30-tiktok-brasilmodapraia-como-chegar.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | A fachada do centro de compras, com o nome da loja e um alfinete de mapa na tela. A pessoa já está andando. |
+| Formato ou trend | "Como chegar na nossa loja": o caminho de fora até a porta da loja. |
+| Duração | 43 s. |
+| Cortes e ritmo | Nenhum. Uma caminhada contínua. |
+| Transição | Não há. Cada indicação ("5º corredor, à esquerda") entra na tela quando a pessoa chega ao ponto. |
+| Enquadramento e centro | Câmera na mão, na altura dos olhos, sempre apontada para a frente. O corredor fica no centro e puxa o olhar. |
+| Fonte | Sem serifa condensada e grossa para as indicações; o nome da loja em letra serifada só no começo. |
+| Cor do texto e legibilidade | Amarela, grossa, com um traço vermelho sublinhando. O número da loja aparece circulado em vermelho no fim. Lê bem por ser curta e grossa. |
+| Emoji | O alfinete de mapa. |
+| Áudio | Música em alta no TikTok ("Posso Até Não Te Dar Flores"). |
+| Legenda e chamada final | Endereço e convite para visitar. |
+| Por que funcionou | Resolve uma dúvida real ("onde fica?") e quem assiste se sente indo junto. **Serve direto para a Solara**, que tem loja física e um ponto de referência fácil (em frente à D Casa). As cores amarela e vermelha não são da Solara: tirar a ideia, não o visual. |
+
+### 11. @brasilmodapraia: a pergunta da cliente e a resposta na música
+Plataforma: TikTok · Link: https://www.tiktok.com/@brasilmodapraia/video/7579280159753243911 · 02/12/2025 · 27,7 mil views, 448 seguidores (62×), 2,6% de curtidas · folha: `quadros/2026-11-30-tiktok-brasilmodapraia-talvez.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | Uma pergunta de cliente na tela, com a câmera já passando pelas araras. |
+| Formato ou trend | Pergunta e resposta: a resposta é a própria frase da música em alta. |
+| Duração | 13 s. |
+| Cortes e ritmo | 1 corte, aos 11,4 s. |
+| Transição | O corte cai junto com a virada da música. |
+| Enquadramento e centro | Câmera na mão andando entre as araras; as peças passam pelo centro. |
+| Fonte | Pergunta na "Clássica" do TikTok (sem serifa, grossa); a resposta em caixa alta, condensada e inclinada. |
+| Cor do texto e legibilidade | Branca com contorno preto fino. Sem cartão. |
+| Emoji | Brilhos na resposta. |
+| Áudio | Música em alta, a mesma frase que aparece escrita. |
+| Legenda e chamada final | Curta, com hashtags. |
+| Por que funcionou | A frase na tela casa com a música, e quem conhece a música termina a frase de cabeça. Funciona só enquanto a música estiver em alta. |
+
+### 12. @_nyedsstore: embalando pedido com a câmera parada
+Plataforma: TikTok · Link: https://www.tiktok.com/@_nyedsstore/video/7617234519074016533 · 14/03/2026 · 165,8 mil views, 880 seguidores (188×), 4,8% de curtidas · folha: `quadros/2026-11-30-tiktok-nyedsstore-embalando.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | Mãos já mexendo na embalagem rosa da loja sobre a mesa preta. |
+| Formato ou trend | "Embalando pedido". |
+| Duração | 60 s. |
+| Cortes e ritmo | 2 cortes, que não se notam. |
+| Transição | Como a câmera não mexe, o corte só pula um trecho do embrulho. |
+| Enquadramento e centro | Tripé fixo, de lado e um pouco de cima (três quartos), sobre a mesa. O pacote fica no centro o tempo todo. |
+| Fonte | Nenhum texto na tela; a frase fica só na legenda do post. |
+| Cor do texto e legibilidade | Não se aplica. O contraste vem da cena: embalagem rosa sobre mesa preta. |
+| Emoji | Nenhum na tela. |
+| Áudio | Não anotei. |
+| Legenda e chamada final | Convite carinhoso sobre receber o pedido com amor. |
+| Por que funcionou | Embalagem bonita, com a cor da loja, e a sequência inteira sem pressa. Prova que o "embalando pedido" também é forte no TikTok. |
+
+### 13. @sissiconfeccoes: o caminho até a loja, falando
+Plataforma: TikTok · Link: https://www.tiktok.com/@sissiconfeccoes/video/7574399128608853256 · 19/11/2025 · 33,1 mil views, 700 seguidores (47×), 5,8% de curtidas · folha: `quadros/2026-11-30-tiktok-sissi-caminho-loja.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | A dona, com microfone de lapela, já andando e falando para a câmera. |
+| Formato ou trend | "Vem comigo até a loja", com narração. |
+| Duração | 62 s. |
+| Cortes e ritmo | Nenhum. Uma tomada só. |
+| Transição | Não há. A caminhada leva do corredor do shopping até a vitrine da loja. |
+| Enquadramento e centro | Câmera na mão, de frente para ela, que fica no centro; no fim, a vitrine toma o centro. |
+| Fonte | Legenda automática do que ela fala. |
+| Cor do texto e legibilidade | Branca, pequena, sem cartão. |
+| Emoji | Nenhum na tela. |
+| Áudio | A voz dela. |
+| Legenda e chamada final | Convite para conhecer a loja. |
+| Por que funcionou | Gente de verdade, a dona, mostrando o caminho. Tem a maior taxa de curtidas dos 16 (5,8%). Junto com a referência 10, confirma o formato. |
+
+## Fichas do YouTube (Shorts)
+Achados na busca de Shorts do YouTube. Views, curtidas e inscritos tirados da página pública do vídeo. A mediana é a dos cerca de 48 Shorts mais recentes do canal.
+
+### 14. Loja.gracieli: entrando na lojinha
+Plataforma: YouTube Shorts · Link: https://www.youtube.com/shorts/sJTetNiriEs · 21/08/2021 · 253 mil views, 1,2 mil inscritos (211×; mediana do canal 1,5 mil), 3,9% de curtidas · folha: `quadros/2026-11-30-youtube-gracieli-tour-loja.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | A porta da loja se abrindo, a câmera entrando. |
+| Formato ou trend | Tour pela loja ("minha lojinha de roupas em casa"). |
+| Duração | 15 s. |
+| Cortes e ritmo | Nenhum. |
+| Transição | Não há. A câmera anda da porta até as araras. |
+| Enquadramento e centro | Câmera na mão, na altura do peito, sempre para a frente; termina com as araras no centro. |
+| Fonte | Nenhum texto, só uma figurinha. |
+| Cor do texto e legibilidade | Não se aplica. |
+| Emoji | Nenhum. |
+| Áudio | Não anotei. |
+| Legenda e chamada final | Só o título. |
+| Por que funcionou | Curiosidade de "ver por dentro" e nada atrapalhando. É de 2021: o formato é antigo, mas o mesmo apareceu viral no TikTok em 2025 (referências 10 e 13). |
+
+### 15. bemviverfeminino: casual × elegante em tela dividida
+Plataforma: YouTube Shorts · Link: https://www.youtube.com/shorts/hYWOhjXdbdA · 01/05/2024 · 750 mil views, 2,7 mil inscritos (278×; 300× a mediana do canal, 2,5 mil), 1,8% de curtidas · folha: `quadros/2026-11-30-youtube-bemviver-casual-elegante.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | A tela já dividida em duas, com o rótulo de cada lado. |
+| Formato ou trend | Mesma peça base usada de dois jeitos, lado a lado. |
+| Duração | 16 s. |
+| Cortes e ritmo | 3 cortes, iguais nos dois lados. |
+| Transição | Os dois lados trocam juntos, na mesma pose. |
+| Enquadramento e centro | Tripé fixo, corpo inteiro centralizado em cada metade, mesma escala dos dois lados. |
+| Fonte | Sem serifa grossa, em caixa alta, no alto da tela. |
+| Cor do texto e legibilidade | Branca com sombra suave, sem cartão. |
+| Emoji | Nenhum na tela. |
+| Áudio | Não anotei. |
+| Legenda e chamada final | Convite para seguir o canal no fim. |
+| Por que funcionou | A comparação é rápida de entender e dá vontade de escolher um lado. **Combina com o "da praia ao fim de tarde" da Solara**: a mesma saída ou o mesmo biquíni com duas composições. |
+
+### 16. Vitrine da Dri: embalando de cima
+Plataforma: YouTube Shorts · Link: https://www.youtube.com/shorts/k4qMEMPOq6U · 06/11/2022 · 50 mil views, 51 inscritos (982×; mediana do canal 363), 1,6% de curtidas · folha: `quadros/2026-11-30-youtube-vitrinedadri-embalando.jpg`
+
+| Ponto | Como é |
+|---|---|
+| Gancho (1º segundo) | Vista de cima, a peça já sobre um tapete branco felpudo. |
+| Formato ou trend | "Embalando pedido". |
+| Duração | 26 s. |
+| Cortes e ritmo | 5 cortes. |
+| Transição | Cortes secos no fim de cada etapa, com a câmera no mesmo lugar. |
+| Enquadramento e centro | Câmera de cima, parada; a peça e o pacote no centro do tapete. |
+| Fonte | Legenda pequena da narração, embaixo. |
+| Cor do texto e legibilidade | Branca, pequena, sem cartão. |
+| Emoji | Nenhum na tela. |
+| Áudio | Narração. |
+| Legenda e chamada final | Termina com a tela final padrão do CapCut. |
+| Por que funcionou | Um canal de 51 inscritos chegou a 50 mil só com o embrulho bem enquadrado. O "embalando pedido" viralizou nas três plataformas. |
+
 ## Descartadas (e por quê)
+**Instagram**
 - @frankiesbikinis, 7,3 mi views (https://www.instagram.com/frankiesbikinis/reel/DWWpo7_Dpf4/): colaboração com uma cantora famosa. As views vêm da celebridade.
 - @hunzag, 374 mil (https://www.instagram.com/burberry/reel/DXoRgVogFJY/): o Reels é da Burberry, em parceria. As views não são do perfil.
 - @mikaelyoliverachadinhos, 795 mil: o gancho é o preço ("moda praia R$ 15"); só 2× os seguidores. Não analisado.
 - @clzeballos, 46,7 mil com 693 seguidores (67×): embalando pedido, mas o vídeo tem 100 s. Ficou para outra pesquisa.
+
+**TikTok**
+- @garimpofeminino.oficial: perfil de "achadinhos" (afiliado), as views vêm do preço e do link. Folha guardada só para lembrar: `quadros/2026-11-30-tiktok-garimpofeminino-maio.jpg`.
+- @cida_diego2: o vídeo tem link de produto da loja do TikTok (afiliado).
+- @helenaoliveirabc: repostagem do vídeo de outra pessoa.
+- Vários vídeos de `/discover/loja-de-biquini` e parecidos: essas páginas não existem e caem no feed geral, com vídeos que não são de moda.
+
+**YouTube**
+- Azulô (@azulomodapraia), 1,28 mi views e 0,5% de curtidas; PANŌ (@UsePano), 1,5 mi views e 8 curtidas; @charmepraiano, 683 mil e 0,1%: anúncios pagos. Com menos de 1% de curtidas, as views foram compradas. Folha do Azulô guardada só como exemplo: `quadros/2026-11-30-youtube-azulo-camisao.jpg`.
+- @Keira.R, @davidcstt_ e @raquelneryof: pareciam canais pequenos, mas têm de 1 a 6 milhões de inscritos. Sem viralização real.
 
 ## Comparação dentro do mesmo perfil
 - **Usee Sirena** (análise anterior): os mais vistos têm frase de humor ou de identificação desde o primeiro segundo; os menos vistos são longos, de câmera parada sem virada, ou com "corre".
@@ -222,7 +386,7 @@ Para o próximo Reels (vale para refazer os três testes do unboxing, cujas idei
 - 1 ou 2 linhas, até 8 palavras, frase curta em primeira pessoa. Texto entrando palavra por palavra, como a referência 6, dá ritmo sem cartão.
 
 **Cortes**
-- De 0 a 5 cortes num vídeo de 10 a 25 s. Uma tomada só também funciona (4 das 9 referências).
+- De 0 a 5 cortes num vídeo de 10 a 25 s. Uma tomada só também funciona (6 das 16 referências, nas três plataformas).
 - Corte só no fim de um gesto: quando a mão sai do quadro, quando a peça já saiu do saquinho, quando a ecobag fecha. Assim o corte parece continuação.
 - Corte seco. Sem fusão escurecida e sem efeito de transição.
 - Para o vídeo da embalagem que já existe: escolher menos trechos, mais longos, e cortar nos momentos em que a mão sai.
@@ -237,13 +401,17 @@ Para o próximo Reels (vale para refazer os três testes do unboxing, cujas idei
 
 **Emoji:** do iPhone, 1 a 3, no fim da frase.
 
+**Quando o mesmo vídeo for também para o TikTok ou o YouTube:** a receita é a mesma. No TikTok, a letra branca pode levar um contorno escuro fino no lugar da sombra (referência 11), e a frase pode casar com a música em alta escolhida no aplicativo. No YouTube, o título do Short faz o papel da frase de gancho.
+
 **Não adotar:** "corre" e qualquer urgência (referência 6); preço como gancho; selo piscando de "compre aqui"; pessoa ou cenário feito por IA (referência 4); desconto sem dado real.
 
 **Continua valendo:** logo oficial (nunca redesenhado); sem urgência, sem troca, nada inventado, sem telefone, sem "exclusiva" ou "autoral", sem travessão.
 
 ### Formatos para depois (precisam de filmagem da Stephanie)
-Anotados em [[Pendências da Solara]]: montar um look de praia peça por peça sobre a mesa da loja, com a câmera de cima; embalar um pedido numa tomada só; cortina do provador da loja abrindo com o look pronto.
+Anotados em [[Pendências da Solara]]: montar um look de praia peça por peça sobre a mesa da loja, com a câmera de cima; embalar um pedido numa tomada só; cortina do provador da loja abrindo com o look pronto; "vem comigo até a loja", do ponto de referência (em frente à D Casa) até a porta, numa caminhada só (referências 10, 13 e 14); a mesma peça em duas composições, "praia × fim de tarde", em tela dividida (referência 15).
 
 ## Fontes
 - Trends semanais de Reels: [Later, "Instagram Reels trends"](https://later.com/blog/instagram-reels-trends/), atualizado em 27/11/2026 ("outfit transition" e "fall outfits": câmera no mesmo lugar e o mesmo movimento em cada tomada para a troca parecer contínua).
 - Fontes do Instagram e equivalentes livres: [Kapwing, "How to get new Instagram fonts"](https://www.kapwing.com/resources/about-the-new-instagram-fonts/).
+- Vídeos do TikTok: páginas públicas `tiktok.com/discover/moda-praia`, `/discover/look-de-praia`, `/discover/moda-resort` e `/discover/embalando-pedidos`, e a página de cada vídeo.
+- Shorts do YouTube: busca pública com o filtro de Shorts, a página de cada vídeo e a aba Shorts de cada canal (para a mediana).

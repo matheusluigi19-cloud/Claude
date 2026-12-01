@@ -25,5 +25,23 @@ Perfis já olhados, com o que renderam. Comece pelos de "rende bem". Números do
 ## Páginas "Popular" que existem (sem login)
 `/popular/moda-praia/`, `/popular/moda-resort/`, `/popular/embalando-pedidos/`. Não existem: `/popular/biquini/`, `/popular/loja-de-biquini/`.
 
+## TikTok
+| Perfil | O que é | Visto em | Melhor resultado |
+|---|---|---|---|
+| @brasilmodapraia | loja de moda praia num centro de compras do Rio | 2026-11-30 | "como chegar na nossa loja", caminhada numa tomada, 54,7 mil views com 448 seguidores (122×); "talvez você precise de mim", 27,7 mil (62×) |
+
+Páginas `/discover/` que existem (sem login): `moda-praia`, `moda-resort`, `look-de-praia`, `embalando-pedidos`. Caem no feed geral (`/explore`): `loja-de-biquini`, `biquini-viral`, `loja-de-roupas-femininas`, `embalando-pedidos-loja-de-roupa`.
+
+Não servem de referência (afiliado, "achadinhos", repostagem): @garimpofeminino.oficial, @cida_diego2 (link de produto da loja do TikTok), @helenaoliveirabc (reposta vídeo de outra pessoa).
+
+## YouTube (Shorts)
+| Canal | O que é | Visto em | Melhor resultado |
+|---|---|---|---|
+| @Loja.gracieli | loja de roupa em casa | 2026-11-30 | "minha lojinha de roupas em casa", volta pela loja numa tomada, 253 mil com 1,2 mil inscritos (211×), 3,9% de curtidas (2021) |
+| @bemviverfeminino | dicas de look | 2026-11-30 | "casual × elegante" em tela dividida, 750 mil com 2,7 mil inscritos (278×; 300× a mediana de 2,5 mil), 1,8% (2024) |
+| @_vitrinedadri | loja virtual pequena | 2026-11-30 | "embalando pedido" de cima, 50 mil com 51 inscritos, 1,6% (2022) |
+
+Anúncio pago, não viral (menos de 1% de curtidas): @azulomodapraia (Azulô, 1,28 mi, 0,5%), @UsePano (PANŌ, 1,5 mi, 8 curtidas), @charmepraiano (683 mil, 0,1%). Canais grandes que parecem pequenos se o "milhões" for lido errado: @Keira.R (6,36 mi), @davidcstt_ (5,94 mi), @raquelneryof (1,04 mi).
+
 ## Perfis que não são o que parecem
 @oseree e @salinas_rio são contas pessoais com o mesmo nome de marcas; o perfil oficial tem outro @.

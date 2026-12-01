@@ -1,23 +1,36 @@
-// Ajudante da skill referencias-solara. Só lê o que a página pública já mostra.
-// Não clica em seguir, curtir nem comentar, e não chama nenhuma API interna do Instagram.
+// Ajudante da skill referencias-solara (Instagram, TikTok e YouTube). Só lê o que a página pública já mostra.
+// Não clica em seguir, curtir, comentar nem se inscrever, e não chama nenhuma API interna.
 //
-// COMO CARREGAR (o Instagram bloqueia eval nas páginas de Reels, mas aceita script "blob:"):
-// 1) Uma vez por pesquisa, guarde o arquivo no navegador: no javascript_tool, rode
+// COMO CARREGAR (o localStorage é separado por site: faça o passo 1 uma vez em cada site):
+// 1) Guarde o arquivo no navegador: no javascript_tool, rode
 //      localStorage.setItem('__solara_js', String.raw`<cole aqui o texto deste arquivo, da linha "window.__solara" até o fim>`)
-//    (o arquivo não tem crase nem "${", então cabe inteiro no String.raw).
-// 2) Em cada página nova do instagram.com, carregue com:
+//    (o arquivo não tem crase nem "${", então cabe inteiro no String.raw; os comentários podem ficar de fora).
+// 2) Em cada página nova, carregue:
+//    - TikTok e YouTube:  eval(localStorage.getItem('__solara_js'))
+//    - Instagram (bloqueia eval nas páginas de Reels, mas aceita script "blob:"):
 //      await new Promise(r=>{const s=document.createElement('script');s.src=URL.createObjectURL(new Blob([localStorage.getItem('__solara_js')],{type:'text/javascript'}));s.onload=r;s.onerror=r;document.head.appendChild(s)})
 //
 // FUNÇÕES (window.__solara):
+//   Instagram
 //   await __solara.perfil()          na grade /<perfil>/reels/: seguidores + views de cada Reels,
 //                                    mediana e quanto cada um rende em relação aos seguidores e à mediana
 //   await __solara.legenda(id)       legenda, curtidas, comentários, data e dono de um Reels (og:description)
-//   __solara.cortes()                na página do Reels: duração, momentos de corte, tamanho de cada tomada
+//   __solara.audio()                 nome e link do áudio (/reels/audio/<id>/)
+//   TikTok (em qualquer página do tiktok.com)
+//   __solara.linksTiktok()           na página /discover/<tema> (role antes): links dos vídeos
+//   await __solara.tiktok(link)      views, curtidas, seguidores, × seguidores, duração, data, texto, áudio
+//   __solara.tiktokLista(links)      o mesmo para uma lista; rode SEM await e leia window.__lista
+//   YouTube (em qualquer página do youtube.com)
+//   await __solara.youtubeBusca([termos])  ids de Shorts da busca com filtro "Shorts"
+//   await __solara.youtube(id)       views, curtidas (% por view), inscritos, × inscritos, duração, data, título, canal
+//   __solara.youtubeLista(ids)       o mesmo para uma lista; rode SEM await e leia window.__lista
+//   await __solara.youtubeCanal('/@canal')  mediana de views dos Shorts recentes do canal
+//   Nas três, na página do vídeo
+//   __solara.cortes()                duração, momentos de corte, tamanho de cada tomada (rode SEM await)
 //   await __solara.folha(tempos, colunas, largura)
 //                                    desenha uma folha de quadros por cima da página (depois: screenshot).
-//                                    Sem tempos: 12 quadros espalhados. Para ler a fonte: folha([t1, t2], 2, 600)
-//                                    e use computer zoom na região [0,0,800,600]. Clicar na folha fecha.
-//   __solara.audio()                 nome e link do áudio (/reels/audio/<id>/)
+//                                    Sem tempos: 12 quadros espalhados. Para ler a fonte: folha([t1, t2], 2, 400)
+//                                    e use computer zoom na região do texto. Clicar na folha fecha.
 
 window.__solara = {
   esperar(ms) { return new Promise(r => setTimeout(r, ms)); },
@@ -81,7 +94,10 @@ window.__solara = {
       curtidasPct: v ? +(100 * it.stats.diggCount / v).toFixed(1) : null, seguidores: seg,
       xSeguidores: seg ? +(v / seg).toFixed(1) : null, duracao: it.video.duration,
       data: new Date(it.createTime * 1000).toISOString().slice(0, 10), texto: (it.desc || '').slice(0, 120),
-      audio: it.music && (it.music.title + ' / ' + it.music.authorName) };
+      audio: it.music && (it.music.title + ' / ' + it.music.authorName),
+      // link de produto da loja do TikTok (âncora tipo 35) = vídeo de afiliado ou "achadinho": descartar
+      linkDeProduto: (it.anchors || []).some(a => a.type === 35), anuncio: !!it.isAd,
+      bio: (it.author.signature || '').slice(0, 100) };
   },
 
   async tiktokLista(hrefs, pausa = 300) {
@@ -209,4 +225,4 @@ window.__solara = {
     return [...document.querySelectorAll('a[href*="/audio/"], a[href*="/reels/audio/"]')].map(a => ({ nome: a.innerText.trim(), link: a.getAttribute('href') }));
   }
 };
-'ajudante pronto: __solara.perfil(), .legenda(id), .cortes(), .folha(), .audio()';
+'ajudante pronto: Instagram perfil() legenda() audio(); TikTok linksTiktok() tiktok() tiktokLista(); YouTube youtubeBusca() youtube() youtubeLista() youtubeCanal(); todos cortes() folha()';
