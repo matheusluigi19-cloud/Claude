@@ -4,7 +4,8 @@ Uso:
   python ferramentas/reels/novo-reels.py criativos/AAAA-MM-DD-nome
 
 Copia ferramentas/reels/modelo/ para criativos/AAAA-MM-DD-nome/trabalho/reels/
-(fontes, GSAP e logos já dentro de assets/). Depois edite trabalho/reels/index.html.
+(fontes, estilos.css, emojis do iPhone, GSAP e logos já dentro de assets/). Antes, leia
+ferramentas/reels/estilos.md (acabamento fixo, cardápio aprovado e rodízio). Depois edite trabalho/reels/index.html.
 
 Para renderizar (de dentro de trabalho/reels/):
   npx --yes hyperframes@0.10.2 snapshot --at 1,3,5     quadros para conferir

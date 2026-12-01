@@ -1,21 +1,21 @@
 <!doctype html>
 <!-- MODELO DE REELS (hyperframes, 1080 × 1920, 30 fps).
+     Antes de mexer: ferramentas/reels/estilos.md (acabamento fixo, cardápio aprovado e rodízio).
      Regras do hyperframes:
        - #root com data-composition-id, data-duration (segundos), data-width, data-height.
        - Cada cena é um elemento com class="clip" e data-start / data-duration (segundos).
        - As animações ficam numa timeline GSAP pausada registrada em window.__timelines["main"].
-       - Tudo o que o vídeo usa (fontes, logos, fotos, música) fica DENTRO desta pasta (assets/).
-     Áreas seguras: nada importante nos 250 px de cima e nos 340 px de baixo. -->
+       - Tudo o que o vídeo usa (fontes, logos, fotos, emojis, música) fica DENTRO desta pasta (assets/).
+     Áreas seguras: nada importante nos 250 px de cima e nos 340 px de baixo.
+     Estilos aprovados (assets/estilos.css): e2-2, e6-2, e7 (7.1, 7.4, 7.6), e8-3, e13-1.
+     Texto sobre vídeo: direto na imagem, sem cartão, faixa creme ou escurecido atrás. -->
 <html lang="pt-BR" data-resolution="portrait">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1080, height=1920" />
 <script src="assets/gsap.min.js"></script>
+<link rel="stylesheet" href="assets/estilos.css" />
 <style>
-  @font-face { font-family: "Italiana"; src: url("assets/fontes/Italiana-Regular.ttf"); }
-  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Regular.ttf"); font-weight: 400; }
-  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Bold.ttf"); font-weight: 700; }
-
   :root {
     --creme: #FCFDF5; --parede: #F7F3E8; --azul: #64A6C9; --azul-logo: #5598B3; --azul-fundo: #2F5D74;
     --marinho: #17323F; --marrom: #5E3416; --marrom-suave: #7A5A44;
@@ -23,61 +23,47 @@
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
   html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--creme); }
-  #root { position: relative; width: 100%; height: 100%; font-family: "Work Sans", sans-serif; color: var(--marrom); }
-
-  .cena { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-          text-align: center; gap: 40px; padding: 250px 90px 340px; }
-  .fundo-creme { background: var(--creme); color: var(--marrom); }
-  .fundo-azul  { background: var(--azul); color: var(--marinho); }    /* texto sobre Azul Solara é Marinho */
-  .fundo-escuro{ background: var(--azul-fundo); color: var(--creme); }
-
-  .titulo { font-family: "Italiana", serif; font-weight: 400; line-height: 1.02; font-size: 150px; }
-  .titulo em { font-style: normal; color: var(--azul-logo); }
-  .rotulo { text-transform: uppercase; letter-spacing: .16em; font-size: 28px; color: var(--marrom-suave); }
-  .texto  { font-size: 46px; line-height: 1.4; }
-  .filete { width: 240px; height: 2px; background: linear-gradient(90deg, var(--ouro-claro), var(--ouro-escuro)); }
-  .assinatura { font-family: "Italiana", serif; font-size: 80px; }
-  .sol  { width: 300px; }
-  .logo { width: 620px; }
-  /* Foto em tela cheia: <div class="cena foto" style="background-image:url('assets/fotos/peca.jpg')"> */
-  .foto { background: var(--parede) center / cover no-repeat; justify-content: flex-end; }
-  .faixa { background: var(--creme); color: var(--marrom); padding: 36px 56px; border-radius: 6px; }
+  #root { position: relative; width: 100%; height: 100%; color: var(--marrom); }
+  .cena { position: absolute; inset: 0; }
+  .fundo-creme { background: var(--parede); }
 </style>
 </head>
 <body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="6" data-width="1080" data-height="1920">
 
-  <!-- CENA 1 (0 s a 3,4 s) -->
-  <div id="c1" class="cena fundo-creme clip" data-start="0" data-duration="3.4" data-track-index="0">
-    <img class="sol" src="assets/marca/sol.svg" alt="">
-    <div class="rotulo">Oi, madames!</div>
-    <h1 class="titulo">Chegaram<br><em>peças novas</em></h1>
-    <div class="filete"></div>
-    <p class="texto">Venha provar com calma</p>
+  <!-- CENA 1 (0 s a 3,4 s), exemplo no estilo 8.3 sobre fundo liso.
+       Com vídeo: <div class="cena-video e8-3 clip" ...><video src="assets/fotos/base.mp4" muted></video> ...texto... </div> -->
+  <div id="c1" class="cena fundo-creme e8-3 clip" data-start="0" data-duration="3.4" data-track-index="0">
+    <div class="h-bloco" style="top:700px">
+      <span class="h-serif">oi, madames!</span>
+      <span class="h-mao">chegaram novidades</span>
+    </div>
+    <img class="adesivo" src="assets/emoji/hibiscus_1f33a.png" alt="" style="left:860px;top:620px;width:80px;transform:rotate(10deg)">
   </div>
 
-  <!-- CENA FINAL (3 s a 6 s): logo + assinatura -->
-  <div id="c2" class="cena fundo-azul clip" data-start="3" data-duration="3" data-track-index="1">
-    <img class="logo" src="assets/marca/logo-vertical-branco.svg" alt="Madame Solara">
+  <!-- FECHO (3 s a 6 s): logo oficial + assinatura na fonte do estilo do vídeo -->
+  <div id="c2" class="fecho-reels e8-3 clip" data-start="3" data-duration="3" data-track-index="1">
+    <img class="logo" src="assets/marca/logo-vertical-colorido.svg" alt="Madame Solara">
     <div class="assinatura">Você é o seu padrão!</div>
+    <div class="chamada">Chame na DM</div>
   </div>
 
-  <!-- MÚSICA (opcional; só música sem direitos autorais, dentro de assets/):
+  <!-- MÚSICA (opcional; só música com direito de uso, dentro de assets/):
   <audio src="assets/musica.mp3" data-start="0" data-duration="6" data-volume="0.5" data-fade-in="0.5" data-fade-out="1"></audio>
   NARRAÇÃO (opcional): <audio src="assets/voz.wav" data-start="0.3" data-duration="5" data-volume="1"></audio> -->
 </div>
 
 <script>
   const tl = gsap.timeline({ paused: true });
-  // Movimentos calmos (power2/power3.out, 0,6 s a 1 s). Nada de tremer, girar ou piscar.
-  tl.from("#c1 .sol",     { y: 80, opacity: 0, duration: .9, ease: "power3.out" }, 0)
-    .from("#c1 .rotulo",  { opacity: 0, duration: .6 }, .3)
-    .from("#c1 .titulo",  { y: 40, opacity: 0, duration: .9, ease: "power3.out" }, .5)
-    .from("#c1 .filete",  { scaleX: 0, duration: .7, ease: "power2.inOut" }, 1.1)
-    .from("#c1 .texto",   { y: 20, opacity: 0, duration: .6 }, 1.4)
-    .from("#c2",          { opacity: 0, duration: .5 }, 3)
-    .from("#c2 .logo",    { scale: .92, opacity: 0, duration: 1, ease: "power2.out" }, 3.2)
-    .from("#c2 .assinatura", { y: 20, opacity: 0, duration: .7 }, 3.9);
+  // Movimentos calmos (power2/power3.out, 0,5 s a 0,9 s). Nada de tremer, girar ou piscar.
+  // Traços dos desenhos (classe .traco): tl.fromTo(".traco", {strokeDashoffset: 1}, {strokeDashoffset: 0, duration: .8}, t)
+  tl.from("#c1 .h-serif",  { y: 24, opacity: 0, duration: .7, ease: "power3.out" }, .1)
+    .from("#c1 .h-mao",    { clipPath: "inset(0 100% 0 0)", duration: .9, ease: "power2.out" }, .5)
+    .from("#c1 .adesivo",  { scale: .6, opacity: 0, duration: .5, ease: "back.out(2)" }, 1.2)
+    .from("#c2",           { opacity: 0, duration: .4 }, 3)
+    .from("#c2 .logo",     { y: 20, opacity: 0, duration: .8, ease: "power2.out" }, 3.2)
+    .from("#c2 .assinatura", { y: 20, opacity: 0, duration: .7 }, 3.7)
+    .from("#c2 .chamada",  { opacity: 0, duration: .6 }, 4.1);
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

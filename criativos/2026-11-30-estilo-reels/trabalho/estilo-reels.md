@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de 13 estilos (A a M) com rodízio; a Stephanie aprovou 2.2 (em minúsculo), 6.2, 7.1, 8.3 e 13.1 em 2026-11-30; demonstrações do 7 curvado (7.4 a 7.9) esperando os números dela, no `_previa/cardapio-escolhidos-e-novos.pdf` (escolhidas + novas)
+situacao: cardápio aprovado em 2026-11-30 (2.2 em minúsculo, 6.2, 7.1, 7.4, 7.6, 8.3 e 13.1); levado para o reels-solara e o kit ferramentas/reels/
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -116,18 +116,20 @@ Palavras dela: "2.2 mas texto todo em minusculo / 6.2 / 8.3 / 7.1 / 13.1 tbm".
 | 6.2 | Rabisco à mão em Azul Fundo | como está |
 | 7.1 | Adesivos de verão (letra alta e estreita, emojis de praia) | como está; pediu também a frase **curvada** (ver 7.4 a 7.9, abaixo) |
 | 8.3 | Bilhete e serifa invertido: serifa pequena em cima, linha à mão grande | como está |
+| 7.4 | 7.1 com a frase em arco para cima | escolhida no PDF dos escolhidos e novos ("7.4 e 7.6") |
+| 7.6 | 7.1 com a frase em onda leve | idem |
 | 13.1 | Faixas de maré azuis | **exceção escolhida por ela:** tem cor atrás de cada palavra, e ela tinha recusado fundo atrás da frase. Aprovou mesmo assim. Vale só para as faixas do 13.1; o cartão creme atrás da frase continua recusado |
 
-Os outros números do PDF continuam no cardápio para o rodízio, mas sem aprovação dela.
+**Cardápio aprovado (2026-11-30): 2.2 (minúsculo), 6.2, 7.1, 7.4, 7.6, 8.3 e 13.1.** É ele que vai para o `reels-solara` e para o kit `ferramentas/reels/`. Das curvas, 7.5, 7.7, 7.8 e 7.9 ficaram de fora. Os outros números do PDF ficam guardados aqui como ideia, sem aprovação dela.
 
 ### Demonstrações do 7 curvado (7.4 a 7.9)
 Pedido dela: "o estilo 7.1 faça algumas demonstrações dele curvado", como nos prints da Usee Sirena (`referencias-stephanie/ref-1.png` e `ref-2.png`), em que a frase segue uma curva suave. Tudo igual ao 7.1 (Libre Caslon Condensed 500, 116 px, minúscula, Creme com sombra ou Cacau na parede, emojis de praia em volta), só muda o caminho da frase:
 
 | Nº | Curva |
 |---|---|
-| 7.4 | arco para cima: as duas linhas sobem no meio |
+| 7.4 | arco para cima: as duas linhas sobem no meio (**aprovada**) |
 | 7.5 | arco para baixo: as linhas fazem um sorriso |
-| 7.6 | onda leve: a frase sobe e desce, como o mar |
+| 7.6 | onda leve: a frase sobe e desce, como o mar (**aprovada**) |
 | 7.7 | só a linha de cima curvada; a de baixo fica reta |
 | 7.8 | arco-íris: curvas mais fortes, uma linha dentro da outra |
 | 7.9 | subindo em curva, da esquerda para a direita |

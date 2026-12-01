@@ -25,6 +25,7 @@ _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
 - 2026-11-30, mesmo cardápio: para escolher, quer **tudo num PDF só, com variantes e números** ("junte tudo num PDF, com os estilos e várias variantes, pra ela poder escolher, numere para ficar mais fácil"). Ela responde dizendo os números (por exemplo 2.1 e 5.3). Bom jeito de mostrar muitas opções de uma vez.
 - 2026-11-30, PDF do cardápio (13 estilos, 1.1 a 13.3): **escolheu 2.2 (editorial nas cores do mar, mas com todo o texto em minúsculo), 6.2 (rabisco à mão em azul do mar), 8.3 (serifa pequena em cima e palavra grande à mão), 7.1 (letra alta e estreita com emojis de praia em volta) e 13.1 (faixas azuis)**. O 13.1 tem cor atrás das palavras: ela escolheu mesmo assim. Pediu o 7.1 com a frase **curvada**, como nos prints da Usee Sirena.
 - 2026-11-30, PDF seguinte: quer que **o PDF novo traga juntos os que ela já escolheu e os novos** ("O pdf que vai vir tem que estar com os modelos que escolhe e as novas"), com os números de antes para os escolhidos. Vale para as próximas rodadas de escolha.
+- 2026-11-30, PDF dos escolhidos e novos: das curvas do 7.1, **escolheu 7.4 (arco para cima) e 7.6 (onda leve)** ("7.4 e 7.6"). Ficaram de fora 7.5 (arco para baixo), 7.7 (só a linha de cima), 7.8 (arco-íris) e 7.9 (subindo em curva). Cardápio aprovado dos Reels: 2.2 (minúsculo), 6.2, 7.1, 7.4, 7.6, 8.3 e 13.1.
 - 2026-11-30, mesmo cardápio: mandou 5 prints de Reels (estilo Usee Sirena) e pediu mais estilos nesse jeito: frase branca no meio da tela com sombra suave, fonte alta e estreita, palavra manuscrita, emojis pequenos de praia em volta.
 
 ## Texto
@@ -39,6 +40,7 @@ _(ritmo, duração, transições)_
   - a **fonte muito fina e engessada** (Italiana);
   - **cortes bruscos e malfeitos**;
   - **vídeos descentralizados** (enquadramento torto ou fora do centro).
+- 2026-11-30, testes de Reels do unboxing: dos 3 roteiros, **ficou com 2**, o recado de Natal e o "Você pediu uma peça... Sim, madame." ("Recada de natal e Você pedir uma peça"). O "Regras da madame" saiu.
 - 2026-11-30, estilo próprio dos Reels (3 caminhos de amostra: legenda simples, editorial, etiquetas): **não quer um estilo único**. "Ela não quer de uma forma só, ela quer coisas diferentes toda vez, ideias novas, mas boas." Cada Reels deve trazer um visual diferente dos anteriores; o que se repete é só o acabamento (centro, cortes, leitura). É a terceira vez que pede novidade ("procure inovar", "coisas diferentes como na Usee Sirena", agora isto): perguntar se vira regra do `reels-solara`.
 - 2026-11-30, mesmo banco de estilos: viu A a F e mandou 5 prints de Reels da Usee Sirena pedindo mais estilos nesse jeito ("faça alguns nesse estilo tambem"). O que ela gostou nas referências: frase branca no meio da tela sem fundo, sobre céu, pôr do sol ou tecido; letra alta e estreita ou serifa clássica, às vezes com uma linha escrita à mão; emojis pequenos espalhados como adesivos; frase amarela com contorno sobre o tecido do biquíni, com estrelinhas; frases mais longas, com personalidade. Viraram os estilos G, H e I (esperando a opinião dela).
 
