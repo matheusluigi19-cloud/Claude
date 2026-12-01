@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de estilos com rodízio, esperando a Stephanie aprovar o cardápio
+situacao: rascunho; banco de 9 estilos (A a I) com rodízio, esperando a Stephanie aprovar o cardápio
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -11,11 +11,11 @@ situacao: rascunho; banco de estilos com rodízio, esperando a Stephanie aprovar
 A Stephanie **não quer um estilo único**: "ela quer coisas diferentes toda vez, ideias novas, mas boas" (2026-11-30). Então os Reels não têm uma cara fixa. Têm duas camadas:
 
 1. **Acabamento fixo** (seção 2): o que faz o vídeo ficar bom, em qualquer estilo. Vem das recusas dela (cartão creme, gradiente, fonte fina, cortes bruscos, vídeo fora do centro) e das referências que viralizaram.
-2. **Cardápio de estilos que gira** (seção 3): seis jeitos de texto já testados (A a F), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
+2. **Cardápio de estilos que gira** (seção 3): nove jeitos de texto já testados (A a I; G, H e I saíram das referências que a Stephanie mandou), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
 
 Continua valendo, sempre: logo oficial (nunca redesenhado, só no fim) e as regras de texto da marca (sem urgência, sem troca, nada inventado, sem telefone, sem "exclusiva" ou "autoral", sem travessão). Para os Reels, ela liberou fonte e cores diferentes ("Para os reels a fonte e algumas cores podem ser diferentes, precisamos mudar bastante").
 
-Prévia: `_previa/contact-sheet.jpg` (as 6 folhas, A a F), `_previa/folha-caminho-a.png` a `-f.png` e `_previa/cenas-grandes.jpg` (as 18 cenas: linha de cima A, B, C; linha de baixo D, E, F). Todas usam os mesmos quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0) e as frases do teste 1, para comparar só o estilo.
+Prévia: `_previa/contact-sheet.jpg` (as 9 folhas: A, B, C / D, E, F / G, H, I), `_previa/folha-caminho-a.png` a `-i.png`, `_previa/cenas-grandes.jpg` (as 18 cenas de A a F) e `_previa/cenas-grandes-ghi.jpg` (as 9 cenas de G, H e I). Todas usam quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0; G, H e I trocam a cena 2 pelo segundo 19,0, com o tecido da peça de perto) e as frases do teste 1, para comparar só o estilo.
 
 ## 1. De onde veio cada escolha (só inspiração, nada copiado)
 
@@ -30,6 +30,7 @@ Prévia: `_previa/contact-sheet.jpg` (as 6 folhas, A a F), `_previa/folha-caminh
 | @usee_sirena, "como chega pra mim × pra vocês" | um corte só, na virada da comparação | corte com motivo |
 | Pasta `Tiktoks que encontrei/` (carrosséis "Mobile Editing Club" e "adpanel") | título grande de letra apertada com palavra em itálico serifado; nota escrita à mão com seta; palavra num bloco de cor; palavra enorme sobre a foto | estilos B (título + itálico + nota), C (bloco de cor), E (palavra gigante) e F (tudo à mão) |
 | Legendas de criadoras de conteúdo (tendência geral de Reels com fala) | palavra da vez destacada enquanto a pessoa fala | estilo D |
+| 5 prints que a Stephanie mandou em 2026-11-30 (`trabalho/referencias-stephanie/`, Reels da Usee Sirena), "faça alguns nesse estilo também" | frase branca no meio da tela, sem fundo, sobre céu, pôr do sol ou tecido, com sombra suave; letra alta e estreita ou serifa clássica, às vezes com uma linha escrita à mão; emojis pequenos espalhados como adesivos; frase amarela com contorno sobre o tecido do biquíni, com estrelinhas | estilos G (letra estreita + adesivos), H (linha à mão + serifa grande) e I (amarelo no tecido + estrelinhas). Frases, cores e marca deles não foram usadas. |
 
 Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-moda-praia.md` e `vault/Madame Solara/Referências de Reels (Usee Sirena).md`.
 
@@ -54,7 +55,7 @@ Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-mod
 
 ### Emoji
 - Sempre o desenho do iPhone (PNG em `trabalho/emoji/`, baixados do Emojipedia, 160 × 160 px). O desenho é da Apple; a Stephanie foi avisada e autorizou em 2026-11-30.
-- 1 a 3 por vídeo. Nunca emoji de outro estilo.
+- 1 a 3 por tela. Só no estilo G vão 2 a 4 por tela, pequenos (55 a 95 px), soltos em volta da frase como adesivos. Nunca emoji de outro estilo.
 
 ### Movimento
 - Entradas calmas (0,5 a 0,9 s, `power2.out` ou `power3.out`): subir 20 a 40 px e aparecer, palavra por palavra, traço que se desenha.
@@ -72,7 +73,7 @@ Logo oficial + "Você é o seu padrão!" + chamada calma ("Chame na DM"). A assi
 - Corte no meio de um gesto, tomada curtinha, fusão escura.
 - Texto por cima do QR code ou da estampa da ecobag.
 - Telefone da ecobag aparecendo (borrar ou recortar).
-- Emoji que não seja do iPhone; mais de 3 emojis.
+- Emoji que não seja do iPhone; mais de 3 emojis por tela (no G, mais de 4).
 - Copiar frase, arte ou música de outro perfil.
 - Urgência ("corre", "últimas unidades"), preço como gancho, selo piscando.
 - **Repetir o estilo dos últimos 3 Reels** (ver seção 4).
@@ -117,11 +118,32 @@ Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado trem
 - Cores: Cacau sobre claro; Creme com sombra sobre escuro.
 - Traços de 7 a 8 px que se desenham como caneta no papel; frase aparece letra por letra.
 
+### G. Adesivos de verão (das referências da Stephanie)
+Frase no meio da tela em letra alta e estreita, sem fundo, e emojis pequenos soltos em volta, como adesivos. Leve e com cara de verão; bom para frases mais longas e com personalidade, e para vídeo sobre céu, mar, pôr do sol ou tecido.
+- Fonte: Libre Caslon Condensed 500, 116 px, letra minúscula.
+- Cores: Creme com sombra suave (`0 2px 12px` preto 45%) sobre tecido, peça ou céu; Cacau na parede clara.
+- Elementos: 2 a 4 emojis do iPhone (hibisco, concha, estrela, coração branco, sol, laço), 55 a 95 px, um pouco tortos.
+- Entrada: a frase entra inteira, subindo de leve; os adesivos aparecem um a um, com um pulinho.
+
+### H. Bilhete e serifa (das referências da Stephanie)
+Duas vozes: uma linha escrita à mão, pequena, em cima, e a parte importante grande, numa serifa clássica e colorida. Elegante e com calor; bom para apresentar a loja, a peça ou uma resposta ("sim, madame.").
+- Fontes: Dancing Script 700, 96 px (à mão); DM Serif Display, 150 px (serifa).
+- Cores: no claro, linha à mão em Cacau e serifa em Terracota; no escuro, linha à mão em Creme e serifa em Sol, as duas com sombra suave.
+- Elementos: 1 emoji do iPhone, pequeno, perto da serifa.
+- Entrada: a linha à mão se escreve da esquerda para a direita; a serifa aparece logo depois.
+
+### I. Amarelo no tecido (das referências da Stephanie)
+Frase inteira em amarelo com contorno fino, por cima do tecido da peça, e estrelinhas azuis em volta. Alegre e direto; bom para peça de perto (biquíni, maiô, tecido) e para pergunta-gancho.
+- Fonte: Poppins SemiBold, 90 px, letra normal.
+- Cores: letra Sol `#F2C14E`, contorno Cacau de 7 px e sombra suave; estrelinhas cheias em Azul Solara `#64A6C9` com borda creme.
+- Elementos: 2 ou 3 estrelinhas de 5 pontas, de tamanhos diferentes. Diferente do D: aqui é a frase toda em amarelo, letra normal e contorno fino.
+- Entrada: a frase aparece de uma vez, crescendo de leve; as estrelinhas surgem uma a uma.
+
 ## 4. Como o rodízio funciona (para o `reels-solara`, depois da aprovação)
 1. Antes das opções de um Reels novo, olhar a tabela "Onde cada estilo já foi usado" (abaixo).
 2. Oferecer **3 opções** de visual: duas do cardápio que **não** apareceram nos últimos 3 Reels, e **uma ideia nova**, inventada para aquele vídeo (nova mistura de fonte, elemento ou jeito de entrar o texto), sempre dentro do acabamento fixo.
-3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C.
-4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio como G, H...; se ela recusar, anotar em "Gosto da Stephanie" o porquê.
+3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C; céu, praia ou frase com personalidade, G; apresentar a loja ou a peça, H; tecido de perto, I.
+4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio com a próxima letra (J, K...); se ela recusar, anotar em "Gosto da Stephanie" o porquê. Referências que ela mandar também viram estilos novos (foi assim com G, H e I).
 5. Registrar aqui qual estilo foi usado em cada Reels entregue.
 
 ### Onde cada estilo já foi usado
@@ -140,8 +162,12 @@ Arquivos em `trabalho/fontes/`, com a licença de cada uma (`*-OFL.txt`). Baixad
 | Caveat | `Caveat-VF.ttf` | B, F |
 | Instrument Serif | `InstrumentSerif-Regular.ttf`, `-Italic.ttf` | testada no B e trocada pela Fraunces (traço fino demais) |
 | Cormorant itálico | `Cormorant-Italic-VF.ttf` | sugerida pela pesquisa; não usada (traço fino, parecido com a Italiana) |
+| Libre Caslon Condensed | `LibreCaslonCondensed-VF.ttf` | G (a Roboto Serif estreita foi testada antes e ficou larga demais) |
+| Dancing Script | `DancingScript-VF.ttf` | H |
+| DM Serif Display | `DMSerifDisplay-Regular.ttf` | H |
+| Poppins SemiBold | `Poppins-SemiBold.ttf` | I |
 
 Cores novas, só nos Reels: Cacau `#3A1F0E`, Terracota `#B4532A`, Sol `#F2C14E`. As outras são da paleta da marca.
 
 ## 6. Como refazer as amostras
-De dentro de `trabalho/`: `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`: `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,23.5 -o ../../_previa/amostras` (24 quadros: cenas 0 a 17, folhas 18 a 23). `python revisar.py <saída.jpg> 0` (ou `9`) junta 9 cenas com as linhas das áreas seguras. Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2).
+De dentro de `trabalho/`: `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`: `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,35.5 -o ../../_previa/amostras` (36 quadros: cenas 0 a 26, folhas 27 a 35). `python revisar.py <saída.jpg> 0` (ou `9`, ou `18`) junta 9 cenas com as linhas das áreas seguras. Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.

@@ -21,6 +21,7 @@ _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
 - 2026-11-30, três testes de Reels com o vídeo da embalagem: **recusou o cartão creme atrás das frases** ("Não gostei desse fundo branco nas fontes"). Quer algo mais inovador, com coisas diferentes como na referência da Usee Sirena ("procure inovar").
 
 - 2026-11-30, cardápio de estilos dos Reels (A a F): **todo elemento tem que ser de praia, mar, luz, sol ou do universo feminino** ("os elementos tem que ser todos relacionados a praia, mar, luz, sol e femino, alguns ai fugiram totalmente do tema da marca"). Vale para emojis, adesivos, desenhos e formas.
+- 2026-11-30, mesmo cardápio: **gostou da etiqueta** (estilo C) e quis ver a frase num **balãozinho de mensagem** ("gosta da ideia da etiqueta e queria ver como ficaria um balçaozinho de mensagem").
 - 2026-11-30, mesmo cardápio: mandou 5 prints de Reels (estilo Usee Sirena) e pediu mais estilos nesse jeito: frase branca no meio da tela com sombra suave, fonte alta e estreita, palavra manuscrita, emojis pequenos de praia em volta.
 
 ## Texto
@@ -36,6 +37,7 @@ _(ritmo, duração, transições)_
   - **cortes bruscos e malfeitos**;
   - **vídeos descentralizados** (enquadramento torto ou fora do centro).
 - 2026-11-30, estilo próprio dos Reels (3 caminhos de amostra: legenda simples, editorial, etiquetas): **não quer um estilo único**. "Ela não quer de uma forma só, ela quer coisas diferentes toda vez, ideias novas, mas boas." Cada Reels deve trazer um visual diferente dos anteriores; o que se repete é só o acabamento (centro, cortes, leitura). É a terceira vez que pede novidade ("procure inovar", "coisas diferentes como na Usee Sirena", agora isto): perguntar se vira regra do `reels-solara`.
+- 2026-11-30, mesmo banco de estilos: viu A a F e mandou 5 prints de Reels da Usee Sirena pedindo mais estilos nesse jeito ("faça alguns nesse estilo tambem"). O que ela gostou nas referências: frase branca no meio da tela sem fundo, sobre céu, pôr do sol ou tecido; letra alta e estreita ou serifa clássica, às vezes com uma linha escrita à mão; emojis pequenos espalhados como adesivos; frase amarela com contorno sobre o tecido do biquíni, com estrelinhas; frases mais longas, com personalidade. Viraram os estilos G, H e I (esperando a opinião dela).
 
 ## Exceções às regras da marca que ela autorizou
 _(data, peça, qual regra e o que ela decidiu)_

@@ -1,13 +1,13 @@
-"""Gera reels/index.html com as amostras dos 3 caminhos de estilo dos Reels.
+"""Gera reels/index.html com as amostras dos caminhos de estilo dos Reels (A a I).
 
 Cada caminho tem 3 cenas (quadros reais do vídeo da embalagem) e uma folha 1080x1920
 que junta as 3 cenas com as fontes, as cores e os elementos.
 Linha do tempo: 1 s por quadro, sem animação (é só para tirar as fotos).
-  0..2  cenas do caminho A   3..5  cenas do B   6..8  cenas do C
-  9     folha A              10    folha B      11    folha C
+  0..26  cenas (3 por caminho, de A a I, em ordem)
+  27..35 folhas A a I
 Uso (de dentro de trabalho/):  python gerar-amostras.py
 Depois, de dentro de trabalho/reels/:
-  npx --yes hyperframes@0.10.2 snapshot --at 0.5,1.5,...,11.5 -o ../../_previa/amostras
+  npx --yes hyperframes@0.10.2 snapshot --at 0.5,1.5,...,35.5 -o ../../_previa/amostras
 """
 from pathlib import Path
 
@@ -149,21 +149,21 @@ def estrelas5(lista, cor="#64A6C9"):
 # ---------- CAMINHO G: adesivos de verão (refs da Stephanie 1, 4 e 5) ----------
 G = [
     ("cena1", '<p class="g-frase escura" style="top:285px">você pediu<br>uma peça.</p>'
-              + adesivo("hibisco", 205, 262, 92, -12) + adesivo("laco", 790, 420, 84, 10) + adesivo("estrela", 255, 470, 58, -6)),
+              + adesivo("hibisco", 130, 262, 92, -12) + adesivo("laco", 830, 420, 84, 10) + adesivo("estrela", 255, 470, 58, -6)),
     ("cena4", '<p class="g-frase" style="top:1010px">tudo isso por<br>uma peça só?</p>'
-              + adesivo("concha", 150, 960, 86, -10) + adesivo("brilho", 830, 955, 66, 0) + adesivo("coracao_branco", 820, 1215, 74, 12)),
+              + adesivo("concha", 150, 960, 86, -10) + adesivo("brilho", 830, 955, 66, 0) + adesivo("coracao_branco", 880, 1235, 70, 12)),
     ("cena3", '<p class="g-frase" style="top:1300px">sim, madame.</p>'
-              + adesivo("sol", 170, 1220, 82, -8) + adesivo("hibisco", 830, 1400, 84, 10)),
+              + adesivo("sol", 120, 1215, 82, -8) + adesivo("hibisco", 880, 1410, 80, 10)),
 ]
 
 # ---------- CAMINHO H: bilhete e serifa (ref da Stephanie 2) ----------
 H = [
     ("cena1", '<div class="h-bloco" style="top:262px"><span class="h-mao">você pediu</span><span class="h-serif">uma peça.</span></div>'
-              + adesivo("hibisco", 850, 420, 72, 10)),
+              + adesivo("hibisco", 890, 330, 72, 10)),
     ("cena4", '<div class="h-bloco claro" style="top:950px"><span class="h-mao">tudo isso por</span><span class="h-serif">uma peça só?</span></div>'
               + adesivo("peixe", 150, 880, 76, -10)),
-    ("cena3", '<div class="h-bloco claro" style="top:1250px"><span class="h-mao">sim,</span><span class="h-serif">madame.</span></div>'
-              + adesivo("concha", 790, 1290, 74, 12)),
+    ("cena3", '<div class="h-bloco" style="top:262px"><span class="h-mao">sim,</span><span class="h-serif">madame.</span></div>'
+              + adesivo("concha", 760, 300, 74, 12)),
 ]
 
 # ---------- CAMINHO I: amarelo no tecido (ref da Stephanie 3) ----------
@@ -274,7 +274,7 @@ FOLHA_KIT = {
       <div class="k-regra">Os traços se desenham como caneta no papel · a frase aparece letra por letra</div>
     """,
     "G": """
-      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:500 64px 'Roboto Serif';font-variation-settings:'wdth' 50,'opsz' 40">Roboto Serif estreita</span></div>
+      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:500 68px 'Libre Caslon Condensed'">Libre Caslon Condensed</span></div>
       <div class="k-cores">
         <span><i style="background:#FCFDF5"></i>Creme<br><small>no tecido e na peça, com sombra suave</small></span>
         <span><i style="background:#3A1F0E"></i>Cacau<br><small>na parede clara</small></span>
@@ -325,7 +325,7 @@ CSS = """
 @font-face { font-family:"Instrument Serif"; src:url("assets/fontes/InstrumentSerif-Regular.ttf"); font-style:normal; }
 @font-face { font-family:"Fraunces"; src:url("assets/fontes/Fraunces-Italic-VF.ttf"); font-style:italic; font-weight:100 900; }
 @font-face { font-family:"Caveat"; src:url("assets/fontes/Caveat-VF.ttf"); font-weight:400 700; }
-@font-face { font-family:"Roboto Serif"; src:url("assets/fontes/RobotoSerif-VF.ttf"); font-weight:100 900; }
+@font-face { font-family:"Libre Caslon Condensed"; src:url("assets/fontes/LibreCaslonCondensed-VF.ttf"); font-weight:400 700; }
 @font-face { font-family:"Dancing Script"; src:url("assets/fontes/DancingScript-VF.ttf"); font-weight:400 700; }
 @font-face { font-family:"DM Serif Display"; src:url("assets/fontes/DMSerifDisplay-Regular.ttf"); }
 @font-face { font-family:"Poppins"; src:url("assets/fontes/Poppins-SemiBold.ttf"); font-weight:600; }
@@ -380,8 +380,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 
 .adesivo { position:absolute; height:auto; filter:drop-shadow(0 3px 5px rgba(0,0,0,.25)); }
 /* G: adesivos de verão */
-.g-frase { position:absolute; left:80px; right:80px; text-align:center; font:500 104px/1.0 "Roboto Serif";
-           font-variation-settings:"wdth" 50, "opsz" 40; letter-spacing:-.01em; color:#FCFDF5;
+.g-frase { position:absolute; left:80px; right:80px; text-align:center; font:500 116px/1.0 "Libre Caslon Condensed"; letter-spacing:0; color:#FCFDF5;
            text-shadow:0 2px 12px rgba(0,0,0,.45), 0 1px 3px rgba(0,0,0,.4); }
 .g-frase.escura { color:#3A1F0E; text-shadow:none; }
 /* H: bilhete e serifa */
@@ -393,7 +392,7 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 /* I: amarelo no tecido */
 .i-frase { position:absolute; left:70px; right:70px; text-align:center; font:600 90px/1.12 "Poppins"; letter-spacing:-.01em;
            color:#F2C14E; -webkit-text-stroke:7px #3A1F0E; paint-order:stroke fill; filter:drop-shadow(0 3px 6px rgba(0,0,0,.35)); }
-.f-nome.g-nome { font:500 120px/1 "Roboto Serif"; font-variation-settings:"wdth" 50, "opsz" 40; letter-spacing:-.01em; }
+.f-nome.g-nome { font:500 108px/1 "Libre Caslon Condensed"; white-space:nowrap; letter-spacing:0; }
 .f-nome.g-nome .emo { height:.8em; vertical-align:-.05em; }
 .f-nome.h-nome .h-mao { display:inline; font-size:96px; }
 .f-nome.h-nome .h-serif { display:inline; font-size:112px; }
