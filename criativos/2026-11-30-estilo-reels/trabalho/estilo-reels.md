@@ -42,7 +42,7 @@ Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-mod
 - **Câmera parada.** A peça, a ecobag ou a caixa fica **no centro** e **na mesma escala** do começo ao fim.
 - **Um recorte só para o vídeo inteiro.** Se for preciso cortar a imagem (para tirar o telefone da ecobag ou um rosto), o mesmo recorte vale para todas as tomadas, para o centro não pular. Nas amostras: recorte de 2000 × 3556 do vídeo 4K, a 20 px da esquerda, centralizado na altura.
 - **Corte só no fim de um gesto:** quando a mão sai do quadro, quando a peça já saiu do saquinho, quando a ecobag fecha. Assim o corte parece continuação.
-- **Corte seco,** sem fusão escurecida, sem efeito de transição. Se precisar suavizar, no máximo 0,2 s de fusão sem escurecer.
+- **Corte suave, nada brusco** (pedido dela na escolha dos roteiros, 2026-11-30): fusão curta de 0,3 a 0,5 s, sem escurecer e sem efeito de transição, com a câmera travada e o mesmo enquadramento.
 - De 0 a 5 cortes num vídeo de 10 a 20 s. Tomadas de 2 a 6 s; nada com menos de 1,5 s.
 - Pular trechos com rosto ou câmera tremida (no vídeo da embalagem: 3,0 a 3,6 s, 14,5 a 16 s e de 26 s em diante).
 

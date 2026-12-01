@@ -161,8 +161,9 @@ O que pode e o que não pode mudar:
 ## Passo 6. Entregar
 1. Salve a nota em `vault/Madame Solara/Referências/AAAA-MM-DD-<tema>.md` (crie a pasta se não existir).
 2. Atualize `perfis.md` com os perfis e canais novos que renderam.
-3. Ideias para depois vão em `vault/Madame Solara/Pendências da Solara.md` (lista única), não na nota.
-4. Para a Stephanie: mostre 2 ou 3 folhas de quadros das referências mais fortes e diga, em frases curtas, as 3 lições e a receita. Sem números demais na conversa: os números ficam na nota.
+3. Acrescente os ganchos dos vídeos aprovados em `vault/Madame Solara/Banco de ganchos.md`: uma linha na tabela ranqueada (na posição certa pela conta) e, se for um jeito novo de abrir, um molde com exemplo no jeito Solara.
+4. Ideias para depois vão em `vault/Madame Solara/Pendências da Solara.md` (lista única), não na nota.
+5. Para a Stephanie: mostre 2 ou 3 folhas de quadros das referências mais fortes e diga, em frases curtas, as 3 lições e a receita. Sem números demais na conversa: os números ficam na nota.
 
 ## Desculpa × Realidade
 | Desculpa para pular uma regra | Realidade |
@@ -196,4 +197,4 @@ O que pode e o que não pode mudar:
 - [ ] A Receita responde aos problemas que motivaram a pesquisa, com fonte de licença livre, cor, corte, enquadramento e legibilidade.
 - [ ] Nenhuma frase, arte ou música copiada; nenhum telefone, nome de cliente ou dado pessoal na nota.
 - [ ] As imagens estão só em `Referências/quadros/` e o `git check-ignore` confirma que a pasta não vai para o GitHub.
-- [ ] `perfis.md` atualizado; ideias para depois anotadas em "Pendências da Solara".
+- [ ] `perfis.md` e o "Banco de ganchos" atualizados; ideias para depois anotadas em "Pendências da Solara".

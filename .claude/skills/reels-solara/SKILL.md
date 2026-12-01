@@ -23,7 +23,7 @@ Escolhido em 2026-11-30 depois de testar contra o Remotion: o resultado foi igua
 | Tempo | O que aparece | Texto na tela | Movimento |
 |---|---|---|---|
 
-- **Primeiros 1,5 s:** o gancho. A peça ou a frase principal já aparecem; nada de abrir com logo.
+- **Primeiros 1,5 s:** o gancho. A peça ou a frase principal já aparecem; nada de abrir com logo. Antes de escrever, escolha um molde em `vault/Madame Solara/Banco de ganchos.md` (de preferência um que não apareceu nos últimos Reels) e escreva uma frase nova no tom da marca, nunca a de outro perfil. Diga no roteiro qual molde usou.
 - Uma ideia por cena; cada cena de 2 a 4 s; texto na tela com até 8 palavras (dá tempo de ler).
 - **Final:** chamada calma ("Chame na DM", "Venha provar") e logo + "Você é o seu padrão!" (2 a 3 s), com a assinatura na fonte do estilo (`.fecho-reels` no `estilos.css`).
 - **Vídeo gravado:** diga onde é cada corte (segundos do original) e por quê. Corte só no fim de um gesto, mesmo recorte e mesma escala em todas as tomadas, peça no centro, pulando rosto e câmera tremida.
@@ -38,7 +38,8 @@ Escolhido em 2026-11-30 depois de testar contra o Remotion: o resultado foi igua
 3. Edite `index.html`:
    - `#root`: ajuste `data-duration` para a duração total em segundos.
    - Estilo: `<link rel="stylesheet" href="assets/estilos.css">` (o modelo já tem) e a classe do estilo no elemento que segura o texto (`e2-2`, `e6-2`, `e7`, `e8-3`, `e13-1`). O HTML de cada estilo está em `estilos.md`; desenhos (seta em onda, círculo, risco, brilhos, frase curvada, faixas) saem prontos de `ferramentas/reels/desenhos.py`; emojis do iPhone em `assets/emoji/`.
-   - Vídeo da peça: um só arquivo de base já cortado (corte seco, ou fusão de até 0,2 s sem escurecer), com `<video class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="N" muted style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`. O texto vai direto sobre o vídeo: **sem cartão, faixa creme ou escurecido** atrás.
+   - Para montar esse arquivo de base a partir dos vídeos dela (câmera travada, mesmo recorte, fusão curta entre as tomadas, câmera lenta, borrão no telefone): `python ferramentas/reels/montar-base.py criativos/.../trabalho/base.json` (formato no começo do script).
+   - Vídeo da peça: um só arquivo de base já cortado, com fusão curta (0,3 a 0,5 s) sem escurecer entre as tomadas, com `<video class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="N" muted style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">`. O texto vai direto sobre o vídeo: **sem cartão, faixa creme ou escurecido** atrás.
    - Cena tipográfica (sem vídeo): `<div class="cena fundo-creme clip" data-start="S" data-duration="D">`.
    - Animações na timeline `tl` (GSAP), com tempos em segundos. Movimentos calmos: `power2.out`/`power3.out`, de 0,5 a 0,9 s, subir 20 a 40 px e aparecer, palavra por palavra, traço que se desenha (`strokeDashoffset` de 1 a 0 nos `.traco`). Nada de tremer, girar, piscar, texto voando ou zoom rápido.
    - Referência completa dos atributos: `npx --yes hyperframes@0.10.2 docs data-attributes` (também `gsap`, `audio`, `transcribe`, `troubleshooting`).
@@ -83,7 +84,7 @@ De dentro de `trabalho/reels/`:
 | "Um zoom rápido e um texto girando dão energia." | A marca é calma. Movimentos suaves, de 0,5 a 0,9 s; nada de tremer, girar ou piscar. |
 | "Um escurecido ou uma faixa creme atrás deixa o texto mais legível." | Ela recusou os dois. A leitura vem da letra: escura no claro, creme com sombra curta no escuro. Única exceção: as faixas azuis do 13.1, que ela escolheu. |
 | "O estilo do último Reels ficou bom, repito." | Ela quer coisa nova a cada vídeo. Nada de repetir o estilo dos últimos 3 Reels. |
-| "Uma fusão longa disfarça o corte." | Ela achou os cortes bruscos e malfeitos. O que resolve é cortar no fim de um gesto, com o mesmo enquadramento; fusão de no máximo 0,2 s, sem escurecer. |
+| "Uma fusão longa disfarça o corte." | Ela achou os cortes bruscos e malfeitos. O que resolve é cortar no fim de um gesto, com a câmera travada e o mesmo enquadramento, e uma fusão curta (0,3 a 0,5 s) sem escurecer. Ela pediu cortes suaves, nada brusco. |
 
 ## Sinais de alerta
 - Texto na tela com mais de 8 palavras, ou cena com menos de 2 s para ler.

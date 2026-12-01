@@ -1,70 +1,32 @@
 SITUAÇÃO: PRÉVIA PRONTA
 
-Versão 2 com o emoji no estilo do iPhone. O pedido da Stephanie foi "Quando usar emojis use emojis estilo iphone", e o download foi autorizado com "Pode baixar".
+**Teste 3, "Recado de Natal", refação v3 (2026-11-30), estilo 6.2 (rabisco à mão em azul do mar).**
+A versão anterior (v2) está guardada em `anteriores/v2/`.
 
-- Quadros: `criativos/2026-11-30-reels-presente/_previa/contact-sheet.jpg`
-- Dois quadros para mostrar rápido: `_previa/previa-lista.jpg` (a lista riscada, com o 😅 do iPhone) e `_previa/previa.jpg` (a resposta)
-- Emoji ampliado, para conferir de perto: `_previa/zoom-emoji-perto.png`
-- Vídeo de prévia (rascunho, 10,5 s): `criativos/2026-11-30-reels-presente/_previa/reels-rascunho.mp4`
-- Versão 1 guardada em `anteriores/v1-cartao-creme/`
+## Prévia
+- Quadros: `_previa/previa-v3.jpg` (aos 1,5 s, 2,95 s, 4,2 s, 6,1 s e 7,5 s).
+- Rascunho em vídeo: `_previa/reels-rascunho-v3.mp4` (7,8 s, sem música, ainda sem o fecho).
 
-**O que perguntar à Stephanie (nesta ordem, uma por vez):**
-1. Gostou da versão 2 (a lista riscada e o "Este ano, só aceito Madame Solara")? Quer mudar alguma palavra ou algum item da lista?
-2. Quer narração neste vídeo, ou fica só com o texto na tela e a música que ela escolher no Instagram?
+**Perguntar à Stephanie:** "Essas são as primeiras cenas do teste 3, com o rabisco à mão em azul (6.2). Aprova o jeito para eu seguir para o fecho?"
 
-## O que mudou nesta rodada
+## O que tem na prévia
+| Tempo | Vídeo (cortes secos, câmera parada) | Texto (à mão, azul do mar) |
+|---|---|---|
+| 0 a 4,4 s (um pouco lento) | a ecobag na banqueta, a mão pega a alça | "recado para quem vai / me dar presente de natal:" e, embaixo, um item por vez, riscado à mão: "meia", "kit de sabonete", "panetone, de novo 😅" |
+| 4,4 a 6,5 s | a peça sai do saquinho | "este ano, só aceito / madame solara", com um círculo à mão em volta do nome e brilhos |
+| 6,5 a 7,8 s | a peça na mão | "no meu tamanho, / por favor." |
 
-- Mudou só o emoji: o 😅 do "Panetone, de novo" agora é o desenho do iPhone. Baixei só o arquivo autorizado (`grinning-face-with-sweat_1f605.png`, 160 × 160 px, 26 KB, do Emojipedia). Ele está guardado em `trabalho/reels/assets/`.
-- Ficou no mesmo lugar e no mesmo tamanho na tela que o anterior (cerca de 62 px), com a mesma entrada suave.
-- Conferi ampliado, num quadro parado e em 8 quadros seguidos do rascunho: ficou nítido, sem borda nem fundo em volta. O risco dourado passa por cima, como nos outros itens.
-- O desenho é da Apple e não tem licença formal para uso em vídeo; a Stephanie foi avisada e autorizou.
+- A lista troca um item por vez (em vez de ficar uma embaixo da outra) porque o espaço livre na parede, acima da ecobag, só cabe uma linha sem cobrir a peça.
+- O 😅 veio do roteiro que ela aprovou. Se ela preferir ficar só nos emojis do tema, troco por 🌊.
 
-## A ideia (versão 2, sem outras mudanças)
+## Acabamento
+- Câmera travada: ecobag no centro e na mesma escala nos dois cortes. Sem cartão nem escurecido; letra azul fundo direto na parede clara.
+- Telefone da ecobag borrado (conferido ampliado). Nada nos 250 px de cima nem nos 340 px de baixo.
 
-Um recado que a cliente encaminha a quem vai dar o presente dela. A graça está na lista dos presentes de sempre, riscados um por um, e na virada para a Solara.
+## O que não está feito
+- O fecho (logo + "Você é o seu padrão!"): depois que ela aprovar.
+- Capa, legenda e o MP4 final.
 
-| Tempo | O que aparece | Texto na tela | Movimento |
-|---|---|---|---|
-| 0 a 4,4 s | Ecobag em pé com o logo; a mão mexe na outra ecobag | RECADO PARA QUEM VAI ME DAR **PRESENTE DE NATAL** (em azul): · Meia · Kit de sabonete · Panetone, de novo 😅 | O recado aparece no primeiro meio segundo; cada item é "digitado" letra a letra e riscado na hora por um traço dourado feito à mão |
-| 4,1 a 7,9 s | A mão tira a peça marrom do saquinho com zíper | Este ano, só aceito · **Madame Solara** (grande, em azul) · NO MEU TAMANHO, POR FAVOR. | Um círculo dourado se desenha em volta de "Madame Solara" e três brilhos dourados aparecem; os brilhos pulsam de leve |
-| 7,6 a 10,5 s | Fundo creme | Logo + filete + **Você é o seu padrão!** | Igual à versão 1 |
-
-- Texto direto sobre o vídeo, sem cartão: creme e azul, com sombra suave e um leve escurecido marinho só no alto do vídeo.
-- Desenhos em filete dourado: riscos, círculo e brilhos. O dourado só aparece como linha.
-- Não diz nome, tipo (maiô ou biquíni), preço, brinde nem desconto. Nada de urgência. A frase é nossa.
-- Continua igual: telefone da ecobag fora do quadro, rosto fora, cores do HDR convertidas, fecho com logo e assinatura.
-
-**Legenda (rascunho, para aprovar junto):**
-
-```
-Madames, esse vídeo é para encaminhar a quem vai te dar presente de Natal. 🎄
-Meia e kit de sabonete ficam para outro ano.
-Para escolher a peça no seu tamanho, chame na DM ou venha provar na loja, em Cajazeiras.
-
-#modapraia #modapraiasalvador #natal #salvador
-```
-
-Texto alternativo: "Mãos abrem a ecobag creme da Madame Solara e tiram uma peça marrom do saquinho com zíper."
-
-## Conferência (skill reels-solara + checklist da marca)
-
-- [x] Abri o contact sheet novo e o emoji ampliado; olhei cada quadro.
-- [x] Recado na tela desde o primeiro meio segundo; logo só no final.
-- [x] Cada texto com até 8 palavras e tempo para ler (recado 4 s; resposta 3,5 s).
-- [x] Letras de pelo menos 40 px; fontes Italiana e Work Sans carregaram.
-- [x] Cores da paleta; dourado só em linha; texto sobre foto com contraste, sem cartão.
-- [x] Nada importante nos 250 px de cima nem nos 340 px de baixo.
-- [x] Sem telefone visível, sem urgência, sem preço, sem nome de peça, sem travessão.
-- [x] `ffprobe` do rascunho: 1080 × 1920, 30 fps, 10,5 s.
-- [ ] A Stephanie aprovou a ideia (é esta prévia).
-- [ ] Narração: esperando a resposta dela.
-- [ ] `reels.mp4`, `capa.png` e `legenda.txt` finais: só depois da aprovação.
-- [ ] Lembrar a Stephanie de escolher a música no Instagram (na entrega).
-
-## O que não conferi
-
-- Não vi o rascunho tocando em tempo real num celular; conferi o movimento pela folha de quadros.
-- O 🎄 da legenda é texto do Instagram: no iPhone dela ele já sai no estilo do iPhone, não precisa de imagem.
-
-## Retorno da Stephanie sobre a versão 2 (2026-11-30, anotado pela chefe)
-Não gostou de nenhum dos três vídeos, "não por conta das ideias ou roteiro em si" (ideia e roteiro agradaram). Reclamou de: o gradiente atrás do texto; a fonte muito fina e engessada; cortes bruscos e malfeitos; vídeos descentralizados. Para Reels, a fonte e algumas cores podem sair do visual da marca ("precisamos mudar bastante"). A peça está parada até a pesquisa de referências virais de moda feminina ficar pronta.
+## Como refazer
+- Base: `python ferramentas/reels/montar-base.py criativos/2026-11-30-reels-presente/trabalho/base.json`
+- Textos e animação: `python criativos/2026-11-30-reels-presente/trabalho/montar.py`

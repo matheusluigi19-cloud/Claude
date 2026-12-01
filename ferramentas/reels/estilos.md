@@ -12,9 +12,10 @@ O que vale para todo Reels (acabamento fixo), os estilos de texto que a Stephani
 - **Câmera parada.** A peça, a ecobag ou a caixa fica **no centro** e **na mesma escala** do começo ao fim.
 - **Um recorte só para o vídeo inteiro.** Se for preciso cortar a imagem (tirar o telefone da ecobag, um rosto), o mesmo recorte vale para todas as tomadas, para o centro não pular.
 - **Corte só no fim de um gesto:** quando a mão sai do quadro, quando a peça já saiu do saquinho, quando a ecobag fecha.
-- **Corte seco.** Sem fusão escurecida, sem efeito de transição; no máximo 0,2 s de fusão sem escurecer.
+- **Corte suave, nada brusco** (pedido dela, 2026-11-30): fusão curta de 0,3 a 0,5 s entre as tomadas, sem escurecer e sem efeito de transição. Com a câmera travada e o mesmo enquadramento, a fusão quase não se nota.
 - 0 a 5 cortes em 10 a 20 s. Tomadas de 2 a 6 s; nada com menos de 1,5 s.
 - Pular trechos com rosto ou câmera tremida.
+- **Ferramenta:** `python ferramentas/reels/montar-base.py criativos/.../trabalho/base.json` faz tudo isso de uma vez: trava a câmera num quadro de referência (tira o balanço da mão), mantém o mesmo recorte e a mesma escala em todas as tomadas, corta seco, deixa trechos em câmera lenta e borra o telefone impresso na ecobag por janelas de tempo. O formato do `base.json` está no começo do script; os três testes de 2026-11-30 têm exemplos prontos. Depois de remontar, confira a hora do `base.mp4` e um recorte ampliado de onde estava o telefone.
 
 ### Texto
 - **Sem cartão e sem escurecido** atrás da frase (ela recusou os dois). A leitura vem da própria letra: escura sobre parte clara, creme com sombra curta sobre parte escura. Única exceção que ela escolheu: as faixas do 13.1.

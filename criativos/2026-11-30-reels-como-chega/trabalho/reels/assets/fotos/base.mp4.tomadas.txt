@@ -1,4 +1,4 @@
-A ecobag, a mão abre a ecobag deitada	original 0.00-2.90 s	velocidade 1	base 0.00-2.90 s	câmera: dx -5..+21 dy -8..+10 px	medidas fracas 0/87
-B saquinho em cima da ecobag, abre o zíper	original 4.60-8.40 s	velocidade 1	base 2.90-6.70 s	câmera: dx -4..+20 dy -28..+0 px	medidas fracas 0/114
-C a peça sai do saquinho, com as etiquetas	original 9.00-12.30 s	velocidade 1	base 6.70-10.00 s	câmera: dx +13..+130 dy -2..+34 px	medidas fracas 31/99
-total 10.00 s
+A ecobag, a mão abre a ecobag deitada	original 0.00-2.90 s	velocidade 1	base 0.00-2.50 s	câmera: dx -5..+21 dy -8..+10 px	medidas fracas 0/87
+B saquinho em cima da ecobag, abre o zíper	original 4.60-8.40 s	velocidade 1	base 2.50-5.90 s	fusão com a anterior 2.50-2.90 s	câmera: dx -4..+20 dy -28..+0 px	medidas fracas 0/114
+C a peça sai do saquinho, com as etiquetas	original 9.00-12.30 s	velocidade 0.7	base 5.90-10.63 s	fusão com a anterior 5.90-6.30 s	câmera: dx +12..+130 dy -9..+34 px	medidas fracas 39/142
+total 10.63 s

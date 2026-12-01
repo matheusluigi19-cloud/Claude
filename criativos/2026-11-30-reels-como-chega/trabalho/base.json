@@ -5,6 +5,7 @@
  "centro_x": 490,
  "topo": 40,
  "referencia": 1.0,
+ "fusao": 0.4,
  "faixa_fundo": [
   80,
   860
@@ -25,7 +26,7 @@
   {
    "de": 9.0,
    "ate": 12.3,
-   "velocidade": 1,
+   "velocidade": 0.7,
    "nome": "C a peça sai do saquinho, com as etiquetas"
   }
  ],

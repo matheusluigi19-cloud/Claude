@@ -1,57 +1,185 @@
 <!doctype html>
-<!-- Reels "Regras da madame", refação v3 (2026-11-30). Estilo 8.3 do cardápio (serifa pequena + palavra grande à mão).
-     Gerado por trabalho/montar.py: edite lá, não aqui. Regras: ferramentas/reels/estilos.md. -->
+<!-- Reels "Regras da madame" (teste 2 de 3, versão 2), Madame Solara.
+     1080 × 1920, 30 fps, 12,6 s. Closes em câmera lenta (metade da velocidade) do vídeo
+     "Material para criação/IMG_7553.MOV", convertidos de HDR para cor normal (ver trabalho/gerar-trechos.sh).
+     Versão 2: sem cartão atrás das frases; texto direto no vídeo, com halo creme suave; numerais em contorno dourado;
+     palavra em destaque em Azul Fundo; desenhos em filete dourado que se desenham na tela (brilhos, seta, coração).
+     Áreas seguras: nada importante nos 250 px de cima e nos 340 px de baixo. -->
 <html lang="pt-BR" data-resolution="portrait">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=1080, height=1920" />
 <script src="assets/gsap.min.js"></script>
-<link rel="stylesheet" href="assets/estilos.css" />
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
-  #root { position:relative; width:100%; height:100%; }
-  .camada { position:absolute; inset:0; }
-  .e8-3 .h-serif { font-size:72px; }
-  .e8-3 .h-mao { display:inline-block; padding:0 14px; font-size:132px; line-height:.95; }
+  @font-face { font-family: "Italiana"; src: url("assets/fontes/Italiana-Regular.ttf"); }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Work Sans"; src: url("assets/fontes/WorkSans-Bold.ttf"); font-weight: 700; }
+
+  :root {
+    --creme: #FCFDF5; --parede: #F7F3E8; --azul-logo: #5598B3; --azul-fundo: #2F5D74;
+    --marrom: #5E3416; --marrom-suave: #7A5A44;
+    --ouro: #A57D2C; --ouro-claro: #C9A132; --ouro-escuro: #7A4E1C;
+    --halo: 0 0 18px rgba(252,253,245,.95), 0 0 42px rgba(252,253,245,.75), 0 0 80px rgba(252,253,245,.45);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--creme); }
+  #root { position: relative; width: 100%; height: 100%; font-family: "Work Sans", sans-serif; color: var(--marrom); overflow: hidden; }
+
+  .tomada { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 45%; }
+
+  /* Regra: numeral em contorno dourado à esquerda, rótulo + frase à direita. Direto sobre o vídeo. */
+  .regra { position: absolute; left: 0; right: 0; top: 285px; display: flex; justify-content: center; align-items: center; gap: 34px; }
+  .num { font-family: "Work Sans", sans-serif; font-weight: 400; font-size: 300px; line-height: .8; color: transparent;
+         -webkit-text-stroke: 4px var(--ouro); filter: drop-shadow(0 0 14px rgba(252,253,245,.9)); }
+  .bloco { display: flex; flex-direction: column; align-items: flex-start; }
+  .rotulo { font-weight: 700; font-size: 40px; letter-spacing: .24em; text-transform: uppercase; color: var(--marrom);
+            text-shadow: var(--halo); margin-bottom: 10px; }
+  .frase { font-family: "Italiana", serif; font-size: 118px; line-height: 1.02; color: var(--marrom); text-shadow: var(--halo); white-space: nowrap; }
+  .frase .dest { color: var(--azul-fundo); font-size: 150px; }
+  .frase .l { display: inline-block; }
+  #r3 .frase .dest { font-size: 128px; }
+  /* Regra na parte de baixo, em creme sobre o tecido marrom */
+  .regra.baixo { top: auto; bottom: 370px; }
+  .baixo .rotulo, .baixo .frase { color: var(--creme); text-shadow: 0 0 16px rgba(60,30,10,.85), 0 0 40px rgba(60,30,10,.55); }
+  .baixo .frase .dest { color: #64A6C9; font-size: 160px; }
+  .baixo .num { filter: drop-shadow(0 0 12px rgba(60,30,10,.8)); -webkit-text-stroke-color: var(--ouro-claro); }
+
+  /* Desenhos em filete dourado (só linha, sem preenchimento) */
+  svg.risco { position: absolute; overflow: visible; }
+  svg.risco path { fill: none; stroke: url(#ouro); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round;
+                   filter: drop-shadow(0 0 6px rgba(252,253,245,.9)); }
+  .nota { position: absolute; font-weight: 700; font-size: 40px; letter-spacing: .2em; text-transform: uppercase;
+          color: var(--marrom); text-shadow: var(--halo); }
+
+  /* Fecho */
+  #fecho { position: absolute; inset: 0; background: var(--creme); display: flex; flex-direction: column;
+           align-items: center; justify-content: center; gap: 44px; padding: 250px 90px 340px; text-align: center; }
+  #fecho .logo { width: 560px; }
+  #fecho .filete { width: 200px; height: 2px; background: linear-gradient(90deg, var(--ouro-claro), var(--ouro-escuro)); }
+  #fecho .assinatura { font-family: "Italiana", serif; font-size: 82px; color: var(--marrom); }
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="9.67" data-width="1080" data-height="1920">
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C9A132"/><stop offset="1" stop-color="#7A4E1C"/>
+    </linearGradient>
+  </defs>
+</svg>
 
-  <video id="base" class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="9.67" data-track-index="0"
-         muted playsinline style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12.6" data-width="1080" data-height="1920">
 
-  <!-- REGRA 1 (0 a 5,83 s): abrir devagar -->
-  <div id="r1" class="camada e8-3 clip" data-start="0" data-duration="5.83" data-track-index="1">
-    <div class="h-bloco" style="top:262px">
-      <span class="h-serif">regra da madame nº 1: abrir</span>
-      <span class="h-mao">devagar</span>
+  <!-- Tomadas em câmera lenta; a seguinte entra 0,6 s antes, em fusão -->
+  <video id="v1" class="tomada clip" src="assets/fotos/a-ecobag.mp4"     data-start="0"   data-duration="3.4" muted playsinline style="z-index:1"></video>
+  <video id="v2" class="tomada clip" src="assets/fotos/b-saquinho.mp4"   data-start="2.8" data-duration="2.0" muted playsinline style="z-index:2"></video>
+  <video id="v3" class="tomada clip" src="assets/fotos/c-tecido.mp4"     data-start="4.2" data-duration="2.2" muted playsinline style="z-index:3"></video>
+  <video id="v4" class="tomada clip" src="assets/fotos/d-amarracoes.mp4" data-start="5.8" data-duration="2.5" muted playsinline style="z-index:4"></video>
+  <video id="v5" class="tomada clip" src="assets/fotos/e-etiqueta.mp4"   data-start="7.7" data-duration="3.0" muted playsinline style="z-index:5"></video>
+
+  <!-- REGRA 1 (gancho, desde o começo): abrir devagar -->
+  <div id="r1" class="regra clip" data-start="0" data-duration="3.2" style="z-index:10">
+    <div class="num">1</div>
+    <div class="bloco">
+      <div class="rotulo">Regra da madame</div>
+      <div class="frase">abrir<br><span class="dest"><span class="l">d</span><span class="l">e</span><span class="l">v</span><span class="l">a</span><span class="l">g</span><span class="l">a</span><span class="l">r</span></span></div>
     </div>
-    <img id="r1-e" class="adesivo" src="assets/emoji/spiral-shell_1f41a.png" alt="" style="left:832px;top:392px;width:84px;transform:rotate(12deg)">
   </div>
+  <svg id="b1" class="risco clip" data-start="0" data-duration="3.2" style="left:905px; top:585px; width:70px; height:70px; z-index:11" viewBox="0 0 100 100">
+    <path d="M50 4 C52 36 64 48 96 50 C64 52 52 64 50 96 C48 64 36 52 4 50 C36 48 48 36 50 4 Z"/></svg>
+  <svg id="b2" class="risco clip" data-start="0" data-duration="3.2" style="left:968px; top:540px; width:38px; height:38px; z-index:11" viewBox="0 0 100 100">
+    <path d="M50 4 C52 36 64 48 96 50 C64 52 52 64 50 96 C48 64 36 52 4 50 C36 48 48 36 50 4 Z"/></svg>
 
-  <!-- REGRA 2 (5,83 a 9,67 s): reparar em cada laço -->
-  <div id="r2" class="camada e8-3 clip" data-start="5.83" data-duration="3.84" data-track-index="2">
-    <div class="h-bloco" style="top:262px">
-      <span class="h-serif">nº 2: reparar em cada</span>
-      <span class="h-mao">laço</span>
+  <!-- REGRA 2: reparar em cada laço, com seta apontando o laço -->
+  <div id="sombra2" class="clip" data-start="4.3" data-duration="3.8" style="position:absolute; inset:0; z-index:9; opacity:0;
+       background: linear-gradient(to top, rgba(60,30,10,.62) 0, rgba(60,30,10,.48) 420px, rgba(60,30,10,.2) 760px, rgba(60,30,10,0) 1000px);"></div>
+  <div id="r2" class="regra baixo clip" data-start="4.4" data-duration="3.7" style="z-index:10">
+    <div class="num">2</div>
+    <div class="bloco">
+      <div class="rotulo">Regra da madame</div>
+      <div class="frase">reparar em<br>cada <span class="dest">laço</span></div>
     </div>
-    <img id="r2-e" class="adesivo" src="assets/emoji/ribbon_1f380.png" alt="" style="left:716px;top:380px;width:90px;transform:rotate(-10deg)">
+  </div>
+  <div id="n2" class="nota clip" data-start="6.3" data-duration="1.8" style="left:770px; top:640px; z-index:11">esse aqui</div>
+  <svg id="seta" class="risco clip" data-start="6.3" data-duration="1.8" style="left:700px; top:690px; width:200px; height:150px; z-index:11" viewBox="0 0 200 150">
+    <path d="M150 8 C150 70 120 112 62 128"/>
+    <path d="M84 108 L60 129 L90 140"/></svg>
+
+  <!-- REGRA 3: se apaixonar, com coração e brilhos em filete -->
+  <div id="r3" class="regra clip" data-start="8.0" data-duration="2.2" style="z-index:10">
+    <div class="num">3</div>
+    <div class="bloco">
+      <div class="rotulo">Regra da madame</div>
+      <div class="frase">se <span class="dest">apaixonar</span></div>
+    </div>
+  </div>
+  <svg id="cor" class="risco clip" data-start="8.0" data-duration="2.2" style="left:842px; top:300px; width:62px; height:62px; z-index:11" viewBox="0 0 100 100">
+    <path d="M50 88 C18 64 6 44 10 28 C14 12 34 8 44 20 C47 24 49 28 50 32 C51 28 53 24 56 20 C66 8 86 12 90 28 C94 44 82 64 50 88 Z"/></svg>
+  <svg id="b3" class="risco clip" data-start="8.0" data-duration="2.2" style="left:800px; top:760px; width:64px; height:64px; z-index:11" viewBox="0 0 100 100">
+    <path d="M50 4 C52 36 64 48 96 50 C64 52 52 64 50 96 C48 64 36 52 4 50 C36 48 48 36 50 4 Z"/></svg>
+  <svg id="b4" class="risco clip" data-start="8.0" data-duration="2.2" style="left:110px; top:1330px; width:46px; height:46px; z-index:11" viewBox="0 0 100 100">
+    <path d="M50 4 C52 36 64 48 96 50 C64 52 52 64 50 96 C48 64 36 52 4 50 C36 48 48 36 50 4 Z"/></svg>
+
+  <!-- Fecho: logo + assinatura -->
+  <div id="fecho" class="clip" data-start="10.1" data-duration="2.5" style="z-index:20">
+    <img class="logo" src="assets/marca/logo-vertical-colorido.svg" alt="Madame Solara">
+    <div class="filete"></div>
+    <div class="assinatura">Você é o seu padrão!</div>
   </div>
 </div>
 
 <script>
   const tl = gsap.timeline({ paused: true });
-  const serif = { y: 22, opacity: 0, duration: .6, ease: "power3.out" };
-  const escreve = { clipPath: "inset(0 100% 0 0)", duration: .9, ease: "power2.out" };
-  const pulo = { scale: .6, opacity: 0, duration: .5, ease: "back.out(2)" };
-  tl.from("#r1 .h-serif", serif, .05)
-    .from("#r1 .h-mao", { ...escreve, duration: 1.1 }, .35)
-    .from("#r1-e", pulo, 1.5);
-  tl.from("#r2 .h-serif", serif, 5.88)
-    .from("#r2 .h-mao", escreve, 6.18)
-    .from("#r2-e", pulo, 7.03);
+
+  // Tomadas: zoom bem lento e fusão suave
+  [["#v1",0,3.4],["#v2",2.8,2.0],["#v3",4.2,2.2],["#v4",5.8,2.5],["#v5",7.7,3.0]].forEach(([id, t, d], i) => {
+    tl.fromTo(id, { scale: 1.0 }, { scale: 1.05, duration: d, ease: "none" }, t);
+    if (i > 0) tl.from(id, { opacity: 0, duration: 0.6, ease: "power1.inOut" }, t);
+  });
+
+  // Desenho em filete: o traço se desenha sozinho
+  function desenha(sel, t, dur) {
+    document.querySelectorAll(sel + " path").forEach((p, i) => {
+      const len = p.getTotalLength();
+      p.style.strokeDasharray = len;
+      tl.fromTo(p, { strokeDashoffset: len }, { strokeDashoffset: 0, duration: dur, ease: "power2.inOut" }, t + i * dur * 0.8);
+    });
+  }
+  function entra(sel, t) {
+    tl.from(sel + " .num",    { opacity: 0, y: 30, duration: 0.7, ease: "power2.out" }, t)
+      .from(sel + " .rotulo", { opacity: 0, x: -20, duration: 0.6, ease: "power2.out" }, t + 0.15);
+  }
+  function sai(sels, t) { tl.to(sels, { opacity: 0, duration: 0.45, ease: "power1.in" }, t); }
+
+  // Regra 1: "abrir" entra; "devagar" chega letra por letra, devagar
+  entra("#r1", 0);
+  tl.from("#r1 .frase", { opacity: 0, y: 24, duration: 0.6, ease: "power2.out" }, 0.25)
+    .from("#r1 .l", { opacity: 0, y: 14, duration: 0.45, stagger: 0.13, ease: "power1.out" }, 0.55);
+  desenha("#b1", 1.5, 0.6); desenha("#b2", 1.85, 0.45);
+  sai(["#r1", "#b1", "#b2"], 2.75);
+
+  // Regra 2
+  tl.to("#sombra2", { opacity: 1, duration: 0.6, ease: "power1.inOut" }, 4.3);
+  entra("#r2", 4.4);
+  tl.from("#r2 .frase", { opacity: 0, y: 24, duration: 0.7, ease: "power2.out" }, 4.6)
+    .from("#r2 .dest", { opacity: 0, scale: 0.85, transformOrigin: "0% 70%", duration: 0.7, ease: "power2.out" }, 5.1);
+  tl.from("#n2", { opacity: 0, y: -10, duration: 0.5, ease: "power2.out" }, 6.35);
+  desenha("#seta", 6.5, 0.6);
+  sai(["#r2", "#n2", "#seta", "#sombra2"], 7.65);
+
+  // Regra 3
+  entra("#r3", 8.0);
+  tl.from("#r3 .frase", { opacity: 0, y: 24, duration: 0.7, ease: "power2.out" }, 8.15);
+  desenha("#cor", 8.6, 0.9);
+  desenha("#b3", 9.0, 0.5); desenha("#b4", 9.25, 0.45);
+  sai(["#r3", "#cor", "#b3", "#b4"], 9.95);
+
+  // Fecho
+  tl.from("#fecho",             { opacity: 0, duration: 0.6, ease: "power1.inOut" }, 10.1)
+    .from("#fecho .logo",       { opacity: 0, scale: 0.94, duration: 1.0, ease: "power2.out" }, 10.4)
+    .from("#fecho .filete",     { scaleX: 0, duration: 0.8, ease: "power2.inOut" }, 10.9)
+    .from("#fecho .assinatura", { opacity: 0, y: 20, duration: 0.7, ease: "power2.out" }, 11.1);
+
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

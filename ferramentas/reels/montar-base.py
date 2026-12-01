@@ -3,7 +3,7 @@
 O que ele faz (regras em ferramentas/reels/estilos.md, seção 1):
   - câmera parada: segue o fundo (parede e objetos parados) e trava o quadro, tirando o balanço da mão;
   - mesmo enquadramento e mesma escala em todos os cortes (todas as tomadas são presas ao mesmo quadro de referência);
-  - corte seco entre as tomadas;
+  - fusão curta entre as tomadas ("fusao", padrão 0,4 s; 0 = corte seco), sem escurecer: ela pediu cortes suaves;
   - borrão suave por cima do que não pode aparecer (o telefone impresso na ecobag, por exemplo);
   - câmera lenta opcional por tomada (vídeo de 60 fps tocado a 30 fps = metade da velocidade, sem perder quadro);
   - cor do iPhone (HDR HLG) convertida para tela comum, como nos testes de 2026-11-30.
@@ -145,8 +145,10 @@ def main(cfg_path):
                             "-c:v", "libx264", "-preset", "slow", "-crf", "20", "-g", "30", "-pix_fmt", "yuv420p",
                             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
                             "-movflags", "+faststart", str(saida)], stdin=subprocess.PIPE)
-    folha, t_base, presos = [], 0.0, 0
-    for tom in cfg["tomadas"]:
+    fus = int(round(float(cfg.get("fusao", 0.4)) * FPS))   # quadros de fusão entre uma tomada e a seguinte
+    folha, t_base, presos, cauda = [], 0.0, 0, []
+    tomadas = cfg["tomadas"]
+    for k, tom in enumerate(tomadas):
         de, ate, vel = float(tom["de"]), float(tom["ate"]), float(tom.get("velocidade", 1.0))
         fps_in = FPS / vel
         quadros, dxs, dys, oks = [], [], [], []
@@ -154,6 +156,7 @@ def main(cfg_path):
             dx, dy, pico = rast.medir(cinza_reduzido(fr))
             quadros.append(fr); dxs.append(dx); dys.append(dy); oks.append(pico >= MIN_PICO)
         sx, sy = suavizar(dxs, oks), suavizar(dys, oks)
+        saida_tom = []
         for i, fr in enumerate(quadros):
             t = de + i / fps_in
             caixas = [b["caixa"] for b in cfg.get("borroes", []) if b["de"] <= t < b["ate"]]
@@ -161,10 +164,23 @@ def main(cfg_path):
             x0, y0 = base_x + sx[i], base_y + sy[i]
             xc, yc = int(round(min(max(x0, 0), W - 1080))), int(round(min(max(y0, 0), H - 1920)))
             presos += (xc != int(round(x0))) or (yc != int(round(y0)))
-            enc.stdin.write(np.ascontiguousarray(fr[yc:yc + 1920, xc:xc + 1080]).tobytes())
-        dura = len(quadros) / FPS
+            saida_tom.append(np.ascontiguousarray(fr[yc:yc + 1920, xc:xc + 1080]))
+        quadros.clear()
+        # fusão sem escurecer: o fim da tomada anterior se mistura ao começo desta
+        n = min(len(cauda), len(saida_tom))
+        for j in range(n):
+            a = (j + 1) / (n + 1)
+            mix = cauda[j].astype(np.float32) * (1 - a) + saida_tom[j].astype(np.float32) * a
+            enc.stdin.write(np.clip(mix + 0.5, 0, 255).astype(np.uint8).tobytes())
+        ultima = k == len(tomadas) - 1
+        guarda = 0 if ultima else min(fus, max(0, len(saida_tom) - n) // 2)
+        for fr in saida_tom[n:len(saida_tom) - guarda]:
+            enc.stdin.write(fr.tobytes())
+        cauda = saida_tom[len(saida_tom) - guarda:] if guarda else []
+        dura = (len(saida_tom) - guarda) / FPS   # a parte desta tomada que conta na linha do tempo
+        fusao_txt = f"\tfusão com a anterior {t_base:.2f}-{t_base + n / FPS:.2f} s" if n else ""
         folha.append(f"{tom.get('nome', '')}\toriginal {de:.2f}-{ate:.2f} s\tvelocidade {vel:g}\t"
-                     f"base {t_base:.2f}-{t_base + dura:.2f} s\tcâmera: dx {min(sx):+.0f}..{max(sx):+.0f} "
+                     f"base {t_base:.2f}-{t_base + dura:.2f} s{fusao_txt}\tcâmera: dx {min(sx):+.0f}..{max(sx):+.0f} "
                      f"dy {min(sy):+.0f}..{max(sy):+.0f} px\tmedidas fracas {oks.count(False)}/{len(oks)}")
         t_base += dura
     enc.stdin.close()

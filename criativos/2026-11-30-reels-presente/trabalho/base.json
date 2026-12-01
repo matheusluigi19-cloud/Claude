@@ -5,6 +5,7 @@
  "centro_x": 480,
  "topo": 40,
  "referencia": 1.0,
+ "fusao": 0.4,
  "faixa_fundo": [
   80,
   860
@@ -13,7 +14,7 @@
   {
    "de": 0.0,
    "ate": 2.9,
-   "velocidade": 0.66,
+   "velocidade": 0.6,
    "nome": "A ecobag na banqueta, a mão pega a alça (um pouco lenta)"
   },
   {
