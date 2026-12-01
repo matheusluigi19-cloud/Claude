@@ -2,12 +2,12 @@
 
 Usa as cenas e o CSS de gerar-amostras.py e acrescenta as variantes de cada estilo.
 Linha do tempo: 1 s por quadro.
-  0..89    cenas (10 estilos x 3 variantes x 3 cenas, em ordem)
-  90       capa (como responder + lista dos estilos)
-  91..120  páginas das variantes (1.1, 1.2, ... 10.3)
+  0..116   cenas (13 estilos x 3 variantes x 3 cenas, em ordem)
+  117      capa (como responder + lista dos estilos)
+  118..156 páginas das variantes (1.1, 1.2, ... 13.3)
 Uso (de dentro de trabalho/):  python gerar-cardapio.py
 Depois, de dentro de trabalho/reels/:
-  npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,120.5 -o ../../_previa/cardapio-quadros
+  npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,156.5 -o ../../_previa/cardapio-quadros
 e então:  python montar-pdf.py
 As páginas usam só os 1080 px de cima do quadro (página quadrada 1080 x 1080).
 """
@@ -77,6 +77,52 @@ I3 = [
     ("cena3", '<p class="i-frase" style="top:1320px">Sim, madame.</p>' + adesivo("concha", 95, 1265, 78, -10) + adesivo("brilho", 885, 1420, 60, 0)),
 ]
 
+# ---------- K, L, M: da análise da Costa Mar e da Lindimais (só inspiração) ----------
+# K. Escrito dentro: uma palavra por linha, letra redonda e grossa, numa parte lisa do quadro;
+#    depois do corte, a resposta em creme sobre a peça.
+K = [
+    ("cena1", '<p class="k-col" style="top:300px;left:800px">Você<br>pediu<br>uma<br>peça.</p>'),
+    ("cena4", '<p class="k-col claro" style="top:760px;left:640px">Tudo<br>isso<br>por<br>uma<br>peça<br>só?</p>'),
+    ("cena3", '<p class="k-col claro" style="top:1330px;left:560px">Sim,<br>madame.</p>'),
+]
+K3 = [
+    ("cena1", '<p class="k-col" style="top:300px;left:800px">você<br>pediu<br>uma<br><span class="k-ult">peça.</span></p>'
+              + adesivo("concha", 860, 640, 70, -10)),
+    ("cena4", '<p class="k-col claro" style="top:760px;left:640px">tudo<br>isso<br>por<br>uma<br>peça<br><span class="k-ult">só?</span></p>'
+              + adesivo("brilho", 860, 1200, 62, 0)),
+    ("cena3", '<p class="k-col claro" style="top:1330px;left:560px">sim,<br><span class="k-ult">madame.</span></p>'
+              + adesivo("concha", 900, 1290, 66, 10)),
+]
+
+# L. Palavra dourada: uma palavra cursiva fixa por várias tomadas, ligadas por um clarão de luz de sol.
+CLARAO = '<div class="l-clarao"></div>'
+L = [
+    ("cena4", '<div class="l-bloco" style="top:1270px"><p class="l-palavra">madame</p><p class="l-linha">Você pediu uma peça.</p></div>'),
+    ("cena4", CLARAO + '<div class="l-bloco" style="top:1270px"><p class="l-palavra">madame</p><p class="l-linha">Tudo isso por uma peça só?</p></div>'),
+    ("cena3", '<div class="l-bloco" style="top:1270px"><p class="l-palavra">madame</p><p class="l-linha">Você é o seu padrão!</p></div>'),
+]
+L3 = [
+    ("cena1", '<div class="l-bloco alto" style="top:262px"><p class="l-palavra">madame</p><p class="l-linha">Você pediu uma peça.</p></div>'),
+    ("cena1", CLARAO + '<div class="l-bloco alto" style="top:262px"><p class="l-palavra">madame</p><p class="l-linha">Tudo isso por uma peça só?</p></div>'),
+    ("cena2", '<div class="l-bloco alto" style="top:262px"><p class="l-palavra">madame</p><p class="l-linha">Você é o seu padrão!</p></div>'),
+]
+
+
+# M. Faixas de maré: uma palavra por linha, cada uma numa faixa justa de cor, desalinhadas como ondas.
+def faixas(palavras, top, cx, fim=""):
+    ondas = [-22, 16, -10, 24, -16, 8]
+    spans = "".join(f'<span style="--dx:{ondas[i % len(ondas)]}px">{p}</span>' for i, p in enumerate(palavras))
+    return f'<div class="m-faixas" style="top:{top}px;left:{cx - 400}px">{spans}</div>{fim}'
+
+
+M = [
+    ("cena1", faixas(["Você", "pediu", "uma", "peça."], 1060, 640)),
+    ("cena4", faixas(["Tudo", "isso", "por", "uma", "peça", "só?"], 760, 760)),
+    ("cena3", faixas(["Sim,", "madame."], 1340, 740, estrelas([(990, 1325, 40), (1025, 1430, 24), (455, 1480, 30)], "#FCFDF5"))),
+]
+
+AVISO_M = "Atenção: aqui cada palavra tem cor atrás. Você recusou fundo atrás da frase; fica só como opção."
+
 # ---------- o cardápio: estilo -> variantes (descrição, classe extra, cenas) ----------
 ESTILOS = [
     ("A", "pa", "Legenda nativa", [
@@ -129,15 +175,60 @@ ESTILOS = [
         ("Balão de fala amarelo-sol, com a pontinha apontando a peça.", "", m.J2),
         ("A conversa de DM nas cores do pôr do sol.", "v-poente", m.J),
     ]),
+    ("K", "pk", "Escrito dentro", [
+        ("Uma palavra por linha, letra grossa; a resposta vem em creme sobre a peça.", "", K),
+        ("O mesmo, com a pergunta em azul do mar e a resposta em amarelo-sol.", "v-mark", K),
+        ("Em letra minúscula, a última palavra em terracota, com concha e brilho.", "", K3),
+    ]),
+    ("L", "pl", "Palavra dourada", [
+        ("Uma palavra à mão fica parada enquanto as tomadas trocam, com clarão de sol (cena 2).", "", L),
+        ("A palavra em amarelo-sol, com um fio dourado embaixo.", "v-ouro", L),
+        ("No alto da tela, em marrom, sobre a parede clara.", "v-cacau", L3),
+    ]),
+    ("M", "pm", "Faixas de maré", [
+        ("Uma palavra por linha em faixas azuis, desalinhadas como ondas, com brilhos no fim.", "", M),
+        ("As faixas em amarelo-sol, com letra marrom.", "v-solm", M),
+        ("As faixas alternam azul do mar e amarelo-sol.", "v-alterna", M),
+    ]),
 ]
 
 CSS_EXTRA = """
+@font-face { font-family:"Nunito"; src:url("assets/fontes/Nunito-VF.ttf"); font-weight:200 1000; }
+@font-face { font-family:"Yellowtail"; src:url("assets/fontes/Yellowtail-Regular.ttf"); }
+@font-face { font-family:"Courier Prime"; src:url("assets/fontes/CourierPrime-Bold.ttf"); font-weight:700; }
+
+/* K: escrito dentro */
+.k-col { position:absolute; margin:0; font:800 78px/1.02 "Nunito"; letter-spacing:-.01em; color:#3A1F0E; text-align:left; }
+.k-col.claro { color:#FCFDF5; text-shadow:0 2px 10px rgba(0,0,0,.5), 0 0 2px rgba(0,0,0,.3); }
+.k-ult { color:#B4532A; } .k-col.claro .k-ult { color:#F2C14E; }
+.v-mark .k-col { color:#2F5D74; } .v-mark .k-col.claro { color:#F2C14E; }
+
+/* L: palavra dourada */
+.l-bloco { position:absolute; left:0; right:0; text-align:center; }
+.l-palavra { margin:0; font:400 200px/1 "Yellowtail"; color:#FCFDF5; text-shadow:0 4px 16px rgba(0,0,0,.45), 0 0 3px rgba(0,0,0,.25); }
+.l-linha { margin:14px 0 0; font:600 40px "Instrument Sans"; letter-spacing:.18em; text-transform:uppercase; color:#FCFDF5;
+           text-shadow:0 2px 8px rgba(0,0,0,.55); }
+.l-clarao { position:absolute; inset:0; mix-blend-mode:screen;
+            background:radial-gradient(circle at 82% 14%, rgba(255,244,214,.97) 0, rgba(255,226,160,.7) 20%, rgba(255,214,140,.25) 42%, rgba(255,214,140,0) 62%); }
+.v-ouro .l-palavra { color:#F2C14E; text-shadow:0 3px 10px rgba(58,31,14,.55); }
+.v-ouro .l-palavra::after { content:""; display:block; width:300px; height:4px; margin:6px auto 0; border-radius:2px;
+                            background:linear-gradient(90deg, #C9A132, #7A4E1C); }
+.v-cacau .l-palavra { color:#3A1F0E; text-shadow:0 0 18px rgba(252,253,245,.6); }
+.v-cacau .l-linha { color:#3A1F0E; text-shadow:0 0 12px rgba(252,253,245,.7); }
+
+/* M: faixas de maré */
+.m-faixas { position:absolute; width:800px; display:flex; flex-direction:column; align-items:center; gap:6px; }
+.m-faixas span { display:block; padding:2px 20px 8px; font:700 74px/1 "Courier Prime"; background:#64A6C9; color:#17323F;
+                 transform:translateX(var(--dx)); }
+.v-solm .m-faixas span { background:#F2C14E; color:#3A1F0E; }
+.v-alterna .m-faixas span:nth-child(even) { background:#F2C14E; color:#3A1F0E; }
+
 /* variantes */
 .v-italico .a-frase { font:italic 600 76px/1.1 "Fraunces"; font-variation-settings:"SOFT" 100, "WONK" 0; letter-spacing:-.01em; }
 .v-mar .b-titulo { color:#17323F; } .v-mar .b-titulo em { color:#2F5D74; } .v-mar .b-nota.escura { color:#17323F; }
 .v-mar svg path[stroke="#3A1F0E"] { stroke:#17323F; }
 .v-poente .tag { background:#B4532A; color:#FCFDF5; } .v-poente .tag2 { background:#F2C14E; color:#3A1F0E; }
-.v-cordao .c-grupo::before { content:""; position:absolute; left:50%; top:-150px; width:5px; height:170px; margin-left:-2px;
+.v-cordao .c-grupo::before { content:""; position:absolute; left:50%; top:-150px; width:7px; height:170px; margin-left:-3px;
        border-radius:3px; background:linear-gradient(#C9A132, #7A4E1C); }
 .v-mar-d .d-leg { -webkit-text-stroke-color:#17323F; } .v-mar-d .aceso { color:#64A6C9; }
 .v-cheia .e-giga, .v-cheia .e-giga.claro { color:#F2C14E; -webkit-text-stroke:9px #3A1F0E; paint-order:stroke fill; filter:none; }
@@ -167,35 +258,40 @@ CSS_EXTRA = """
 .p-mini .tela { transform:scale(.314815); transform-origin:0 0; }
 .p-mini .num { width:48px; height:48px; font-size:28px; line-height:48px; }
 .p-rodape { position:absolute; left:40px; right:40px; top:900px; height:140px; border-top:2px solid rgba(58,31,14,.2);
-            display:flex; align-items:center; justify-content:space-between; font:500 32px/1.3 "Instrument Sans"; color:#5E3416; }
-.p-rodape b { font:700 56px "Instrument Sans"; color:#3A1F0E; letter-spacing:-.02em; }
-.capa h1 { position:absolute; left:70px; right:70px; top:70px; font:700 78px/1.05 "Instrument Sans"; letter-spacing:-.03em; }
-.capa .como { position:absolute; left:70px; right:70px; top:270px; font:600 44px/1.25 "Instrument Sans"; color:#3A1F0E;
+            display:flex; align-items:center; justify-content:space-between; gap:30px; font:500 30px/1.3 "Instrument Sans"; color:#5E3416; }
+.p-rodape .txt { max-width:700px; } .p-rodape .txt.aviso { color:#B4532A; font-weight:600; font-size:28px; }
+.p-rodape .gostou { white-space:nowrap; font:600 32px "Instrument Sans"; }
+.p-rodape b { font:700 60px "Instrument Sans"; color:#3A1F0E; letter-spacing:-.02em; margin-left:10px; }
+.capa h1 { position:absolute; left:70px; right:70px; top:64px; font:700 70px/1.05 "Instrument Sans"; letter-spacing:-.03em; }
+.capa h1 small { display:block; margin-top:12px; font:600 28px "Instrument Sans"; letter-spacing:.2em; text-transform:uppercase; color:#7A5A44; }
+.capa .como { position:absolute; left:70px; right:70px; top:250px; font:600 42px/1.25 "Instrument Sans"; color:#3A1F0E;
               border-left:8px solid #A57D2C; padding-left:30px; }
-.capa .lista { position:absolute; left:70px; right:70px; top:470px; display:grid; grid-template-columns:1fr 1fr; gap:20px 50px; }
-.capa .lista div { font:500 34px/1.2 "Instrument Sans"; color:#5E3416; }
+.capa .lista { position:absolute; left:70px; right:70px; top:410px; display:grid; grid-template-columns:1fr 1fr; gap:22px 40px; }
+.capa .lista div { font:500 36px/1.2 "Instrument Sans"; color:#5E3416; white-space:nowrap; }
 .capa .lista b { display:inline-block; min-width:70px; font:700 40px "Instrument Sans"; color:#3A1F0E; }
-.capa .pe { position:absolute; left:70px; right:70px; top:960px; font:400 26px/1.3 "Instrument Sans"; color:#7A5A44; }
+.capa .pe { position:absolute; left:70px; right:70px; top:900px; font:400 27px/1.35 "Instrument Sans"; color:#7A5A44; }
 """
 
 
 def pagina(num, nome, letra, desc, classe, cenas):
     minis = "".join(f'<div class="p-mini"><b class="num">{i+1}</b>{tela(classe, foto, miolo)}</div>'
                     for i, (foto, miolo) in enumerate(cenas))
+    rodape = (f'<span class="txt aviso">{AVISO_M}</span>' if letra == "M"
+              else '<span class="txt">Cenas 1, 2 e 3 de um mesmo Reels, com quadros reais do vídeo da embalagem.</span>')
     return (f'<div class="area"><div class="p-topo"><div class="p-num">{num}</div>'
             f'<div><div class="p-estilo">Estilo {num.split(".")[0]} · variante {num.split(".")[1]}</div>'
             f'<div class="p-nome">{nome}</div><div class="p-desc">{desc}</div></div></div>'
             f'<div class="p-minis">{minis}</div>'
-            f'<div class="p-rodape"><span>Cenas 1, 2 e 3 de um Reels, com quadros reais do vídeo da embalagem.</span><span>Gostou? <b>{num}</b></span></div></div>')
+            f'<div class="p-rodape">{rodape}<span class="gostou">Gostou? <b>{num}</b></span></div></div>')
 
 
 def capa():
-    itens = "".join(f'<div><b>{n}</b>{nome} <small>({n}.1 a {n}.3)</small></div>'
+    itens = "".join(f'<div><b>{n}</b>{nome}</div>'
                     for n, (_, _, nome, _) in enumerate(ESTILOS, 1))
-    return ('<div class="area capa"><h1>Cardápio de estilos<br>dos Reels da Madame Solara</h1>'
+    return ('<div class="area capa"><h1>Cardápio de estilos dos Reels<small>Madame Solara</small></h1>'
             '<div class="como">Me diga os números de que gostou, por exemplo 2.1 e 5.3.</div>'
             f'<div class="lista">{itens}</div>'
-            '<div class="pe">Cada estilo tem 3 variantes. Cada página mostra 3 cenas de um mesmo Reels, com quadros reais do vídeo da embalagem.</div></div>')
+            '<div class="pe">Cada estilo tem 3 variantes (por exemplo 3.1, 3.2 e 3.3). Cada página mostra 3 cenas de um mesmo Reels, com quadros reais do vídeo da embalagem.</div></div>')
 
 
 def main():

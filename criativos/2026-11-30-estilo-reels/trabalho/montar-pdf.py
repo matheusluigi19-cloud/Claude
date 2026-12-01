@@ -1,6 +1,7 @@
 """Monta o PDF do cardápio de estilos dos Reels.
 
-Pega os quadros 90 (capa) a 120 (página 10.3) de `_previa/cardapio-quadros`,
+Pega a capa e as páginas (os últimos 3n+1 quadros de `_previa/cardapio-quadros`,
+com n estilos: 9n cenas + capa + 3n páginas = 12n+1 quadros),
 corta o pedaço de cima (1080 x 1080) de cada um e salva
 `_previa/cardapio-estilos-reels.pdf`, uma página por quadro.
 Rode de dentro de `trabalho/`, depois do snapshot (ver `estilo-reels.md`, seção 6).
@@ -14,11 +15,12 @@ SAIDA = AQUI.parent / "_previa" / "cardapio-estilos-reels.pdf"
 
 
 def main():
+    total = len(list(QUADROS.glob("frame-*.png")))
+    n = (total - 1) // 12
+    assert total == 12 * n + 1, f"{total} quadros não fecham com 12n+1"
     paginas = []
-    for i in range(90, 121):
-        q = QUADROS / f"frame-{i:02d}-at-{i}.5s.png"
-        if not q.exists():
-            q = QUADROS / f"frame-{i:03d}-at-{i}.5s.png"
+    for i in range(9 * n, total):
+        q = next(QUADROS.glob(f"frame-*-at-{i}.5s.png"))
         im = Image.open(q).convert("RGB").crop((0, 0, 1080, 1080))
         paginas.append(im)
     paginas[0].save(SAIDA, save_all=True, append_images=paginas[1:], resolution=150)

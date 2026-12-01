@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de 10 estilos (A a J, numerados de 1 a 10 no PDF) com rodízio, esperando a Stephanie escolher os números
+situacao: rascunho; banco de 13 estilos (A a M, numerados de 1 a 13 no PDF) com rodízio, esperando a Stephanie escolher os números
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -11,16 +11,18 @@ situacao: rascunho; banco de 10 estilos (A a J, numerados de 1 a 10 no PDF) com 
 A Stephanie **não quer um estilo único**: "ela quer coisas diferentes toda vez, ideias novas, mas boas" (2026-11-30). Então os Reels não têm uma cara fixa. Têm duas camadas:
 
 1. **Acabamento fixo** (seção 2): o que faz o vídeo ficar bom, em qualquer estilo. Vem das recusas dela (cartão creme, gradiente, fonte fina, cortes bruscos, vídeo fora do centro) e das referências que viralizaram.
-2. **Cardápio de estilos que gira** (seção 3): dez jeitos de texto já testados (A a J; G, H e I saíram das referências que a Stephanie mandou; J saiu do pedido dela de ver a frase num balãozinho de mensagem), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
+2. **Cardápio de estilos que gira** (seção 3): treze jeitos de texto já testados (A a M; G, H e I saíram das referências que a Stephanie mandou; J saiu do pedido dela de ver a frase num balãozinho de mensagem; K, L e M saíram da análise dos perfis @costamar.biquinis e @lojalindimais), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
 
 Continua valendo, sempre: logo oficial (nunca redesenhado, só no fim) e as regras de texto da marca (sem urgência, sem troca, nada inventado, sem telefone, sem "exclusiva" ou "autoral", sem travessão). Para os Reels, ela liberou fonte e cores diferentes ("Para os reels a fonte e algumas cores podem ser diferentes, precisamos mudar bastante").
 
-Prévia: **`_previa/cardapio-estilos-reels.pdf`** (31 páginas: capa + 10 estilos × 3 variantes, numeradas de 1.1 a 10.3; ver o mapa na seção 3), `_previa/contact-sheet.jpg` (as 11 folhas: A, B, C / D, E, F / G, H, I / J, J2), `_previa/folha-caminho-a.png` a `-j2.png`, `_previa/cenas-grandes.jpg` (as 18 cenas de A a F) e `_previa/cenas-grandes-ghi.jpg` (as 9 cenas de G, H e I). Todas usam quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0; G, H e I trocam a cena 2 pelo segundo 19,0, com o tecido da peça de perto) e as frases do teste 1, para comparar só o estilo.
+Prévia: **`_previa/cardapio-estilos-reels.pdf`** (40 páginas: capa + 13 estilos × 3 variantes, numeradas de 1.1 a 13.3; ver o mapa na seção 3), `_previa/contact-sheet.jpg` (as 11 folhas: A, B, C / D, E, F / G, H, I / J, J2), `_previa/folha-caminho-a.png` a `-j2.png`, `_previa/cenas-grandes.jpg` (as 18 cenas de A a F) e `_previa/cenas-grandes-ghi.jpg` (as 9 cenas de G, H e I). Todas usam quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0; G, H e I trocam a cena 2 pelo segundo 19,0, com o tecido da peça de perto) e as frases do teste 1, para comparar só o estilo.
 
 ## 1. De onde veio cada escolha (só inspiração, nada copiado)
 
 | Referência | O que vimos | O que virou aqui |
 |---|---|---|
+| @lojalindimais, pergunta escrita dentro da sacola vazia (61 mil) e aviso de domingo | frase dentro do fundo liso da sacola, uma palavra por linha, letra redonda e grossa; palavras em faixas justas de cor, desalinhadas | estilos K (escrito dentro) e M (faixas de maré). Frases, cores e marca deles não foram usadas. |
+| @costamar.biquinis, "lançamento" na praia ao pôr do sol (8,2 mil com 428 seguidores) | uma palavra cursiva encorpada, clara e com sombra, parada no meio enquanto as tomadas trocam; linha pequena em caixa alta embaixo | estilo L (palavra dourada), com clarão de luz de sol entre as tomadas |
 | @cris___closet, "primeiro pedido" (450 mil views) | uma tomada só, câmera de cima, embrulho sempre no centro; frase pequena branca com sombra curta e emoji do iPhone | estilo A; regra de câmera parada e peça no centro |
 | @useanaq, "vem embalar comigo?" (328 mil) | cortes sempre no fim de um gesto; frase-convite em primeira pessoa | regra de corte "só quando a mão sai do quadro" |
 | @veraomoda.praia, look montado na mesa (483 mil) | serifa pequena, centro que não muda entre cortes, tons caramelo | cores Cacau e Terracota |
@@ -32,7 +34,7 @@ Prévia: **`_previa/cardapio-estilos-reels.pdf`** (31 páginas: capa + 10 estilo
 | Legendas de criadoras de conteúdo (tendência geral de Reels com fala) | palavra da vez destacada enquanto a pessoa fala | estilo D |
 | 5 prints que a Stephanie mandou em 2026-11-30 (`trabalho/referencias-stephanie/`, Reels da Usee Sirena), "faça alguns nesse estilo também" | frase branca no meio da tela, sem fundo, sobre céu, pôr do sol ou tecido, com sombra suave; letra alta e estreita ou serifa clássica, às vezes com uma linha escrita à mão; emojis pequenos espalhados como adesivos; frase amarela com contorno sobre o tecido do biquíni, com estrelinhas | estilos G (letra estreita + adesivos), H (linha à mão + serifa grande) e I (amarelo no tecido + estrelinhas). Frases, cores e marca deles não foram usadas. |
 
-Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-moda-praia.md` e `vault/Madame Solara/Referências de Reels (Usee Sirena).md`.
+Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-moda-praia.md`, `vault/Madame Solara/Referências de Reels (Usee Sirena).md` e `vault/Madame Solara/Referências/2026-11-30-perfis-costamar-lindimais.md`.
 
 ## 2. Acabamento fixo (vale para todo Reels, em qualquer estilo)
 
@@ -99,6 +101,9 @@ Cada estilo tem um número e cada variante um subnúmero. A variante .1 é o est
 | 8 | H. Bilhete e serifa | como abaixo | cores de mar | invertido: serifa pequena em cima, linha à mão grande |
 | 9 | I. Amarelo no tecido | como abaixo | frase em Creme com contorno | concha e brilhos no lugar das estrelas-do-mar |
 | 10 | J. Balãozinho de mensagem | balão de DM | balão de fala amarelo | balão de DM em cores de pôr do sol |
+| 11 | K. Escrito dentro | como abaixo | pergunta em Azul Fundo, resposta em Sol | minúscula, última palavra em Terracota, concha e brilho |
+| 12 | L. Palavra dourada | como abaixo | palavra em Sol com fio dourado embaixo | no alto, em Cacau, sobre a parede clara |
+| 13 | M. Faixas de maré | faixas Azul Solara | faixas Sol | faixas alternando Azul Solara e Sol |
 
 Quem gera: `trabalho/gerar-cardapio.py` (usa as cenas e o visual do `gerar-amostras.py`; ver seção 6).
 
@@ -170,11 +175,33 @@ A frase vira uma mensagem. Ela gostou da ideia da etiqueta (C) e quis ver a fras
 - Entrada: o balão sobe e aparece como mensagem chegando (no balão de fala, cresce a partir da pontinha); a reação vem depois, com um pulinho.
 - Atenção: o balão é um bloco de cor atrás do texto, pequeno e colorido (diferente do cartão creme recusado), como a etiqueta do C.
 
+### K. Escrito dentro (da análise da Lindimais)
+A frase numa coluna estreita, uma palavra por linha, numa parte lisa do quadro; depois do corte, a resposta em creme sobre a peça. Direto, com cara de bilhete; bom para unboxing e pergunta-gancho.
+- Fonte: Nunito 800, 78 px.
+- Cores: Cacau `#3A1F0E` na parte clara; Creme com sombra suave sobre a peça.
+- Posição: o ideal é **dentro do fundo liso da ecobag ou da caixa aberta**, filmada de cima. No vídeo da embalagem a frente da ecobag tem a estampa da marca, então nas amostras a coluna fica na parede lisa ao lado dela. Num vídeo novo, filmar a ecobag aberta de cima para usar o fundo liso.
+- Elementos: nenhum, ou 1 emoji pequeno (concha, brilho) no fim.
+- Entrada: as palavras aparecem uma a uma, de cima para baixo.
+
+### L. Palavra dourada (da análise da Costa Mar)
+Uma palavra só, escrita à mão em letra encorpada, parada no mesmo lugar enquanto 2 ou 3 tomadas trocam por baixo; as tomadas se ligam com um clarão de luz de sol. Embaixo, uma linha pequena em caixa alta. Elegante e de verão; bom para chegada de coleção, praia e pôr do sol.
+- Fontes: Yellowtail, 200 px (a palavra); Instrument Sans 600, 40 px, caixa alta espaçada (a linha).
+- Cores: Creme com sombra suave sobre a peça ou sobre o escuro; Cacau sobre a parede clara (variante 12.3); Sol com fio dourado embaixo (12.2: o dourado aqui é só o fio).
+- Clarão: luz quente que cresce de um canto e some em 0,4 s, no lugar do corte. É luz, não escurecido: nada de gradiente escuro atrás do texto.
+- Posição: a palavra no meio ou no terço de baixo, sempre fora do QR code e da estampa; a mesma posição em todas as tomadas.
+
+### M. Faixas de maré (da análise da Lindimais)
+Uma palavra por linha, cada uma numa faixa justa de cor, um pouco desalinhadas como ondas; fecha com 2 ou 3 brilhos de luz. Bom para Reels com narração e para aviso.
+- Fonte: Courier Prime Bold, 74 px.
+- Cores: faixa Azul Solara `#64A6C9` com letra Marinho `#17323F`, ou faixa Sol `#F2C14E` com letra Cacau; ou as duas alternadas.
+- **Atenção:** tem cor atrás de cada palavra, e a Stephanie recusou fundo atrás da frase. Vai no PDF como opção, com esse aviso na página. Nunca faixa creme ou branca.
+- Entrada: uma faixa por vez, entrando de lado como onda.
+
 ## 4. Como o rodízio funciona (para o `reels-solara`, depois da aprovação)
 1. Antes das opções de um Reels novo, olhar a tabela "Onde cada estilo já foi usado" (abaixo).
 2. Oferecer **3 opções** de visual: duas do cardápio que **não** apareceram nos últimos 3 Reels, e **uma ideia nova**, inventada para aquele vídeo (nova mistura de fonte, elemento ou jeito de entrar o texto), sempre dentro do acabamento fixo.
-3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C; céu, praia ou frase com personalidade, G; apresentar a loja ou a peça, H; tecido de perto, I; conversa, pergunta e resposta da loja, J.
-4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio com a próxima letra (K, L...) e o próximo número (11, 12...); se ela recusar, anotar em "Gosto da Stephanie" o porquê. Referências que ela mandar também viram estilos novos (foi assim com G, H, I e J).
+3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C; céu, praia ou frase com personalidade, G; apresentar a loja ou a peça, H; tecido de perto, I; conversa, pergunta e resposta da loja, J; unboxing com a ecobag aberta, K; chegada de coleção e praia, L; narração ou aviso, M.
+4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio com a próxima letra (N, O...) e o próximo número (14, 15...); se ela recusar, anotar em "Gosto da Stephanie" o porquê. Referências que ela mandar também viram estilos novos (foi assim com G, H, I, J, K, L e M).
 5. Registrar aqui qual estilo foi usado em cada Reels entregue.
 
 ### Onde cada estilo já foi usado
@@ -197,6 +224,9 @@ Arquivos em `trabalho/fontes/`, com a licença de cada uma (`*-OFL.txt`). Baixad
 | Dancing Script | `DancingScript-VF.ttf` | H |
 | DM Serif Display | `DMSerifDisplay-Regular.ttf` | H, variante 5.3 |
 | Poppins SemiBold | `Poppins-SemiBold.ttf` | I |
+| Nunito | `Nunito-VF.ttf` | K |
+| Yellowtail | `Yellowtail-Regular.ttf` | L (licença Apache 2.0, `yellowtail-LICENSE.txt`, também liberada para uso comercial) |
+| Courier Prime Bold | `CourierPrime-Bold.ttf` | M |
 
 Cores novas, só nos Reels: Cacau `#3A1F0E`, Terracota `#B4532A`, Sol `#F2C14E`. As outras são da paleta da marca.
 
@@ -205,6 +235,6 @@ Os dois programas escrevem o mesmo `trabalho/reels/index.html`: rode um de cada 
 
 **Folhas (amostras):** de dentro de `trabalho/`, `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`, `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,43.5 -o ../../_previa/amostras` (44 quadros: cenas 0 a 32, folhas 33 a 43, na ordem A, B, C, D, E, F, G, H, I, J, J2). Cada folha é o pedaço de cima (1080 × 1080) do quadro. `python revisar.py <saída.jpg> 0` (ou `9`, ou `18`) junta 9 cenas com as linhas das áreas seguras.
 
-**PDF do cardápio:** de dentro de `trabalho/`, `python gerar-cardapio.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,120.5 -o ../../_previa/cardapio-quadros` (121 quadros: cenas das variantes 0 a 89, três por variante na ordem 1.1 a 10.3; capa no 90; páginas 91 a 120). Por fim, `python montar-pdf.py` corta o pedaço de cima (1080 × 1080) dos quadros 90 a 120 e salva `_previa/cardapio-estilos-reels.pdf`.
+**PDF do cardápio:** de dentro de `trabalho/`, `python gerar-cardapio.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,156.5 -o ../../_previa/cardapio-quadros` (157 quadros: cenas das variantes 0 a 116, três por variante na ordem 1.1 a 13.3; capa no 117; páginas 118 a 156). Por fim, `python montar-pdf.py` corta o pedaço de cima (1080 × 1080) da capa e das páginas e salva `_previa/cardapio-estilos-reels.pdf`.
 
 Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.
