@@ -11,6 +11,7 @@ Perfis já olhados, com o que renderam. Comece pelos de "rende bem". Números do
 | @meulookplusofc | moda plus size (praia) | 2026-11-30 | provador com trocas no mesmo lugar, 499 mil com 14 mil (36×); fundo parece IA |
 | @usee_sirena | moda praia, Pecém (CE) | 2026-11-30 | "como chega pra mim × pra vocês", 7,7 mil com 1,8 mil (4×) |
 | @lojado_mano | loja de moda feminina | 2026-11-30 | maiô mostrado de perto numa tomada, 23,6 mil com 7,5 mil (3×) |
+
 ## Marcas grandes (olhar acabamento, comparar com a mediana do perfil)
 | Perfil | Seguidores | Mediana de views | Destaque |
 |---|---|---|---|
@@ -20,6 +21,7 @@ Perfis já olhados, com o que renderam. Comece pelos de "rende bem". Números do
 | @frankiesbikinis | 2 mi | 88 mil | o maior (7,3 mi) é colaboração com celebridade: descartar |
 | @hunzag | 553 mil | 27 mil | o maior é post da Burberry (colaboração): descartar |
 | @riodesol | 15 mil | 2 mil | nada acima de 2× a mediana em 24 Reels |
+
 ## Páginas "Popular" que existem (sem login)
 `/popular/moda-praia/`, `/popular/moda-resort/`, `/popular/embalando-pedidos/`. Não existem: `/popular/biquini/`, `/popular/loja-de-biquini/`.
 

@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de 9 estilos (A a I) com rodízio, esperando a Stephanie aprovar o cardápio
+situacao: rascunho; banco de 10 estilos (A a J, numerados de 1 a 10 no PDF) com rodízio, esperando a Stephanie escolher os números
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -11,11 +11,11 @@ situacao: rascunho; banco de 9 estilos (A a I) com rodízio, esperando a Stephan
 A Stephanie **não quer um estilo único**: "ela quer coisas diferentes toda vez, ideias novas, mas boas" (2026-11-30). Então os Reels não têm uma cara fixa. Têm duas camadas:
 
 1. **Acabamento fixo** (seção 2): o que faz o vídeo ficar bom, em qualquer estilo. Vem das recusas dela (cartão creme, gradiente, fonte fina, cortes bruscos, vídeo fora do centro) e das referências que viralizaram.
-2. **Cardápio de estilos que gira** (seção 3): nove jeitos de texto já testados (A a I; G, H e I saíram das referências que a Stephanie mandou), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
+2. **Cardápio de estilos que gira** (seção 3): dez jeitos de texto já testados (A a J; G, H e I saíram das referências que a Stephanie mandou; J saiu do pedido dela de ver a frase num balãozinho de mensagem), mais um estilo novo inventado a cada vídeo. Cada Reels usa um estilo diferente dos últimos.
 
 Continua valendo, sempre: logo oficial (nunca redesenhado, só no fim) e as regras de texto da marca (sem urgência, sem troca, nada inventado, sem telefone, sem "exclusiva" ou "autoral", sem travessão). Para os Reels, ela liberou fonte e cores diferentes ("Para os reels a fonte e algumas cores podem ser diferentes, precisamos mudar bastante").
 
-Prévia: `_previa/contact-sheet.jpg` (as 9 folhas: A, B, C / D, E, F / G, H, I), `_previa/folha-caminho-a.png` a `-i.png`, `_previa/cenas-grandes.jpg` (as 18 cenas de A a F) e `_previa/cenas-grandes-ghi.jpg` (as 9 cenas de G, H e I). Todas usam quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0; G, H e I trocam a cena 2 pelo segundo 19,0, com o tecido da peça de perto) e as frases do teste 1, para comparar só o estilo.
+Prévia: **`_previa/cardapio-estilos-reels.pdf`** (31 páginas: capa + 10 estilos × 3 variantes, numeradas de 1.1 a 10.3; ver o mapa na seção 3), `_previa/contact-sheet.jpg` (as 11 folhas: A, B, C / D, E, F / G, H, I / J, J2), `_previa/folha-caminho-a.png` a `-j2.png`, `_previa/cenas-grandes.jpg` (as 18 cenas de A a F) e `_previa/cenas-grandes-ghi.jpg` (as 9 cenas de G, H e I). Todas usam quadros reais do vídeo da embalagem (`Material para criação/IMG_7553.MOV`, segundos 0,6, 12,4 e 21,0; G, H e I trocam a cena 2 pelo segundo 19,0, com o tecido da peça de perto) e as frases do teste 1, para comparar só o estilo.
 
 ## 1. De onde veio cada escolha (só inspiração, nada copiado)
 
@@ -53,6 +53,9 @@ Pesquisa completa: `vault/Madame Solara/Referências/2026-11-30-reels-virais-mod
 - **Nada de letra fina:** sem a Italiana e sem serifas de traço fino em frase sobre vídeo. A Italiana só aparece dentro do logo oficial, no fecho.
 - Área segura: nada de texto nos 250 px de cima nem nos 340 px de baixo.
 
+### Tema dos elementos (regra da Stephanie, 2026-11-30)
+Todo elemento (emoji, adesivo, desenho, traço, forma e cor) tem que ser de **praia, mar, luz, sol ou do universo feminino**: concha, onda, sol, estrela-do-mar, hibisco, peixinho tropical, brilho de luz, coração, laço. Ela viu o cardápio A a F e disse: "os elementos tem que ser todos relacionados a praia, mar, luz, sol e femino, alguns ai fugiram totalmente do tema da marca". Nada de estrela comum, cruzinha, zigue-zague, seta reta, etiqueta de preço com cara de liquidação.
+
 ### Emoji
 - Sempre o desenho do iPhone (PNG em `trabalho/emoji/`, baixados do Emojipedia, 160 × 160 px). O desenho é da Apple; a Stephanie foi avisada e autorizou em 2026-11-30.
 - 1 a 3 por tela. Só no estilo G vão 2 a 4 por tela, pequenos (55 a 95 px), soltos em volta da frase como adesivos. Nunca emoji de outro estilo.
@@ -74,11 +77,30 @@ Logo oficial + "Você é o seu padrão!" + chamada calma ("Chame na DM"). A assi
 - Texto por cima do QR code ou da estampa da ecobag.
 - Telefone da ecobag aparecendo (borrar ou recortar).
 - Emoji que não seja do iPhone; mais de 3 emojis por tela (no G, mais de 4).
+- Elemento fora do tema (estrela comum, cruzinha, zigue-zague, seta reta, forma de etiqueta de preço).
 - Copiar frase, arte ou música de outro perfil.
 - Urgência ("corre", "últimas unidades"), preço como gancho, selo piscando.
 - **Repetir o estilo dos últimos 3 Reels** (ver seção 4).
 
 ## 3. Cardápio de estilos (testados nas amostras)
+
+### Números do PDF (é por eles que a Stephanie responde)
+Cada estilo tem um número e cada variante um subnúmero. A variante .1 é o estilo como está descrito abaixo.
+
+| Nº | Estilo | .1 | .2 | .3 |
+|---|---|---|---|---|
+| 1 | A. Legenda nativa | como abaixo | frase no alto, escura, com concha, onda e sol | frase em serifa itálica (Fraunces) |
+| 2 | B. Editorial quente | como abaixo | cores de mar (Azul Fundo e Azul Solara) | com solzinho dourado de traço ao lado do título |
+| 3 | C. Etiquetas | como abaixo | cores de pôr do sol (Terracota e Sol) | etiqueta pendurada num cordão dourado, com concha e onda |
+| 4 | D. Legenda que acende | como abaixo | palavra acesa em Azul Solara | em letra minúscula, no alto |
+| 5 | E. Gigante | como abaixo | palavra gigante cheia em Sol | palavra gigante em serifa (DM Serif Display) |
+| 6 | F. Rabisco à mão | como abaixo | traços e letra em Azul Fundo | sol desenhado e raios em volta do círculo |
+| 7 | G. Adesivos de verão | como abaixo | frase em amarelo Sol | frase alinhada à esquerda, com brilho, laço e coração |
+| 8 | H. Bilhete e serifa | como abaixo | cores de mar | invertido: serifa pequena em cima, linha à mão grande |
+| 9 | I. Amarelo no tecido | como abaixo | frase em Creme com contorno | concha e brilhos no lugar das estrelas-do-mar |
+| 10 | J. Balãozinho de mensagem | balão de DM | balão de fala amarelo | balão de DM em cores de pôr do sol |
+
+Quem gera: `trabalho/gerar-cardapio.py` (usa as cenas e o visual do `gerar-amostras.py`; ver seção 6).
 
 ### A. Legenda nativa
 Parece o texto do próprio Instagram. O mais discreto: o vídeo manda. Bom para vídeos bonitos por si (praia, peça no corpo).
@@ -87,14 +109,15 @@ Parece o texto do próprio Instagram. O mais discreto: o vídeo manda. Bom para 
 - Posição: centralizada, entre 55% e 80% da altura. Emoji do iPhone no fim. Entra palavra por palavra.
 
 ### B. Editorial quente
-Título grande e firme no alto, palavra em itálico, nota escrita à mão com seta apontando a peça. Bom para mostrar detalhe (etiqueta, amarração, tecido).
+Título grande e firme no alto, palavra em itálico, nota escrita à mão com seta em onda apontando a peça. Bom para mostrar detalhe (etiqueta, amarração, tecido).
 - Fontes: Inter Tight 800, 122 px, letras apertadas (-0,05 em); destaque em Fraunces itálico 600, 128 px; nota em Caveat 700, 76 px.
 - Cores: Cacau `#3A1F0E` (título), Terracota `#B4532A` (itálico), nota em Creme sobre escuro ou Cacau sobre claro.
 - Posição: título logo abaixo da área segura de cima (a partir de 262 px), sobre a parede clara. Só funciona com o alto do quadro claro e liso.
+- Elementos: seta em onda (como o mar), desenhada à mão. Até 2026-11-30 era uma seta curva comum; trocada pela regra do tema.
 - Entrada: título sobe devagar, a seta se desenha, a nota aparece depois.
 
 ### C. Etiquetas
-A frase vira uma etiqueta de roupa (com ponta e furinho), ligando o texto à etiqueta real da Solara; emoji do iPhone grande como adesivo. Bom para listas curtas e chegadas.
+A frase vira uma etiqueta de roupa de canto arredondado, com um solzinho no lugar do furo, como a etiqueta real da Solara; emoji do iPhone grande como adesivo. **A Stephanie gostou deste** (2026-11-30). Até então a etiqueta tinha ponta e furinho, com cara de etiqueta de preço; trocada pela regra do tema. Bom para listas curtas e chegadas.
 - Fonte: Instrument Sans 600/700, 66 px.
 - Cores: etiqueta Azul Fundo `#2F5D74` com letra Creme; destaque Azul Solara `#64A6C9` com letra Marinho `#17323F`.
 - Etiqueta levemente inclinada (-2° e +1,5°), sombra suave; emoji 150 px. Entra pendurada, com balanço leve que para em 0,8 s.
@@ -113,7 +136,7 @@ Uma palavra enorme só no contorno, de ponta a ponta, como capa de revista, e a 
 - Entrada: o contorno da palavra corre e se fecha; a frase aparece depois.
 
 ### F. Rabisco à mão
-Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado tremidinho, estrelinhas. O mais pessoal; bom para bastidores e "embalando com carinho".
+Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado em onda, brilhos de luz. Até 2026-11-30 eram cruzinhas e sublinhado em zigue-zague; trocados pela regra do tema. O mais pessoal; bom para bastidores e "embalando com carinho".
 - Fonte: Caveat 700, 96 px.
 - Cores: Cacau sobre claro; Creme com sombra sobre escuro.
 - Traços de 7 a 8 px que se desenham como caneta no papel; frase aparece letra por letra.
@@ -122,7 +145,7 @@ Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado trem
 Frase no meio da tela em letra alta e estreita, sem fundo, e emojis pequenos soltos em volta, como adesivos. Leve e com cara de verão; bom para frases mais longas e com personalidade, e para vídeo sobre céu, mar, pôr do sol ou tecido.
 - Fonte: Libre Caslon Condensed 500, 116 px, letra minúscula.
 - Cores: Creme com sombra suave (`0 2px 12px` preto 45%) sobre tecido, peça ou céu; Cacau na parede clara.
-- Elementos: 2 a 4 emojis do iPhone (hibisco, concha, estrela, coração branco, sol, laço), 55 a 95 px, um pouco tortos.
+- Elementos: 2 a 4 emojis do iPhone (hibisco, concha, onda, coração branco, sol, laço), 55 a 95 px, um pouco tortos. A estrela comum saiu em 2026-11-30 (fora do tema); entrou a onda.
 - Entrada: a frase entra inteira, subindo de leve; os adesivos aparecem um a um, com um pulinho.
 
 ### H. Bilhete e serifa (das referências da Stephanie)
@@ -133,17 +156,25 @@ Duas vozes: uma linha escrita à mão, pequena, em cima, e a parte importante gr
 - Entrada: a linha à mão se escreve da esquerda para a direita; a serifa aparece logo depois.
 
 ### I. Amarelo no tecido (das referências da Stephanie)
-Frase inteira em amarelo com contorno fino, por cima do tecido da peça, e estrelinhas azuis em volta. Alegre e direto; bom para peça de perto (biquíni, maiô, tecido) e para pergunta-gancho.
+Frase inteira em amarelo com contorno fino, por cima do tecido da peça, e estrelas-do-mar azuis em volta. Alegre e direto; bom para peça de perto (biquíni, maiô, tecido) e para pergunta-gancho.
 - Fonte: Poppins SemiBold, 90 px, letra normal.
-- Cores: letra Sol `#F2C14E`, contorno Cacau de 7 px e sombra suave; estrelinhas cheias em Azul Solara `#64A6C9` com borda creme.
-- Elementos: 2 ou 3 estrelinhas de 5 pontas, de tamanhos diferentes. Diferente do D: aqui é a frase toda em amarelo, letra normal e contorno fino.
-- Entrada: a frase aparece de uma vez, crescendo de leve; as estrelinhas surgem uma a uma.
+- Cores: letra Sol `#F2C14E`, contorno Cacau de 7 px e sombra suave; estrelas-do-mar em Azul Solara `#64A6C9` com borda e pontinhos creme.
+- Elementos: 2 ou 3 estrelas-do-mar de braços arredondados, de tamanhos diferentes. Até 2026-11-30 eram estrelas comuns de 5 pontas; trocadas pela regra do tema. Diferente do D: aqui é a frase toda em amarelo, letra normal e contorno fino.
+- Entrada: a frase aparece de uma vez, crescendo de leve; as estrelas-do-mar surgem uma a uma.
+
+### J. Balãozinho de mensagem (pedido da Stephanie)
+A frase vira uma mensagem. Ela gostou da ideia da etiqueta (C) e quis ver a frase num balãozinho (2026-11-30). Dois jeitos:
+- **Jeito 1, DM (folha `-j.png`, variante 10.1):** a loja fala num balão Azul Fundo `#2F5D74` com letra Creme, à direita; a cliente responde num balão Azul Solara `#64A6C9` com letra Marinho, à esquerda; uma bolinha creme com um hibisco faz a reação. Instrument Sans 600, 62 px, canto arredondado com uma ponta mais reta do lado de quem fala.
+- **Jeito 2, balão de fala (folha `-j2.png`, variante 10.2):** balão amarelo Sol `#F2C14E` com borda Cacau de 5 px e pontinha virada para a peça ou a etiqueta; Instrument Sans 700, 64 px, letra Cacau; 1 emoji do iPhone ao lado (brilho, concha ou sol).
+- Elementos: emoji no fim da frase (brilho, coração, hibisco). Nada de print falso de conversa com nome de cliente.
+- Entrada: o balão sobe e aparece como mensagem chegando (no balão de fala, cresce a partir da pontinha); a reação vem depois, com um pulinho.
+- Atenção: o balão é um bloco de cor atrás do texto, pequeno e colorido (diferente do cartão creme recusado), como a etiqueta do C.
 
 ## 4. Como o rodízio funciona (para o `reels-solara`, depois da aprovação)
 1. Antes das opções de um Reels novo, olhar a tabela "Onde cada estilo já foi usado" (abaixo).
 2. Oferecer **3 opções** de visual: duas do cardápio que **não** apareceram nos últimos 3 Reels, e **uma ideia nova**, inventada para aquele vídeo (nova mistura de fonte, elemento ou jeito de entrar o texto), sempre dentro do acabamento fixo.
-3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C; céu, praia ou frase com personalidade, G; apresentar a loja ou a peça, H; tecido de perto, I.
-4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio com a próxima letra (J, K...); se ela recusar, anotar em "Gosto da Stephanie" o porquê. Referências que ela mandar também viram estilos novos (foi assim com G, H e I).
+3. Combinar o estilo com o vídeo: com narração, D; detalhe da peça, B ou F; gancho de uma palavra, E; vídeo que já é bonito sozinho, A; lista ou chegada, C; céu, praia ou frase com personalidade, G; apresentar a loja ou a peça, H; tecido de perto, I; conversa, pergunta e resposta da loja, J.
+4. Se a ideia nova for aprovada e o vídeo for entregue, ela entra no cardápio com a próxima letra (K, L...) e o próximo número (11, 12...); se ela recusar, anotar em "Gosto da Stephanie" o porquê. Referências que ela mandar também viram estilos novos (foi assim com G, H, I e J).
 5. Registrar aqui qual estilo foi usado em cada Reels entregue.
 
 ### Onde cada estilo já foi usado
@@ -156,18 +187,24 @@ Arquivos em `trabalho/fontes/`, com a licença de cada uma (`*-OFL.txt`). Baixad
 
 | Fonte | Arquivo | Estilos |
 |---|---|---|
-| Instrument Sans | `InstrumentSans-VF.ttf` | A, C, E (e textos das folhas) |
+| Instrument Sans | `InstrumentSans-VF.ttf` | A, C, E, J (e textos das folhas e do PDF) |
 | Inter Tight | `InterTight-VF.ttf`, `InterTight-Italic-VF.ttf` | B, D, E |
-| Fraunces itálico | `Fraunces-Italic-VF.ttf` | B |
+| Fraunces itálico | `Fraunces-Italic-VF.ttf` | B, variante 1.3 |
 | Caveat | `Caveat-VF.ttf` | B, F |
 | Instrument Serif | `InstrumentSerif-Regular.ttf`, `-Italic.ttf` | testada no B e trocada pela Fraunces (traço fino demais) |
 | Cormorant itálico | `Cormorant-Italic-VF.ttf` | sugerida pela pesquisa; não usada (traço fino, parecido com a Italiana) |
 | Libre Caslon Condensed | `LibreCaslonCondensed-VF.ttf` | G (a Roboto Serif estreita foi testada antes e ficou larga demais) |
 | Dancing Script | `DancingScript-VF.ttf` | H |
-| DM Serif Display | `DMSerifDisplay-Regular.ttf` | H |
+| DM Serif Display | `DMSerifDisplay-Regular.ttf` | H, variante 5.3 |
 | Poppins SemiBold | `Poppins-SemiBold.ttf` | I |
 
 Cores novas, só nos Reels: Cacau `#3A1F0E`, Terracota `#B4532A`, Sol `#F2C14E`. As outras são da paleta da marca.
 
-## 6. Como refazer as amostras
-De dentro de `trabalho/`: `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`: `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,35.5 -o ../../_previa/amostras` (36 quadros: cenas 0 a 26, folhas 27 a 35). `python revisar.py <saída.jpg> 0` (ou `9`, ou `18`) junta 9 cenas com as linhas das áreas seguras. Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.
+## 6. Como refazer as amostras e o PDF
+Os dois programas escrevem o mesmo `trabalho/reels/index.html`: rode um de cada vez, e só rode o outro depois que a fotografia dos quadros terminar.
+
+**Folhas (amostras):** de dentro de `trabalho/`, `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`, `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,43.5 -o ../../_previa/amostras` (44 quadros: cenas 0 a 32, folhas 33 a 43, na ordem A, B, C, D, E, F, G, H, I, J, J2). Cada folha é o pedaço de cima (1080 × 1080) do quadro. `python revisar.py <saída.jpg> 0` (ou `9`, ou `18`) junta 9 cenas com as linhas das áreas seguras.
+
+**PDF do cardápio:** de dentro de `trabalho/`, `python gerar-cardapio.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,120.5 -o ../../_previa/cardapio-quadros` (121 quadros: cenas das variantes 0 a 89, três por variante na ordem 1.1 a 10.3; capa no 90; páginas 91 a 120). Por fim, `python montar-pdf.py` corta o pedaço de cima (1080 × 1080) dos quadros 90 a 120 e salva `_previa/cardapio-estilos-reels.pdf`.
+
+Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.

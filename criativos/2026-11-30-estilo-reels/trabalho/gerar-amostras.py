@@ -23,12 +23,14 @@ EMO = {
     "coracao_branco": '<img class="emo" src="assets/emoji/white-heart_1f90d.png" alt="">',
     "sol": '<img class="emo" src="assets/emoji/sun_2600-fe0f.png" alt="">',
     "peixe": '<img class="emo" src="assets/emoji/tropical-fish_1f420.png" alt="">',
+    "onda": '<img class="emo" src="assets/emoji/water-wave_1f30a.png" alt="">',
 }
 
 ARQ_EMO = {
     "brilho": "sparkles_2728", "coracao": "brown-heart_1f90e", "laco": "ribbon_1f380",
     "hibisco": "hibiscus_1f33a", "concha": "spiral-shell_1f41a", "estrela": "star_2b50",
     "coracao_branco": "white-heart_1f90d", "sol": "sun_2600-fe0f", "peixe": "tropical-fish_1f420",
+    "onda": "water-wave_1f30a",
 }
 
 
@@ -45,16 +47,44 @@ SETA_BAIXO = """<svg class="seta" viewBox="0 0 200 220" width="{w}" style="{st}"
 import math
 
 
-def seta(p0, c1, c2, p1, cor, sombra=False):
-    """Seta feita à mão: curva de p0 a p1 (pontos na tela de 1080x1920) e ponta em p1."""
-    ang = math.atan2(p1[1] - c2[1], p1[0] - c2[0])
+def _bezier(p0, c1, c2, p1, t):
+    u = 1 - t
+    return tuple(u**3 * a + 3 * u * u * t * b + 3 * u * t * t * c + t**3 * d for a, b, c, d in zip(p0, c1, c2, p1))
+
+
+def seta(p0, c1, c2, p1, cor, sombra=False, ondas=None, amp=17):
+    """Seta em onda, feita à mão: curva de p0 a p1 que ondula como o mar, com ponta em p1."""
     pts = []
-    for d in (math.radians(150), math.radians(-150)):
-        pts.append((p1[0] + 38 * math.cos(ang + d), p1[1] + 38 * math.sin(ang + d)))
+    n = 160
+    if ondas is None:
+        comp = sum(math.dist(_bezier(p0, c1, c2, p1, k / 40), _bezier(p0, c1, c2, p1, (k + 1) / 40)) for k in range(40))
+        ondas = max(2, round(comp / 120))
+    for k in range(n + 1):
+        t = k / n
+        x, y = _bezier(p0, c1, c2, p1, t)
+        x2, y2 = _bezier(p0, c1, c2, p1, min(1, t + 0.01))
+        x1, y1 = _bezier(p0, c1, c2, p1, max(0, t - 0.01))
+        dx, dy = x2 - x1, y2 - y1
+        L = math.hypot(dx, dy) or 1
+        off = amp * math.sin(2 * math.pi * ondas * t) * math.sin(math.pi * min(1, t * 1.15))
+        pts.append((x - dy / L * off, y + dx / L * off))
+    d = "M" + " L".join(f"{x:.1f} {y:.1f}" for x, y in pts)
+    ang = math.atan2(p1[1] - c2[1], p1[0] - c2[0])
+    cab = [(p1[0] + 38 * math.cos(ang + dd), p1[1] + 38 * math.sin(ang + dd)) for dd in (math.radians(150), math.radians(-150))]
     f = "filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));" if sombra else ""
     return (f'<svg class="seta" viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;{f}">'
-            f'<path d="M{p0[0]} {p0[1]} C {c1[0]} {c1[1]}, {c2[0]} {c2[1]}, {p1[0]} {p1[1]}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round"/>'
-            f'<path d="M{pts[0][0]:.0f} {pts[0][1]:.0f} L {p1[0]} {p1[1]} L {pts[1][0]:.0f} {pts[1][1]:.0f}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+            f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<path d="M{cab[0][0]:.0f} {cab[0][1]:.0f} L {p1[0]} {p1[1]} L {cab[1][0]:.0f} {cab[1][1]:.0f}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
+def sol_traco(cx, cy, r, cor, sombra=False, raios=12):
+    """Solzinho desenhado em traço: círculo e raios."""
+    f = "filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));" if sombra else ""
+    linhas = "".join(
+        f'<path d="M{cx + r*1.35*math.cos(a):.1f} {cy + r*1.35*math.sin(a):.1f} L{cx + r*1.75*math.cos(a):.1f} {cy + r*1.75*math.sin(a):.1f}"/>'
+        for a in (2 * math.pi * k / raios for k in range(raios)))
+    return (f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;{f}">'
+            f'<g fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round"><circle cx="{cx}" cy="{cy}" r="{r}"/>{linhas}</g></svg>')
 
 
 # ---------- CAMINHO A: legenda nativa ----------
@@ -109,22 +139,36 @@ def rabisco_circulo(cx, cy, rx, ry, cor, sombra=False):
             f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="8" stroke-linecap="round"/></svg>')
 
 
-def sublinhado(x0, x1, y, cor):
-    pts = " ".join(f"{'M' if i == 0 else 'L'}{x0 + i*(x1-x0)/12:.0f} {y + (10 if i % 2 else -6)}" for i in range(13))
+def sublinhado(x0, x1, y, cor, amp=9, periodo=86):
+    """Sublinhado em onda, como uma marola."""
+    n = 60
+    pts = [(x0 + (x1 - x0) * k / n, y + amp * math.sin(2 * math.pi * ((x1 - x0) * k / n) / periodo)) for k in range(n + 1)]
+    d = "M" + " L".join(f"{x:.1f} {yy:.1f}" for x, yy in pts)
     return (f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px">'
-            f'<path d="{pts}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+            f'<path d="{d}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
 
 
 def estrelas(lista, cor):
-    paths = "".join(f'<path d="M{x} {y-r} L{x} {y+r} M{x-r} {y} L{x+r} {y}" stroke="{cor}" stroke-width="6" stroke-linecap="round"/>'
+    """Brilhos de luz (estrela de 4 pontas, de lados curvos), cheios."""
+    paths = "".join(f'<path d="M{x} {y-r} Q{x} {y} {x+r*0.8:.0f} {y} Q{x} {y} {x} {y+r} Q{x} {y} {x-r*0.8:.0f} {y} Q{x} {y} {x} {y-r} Z" fill="{cor}"/>'
                     for x, y, r in lista)
     return f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px">{paths}</svg>'
+
+
+def raios_elipse(cx, cy, rx, ry, cor, sombra=False, raios=14):
+    """Raios em volta de um círculo feito à mão: o círculo vira um sol."""
+    f = "filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));" if sombra else ""
+    linhas = "".join(
+        f'<path d="M{cx + rx*1.16*math.cos(a):.1f} {cy + ry*1.12*math.sin(a):.1f} L{cx + (rx*1.16+46)*math.cos(a):.1f} {cy + (ry*1.12+46)*math.sin(a):.1f}"/>'
+        for a in (2 * math.pi * (k + 0.5) / raios for k in range(raios)))
+    return (f'<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;{f}">'
+            f'<g fill="none" stroke="{cor}" stroke-width="8" stroke-linecap="round">{linhas}</g></svg>')
 
 
 # ---------- CAMINHO F: rabisco à mão (tudo escrito e desenhado à mão) ----------
 F = [
     ("cena1", '<p class="f-mao" style="top:262px">você pediu uma peça...</p>'
-              + sublinhado(330, 760, 372, "#3A1F0E") + estrelas([(240, 520, 22), (850, 470, 16), (880, 560, 10)], "#3A1F0E")),
+              + sublinhado(330, 760, 372, "#3A1F0E") + estrelas([(240, 520, 34), (850, 470, 26), (885, 560, 16)], "#3A1F0E")),
     ("cena2", '<p class="f-mao" style="top:262px">tudo isso por uma peça só?</p>'
               + rabisco_circulo(730, 1290, 235, 190, "#FCFDF5", sombra=True)),
     ("cena3", rabisco_circulo(305, 965, 195, 265, "#FCFDF5", sombra=True)
@@ -133,15 +177,21 @@ F = [
 
 
 def estrelas5(lista, cor="#64A6C9"):
-    """Estrelinhas cheias de 5 pontas: (x, y, raio, giro)."""
+    """Estrelas-do-mar cheias, de braços gordinhos e pontinhos: (x, y, raio, giro)."""
     out = []
     for x, y, r, g in lista:
         pts = []
         for k in range(10):
             a = math.radians(-90 + g + k * 36)
-            rr = r if k % 2 == 0 else r * 0.45
+            rr = r if k % 2 == 0 else r * 0.46
             pts.append(f"{x + rr*math.cos(a):.1f},{y + rr*math.sin(a):.1f}")
-        out.append(f'<polygon points="{" ".join(pts)}" fill="{cor}" stroke="#FCFDF5" stroke-width="4" stroke-linejoin="round"/>')
+        pts = " ".join(pts)
+        out.append(f'<polygon points="{pts}" fill="#FCFDF5" stroke="#FCFDF5" stroke-width="{r*0.34+8:.1f}" stroke-linejoin="round"/>')
+        out.append(f'<polygon points="{pts}" fill="{cor}" stroke="{cor}" stroke-width="{r*0.34:.1f}" stroke-linejoin="round"/>')
+        for k in range(5):
+            a = math.radians(-90 + g + k * 72)
+            out.append(f'<circle cx="{x + r*0.55*math.cos(a):.1f}" cy="{y + r*0.55*math.sin(a):.1f}" r="{max(2.5, r*0.07):.1f}" fill="#FCFDF5" opacity=".85"/>')
+        out.append(f'<circle cx="{x}" cy="{y}" r="{max(2.5, r*0.08):.1f}" fill="#FCFDF5" opacity=".85"/>')
     return ('<svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;'
             'filter:drop-shadow(0 3px 5px rgba(0,0,0,.3))">' + "".join(out) + '</svg>')
 
@@ -149,7 +199,7 @@ def estrelas5(lista, cor="#64A6C9"):
 # ---------- CAMINHO G: adesivos de verão (refs da Stephanie 1, 4 e 5) ----------
 G = [
     ("cena1", '<p class="g-frase escura" style="top:285px">você pediu<br>uma peça.</p>'
-              + adesivo("hibisco", 130, 262, 92, -12) + adesivo("laco", 830, 420, 84, 10) + adesivo("estrela", 255, 470, 58, -6)),
+              + adesivo("hibisco", 130, 262, 92, -12) + adesivo("laco", 830, 420, 84, 10) + adesivo("onda", 250, 470, 64, -6)),
     ("cena4", '<p class="g-frase" style="top:1010px">tudo isso por<br>uma peça só?</p>'
               + adesivo("concha", 150, 960, 86, -10) + adesivo("brilho", 830, 955, 66, 0) + adesivo("coracao_branco", 880, 1235, 70, 12)),
     ("cena3", '<p class="g-frase" style="top:1300px">sim, madame.</p>'
@@ -169,11 +219,32 @@ H = [
 # ---------- CAMINHO I: amarelo no tecido (ref da Stephanie 3) ----------
 I = [
     ("cena1", '<p class="i-frase" style="top:1110px">Você pediu<br>uma peça.</p>'
-              + estrelas5([(175, 1105, 36, 10), (905, 1300, 28, -8), (870, 1085, 18, 20)])),
+              + estrelas5([(170, 1100, 44, 10), (905, 1300, 36, -8), (872, 1078, 22, 20)])),
     ("cena4", '<p class="i-frase" style="top:1000px">Tudo isso por<br>uma peça só?</p>'
-              + estrelas5([(160, 985, 34, -12), (915, 1215, 38, 14), (900, 965, 18, 0)])),
+              + estrelas5([(150, 980, 42, -12), (915, 1225, 44, 14), (905, 958, 22, 0)])),
     ("cena3", '<p class="i-frase" style="top:1320px">Sim, madame.</p>'
-              + estrelas5([(165, 1300, 32, 8), (905, 1450, 26, -10), (880, 1290, 16, 0)])),
+              + estrelas5([(150, 1295, 40, 8), (905, 1455, 32, -10), (885, 1282, 20, 0)])),
+]
+
+# ---------- CAMINHO J: balãozinho de mensagem (pedido da Stephanie) ----------
+def reacao(nome):
+    return f'<span class="j-reacao"><img src="assets/emoji/{ARQ_EMO[nome]}.png" alt=""></span>'
+
+
+J = [
+    ("cena1", '<div class="j-dm" style="top:285px">Você pediu uma peça.</div>'),
+    ("cena4", '<div class="j-dm esq" style="top:1000px">Tudo isso por<br>uma peça só? ' + EMO["brilho"] + '</div>'),
+    ("cena3", '<div class="j-dm" style="top:285px">Sim, madame. ' + EMO["coracao"] + reacao("hibisco") + '</div>'),
+]
+
+# J2: o mesmo estilo, com balão de fala (mais leve), ponta apontando a peça
+J2 = [
+    ("cena1", '<div class="j-fala" style="top:262px;left:190px;--cauda:48%">Você pediu<br>uma peça.</div>'
+              + adesivo("brilho", 790, 262, 64, 8)),
+    ("cena4", '<div class="j-fala cima" style="top:860px;left:120px;--cauda:36%">Tudo isso por<br>uma peça só?</div>'
+              + adesivo("concha", 830, 1060, 72, 10)),
+    ("cena3", '<div class="j-fala" style="top:262px;left:300px;--cauda:30%">Sim, madame.</div>'
+              + adesivo("sol", 200, 300, 70, -8)),
 ]
 
 CAMINHOS = [
@@ -186,6 +257,8 @@ CAMINHOS = [
     ("G", "pg", G),
     ("H", "ph", H),
     ("I", "pi", I),
+    ("J", "pj", J),
+    ("J2", "pj", J2),
 ]
 
 
@@ -197,22 +270,26 @@ FOLHA_TOPO = {
     "A": '<div class="f-rotulo">Caminho A</div><div class="f-nome a-nome">Legenda nativa</div>'
          '<div class="f-desc">Como as lojas que viralizam: frase curta no meio da tela, letra do próprio Instagram, emoji do iPhone.</div>',
     "B": '<div class="f-rotulo">Caminho B</div><div class="f-nome b-nome">Editorial <em>quente</em></div>'
-         '<div class="f-desc">Como os carrosséis da pasta de TikToks salvos: título grande, palavra em itálico e nota escrita à mão.</div>',
+         '<div class="f-desc">Título grande, palavra em itálico e nota escrita à mão, com uma seta em onda apontando a peça.</div>',
     "C": '<div class="f-rotulo">Caminho C</div><div class="f-nome"><span class="tag">Etiquetas</span></div>'
-         '<div class="f-desc">A frase vira uma etiqueta, igual à que vai presa na peça. Emoji do iPhone como adesivo.</div>',
+         '<div class="f-desc">A frase vira uma etiqueta com um solzinho, como a etiqueta da Solara presa na peça. Emoji do iPhone como adesivo.</div>',
     "D": '<div class="f-rotulo">Caminho D</div><div class="f-nome d-nome">LEGENDA QUE <span class="aceso">ACENDE</span></div>'
          '<div class="f-desc">Frase grande em caixa alta com contorno; a palavra da vez acende em amarelo, como legenda de criadora.</div>',
     "E": '<div class="f-rotulo">Caminho E</div><div class="f-nome e-nome">GIGANTE</div>'
          '<div class="f-desc">Uma palavra enorme só no contorno, como capa de revista, e a frase pequena embaixo.</div>',
     "F": '<div class="f-rotulo">Caminho F</div><div class="f-nome fm-nome">rabisco à mão</div>'
-         '<div class="f-desc">Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado, estrelinhas.</div>',
+         '<div class="f-desc">Tudo escrito e desenhado à mão: círculo em volta da etiqueta, sublinhado em onda, brilhos de luz.</div>',
     "G": '<div class="f-rotulo">Caminho G · das referências da Stephanie</div><div class="f-nome g-nome">adesivos de verão '
          + EMO["hibisco"] + '</div>'
          '<div class="f-desc">Frase no meio da tela em letra alta e estreita, sem fundo, e emojis pequenos soltos em volta, como adesivos.</div>',
     "H": '<div class="f-rotulo">Caminho H · das referências da Stephanie</div><div class="f-nome h-nome"><span class="h-mao">bilhete</span> <span class="h-serif">e serifa</span></div>'
          '<div class="f-desc">Duas vozes: uma linha escrita à mão em cima e a parte importante grande, numa serifa clássica e colorida.</div>',
     "I": '<div class="f-rotulo">Caminho I · das referências da Stephanie</div><div class="f-nome i-nome">Amarelo no tecido</div>'
-         '<div class="f-desc">Frase toda em amarelo com contorno fino, por cima do tecido da peça, e estrelinhas azuis em volta.</div>',
+         '<div class="f-desc">Frase toda em amarelo com contorno fino, por cima do tecido da peça, e estrelas-do-mar azuis em volta.</div>',
+    "J": '<div class="f-rotulo">Caminho J · pedido da Stephanie · jeito 1</div><div class="f-nome"><span class="j-dm j-titulo">balãozinho de DM</span></div>'
+         '<div class="f-desc">A frase vira uma conversa de DM: a loja fala à direita, a cliente à esquerda, com reação de hibisco.</div>',
+    "J2": '<div class="f-rotulo">Caminho J · pedido da Stephanie · jeito 2</div><div class="f-nome"><span class="j-fala j-titulo">balão de fala</span></div>'
+          '<div class="f-desc">Balão de fala amarelo-sol, mais leve, com a pontinha apontando a peça ou a etiqueta.</div>',
 }
 
 FOLHA_KIT = {
@@ -232,7 +309,7 @@ FOLHA_KIT = {
         <span><i style="background:#B4532A"></i>Terracota<br><small>palavra em itálico</small></span>
         <span><i style="background:#FCFDF5"></i>Creme<br><small>nota à mão</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">título no alto, sobre a parede clara · nota à mão com seta apontando a peça</span></div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">título no alto, sobre a parede clara · nota à mão com seta em onda (como o mar) apontando a peça</span></div>
       <div class="k-regra">Título sobe devagar · a seta se desenha · a nota aparece depois</div>
     """,
     "C": """
@@ -242,7 +319,7 @@ FOLHA_KIT = {
         <span><i style="background:#64A6C9"></i>Azul Solara<br><small>destaque</small></span>
         <span><i style="background:#17323F"></i>Marinho<br><small>letra no azul</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}</span><span class="k-mini">etiqueta com furinho, como a que vai presa na peça · emoji grande como adesivo</span></div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}</span><span class="k-mini">etiqueta de canto arredondado com um solzinho no lugar do furo · emoji grande como adesivo</span></div>
       <div class="k-regra">Etiqueta entra pendurada, com um balanço leve · uma etiqueta por ideia</div>
     """,
     "D": """
@@ -270,7 +347,7 @@ FOLHA_KIT = {
         <span><i style="background:#3A1F0E"></i>Cacau<br><small>no claro</small></span>
         <span><i style="background:#FCFDF5"></i>Creme<br><small>no escuro, com sombra</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">círculo feito à mão em volta da peça ou da etiqueta · sublinhado tremidinho · estrelinhas</span></div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">círculo feito à mão em volta da peça ou da etiqueta · sublinhado em onda · brilhos de luz de 4 pontas</span></div>
       <div class="k-regra">Os traços se desenham como caneta no papel · a frase aparece letra por letra</div>
     """,
     "G": """
@@ -279,7 +356,7 @@ FOLHA_KIT = {
         <span><i style="background:#FCFDF5"></i>Creme<br><small>no tecido e na peça, com sombra suave</small></span>
         <span><i style="background:#3A1F0E"></i>Cacau<br><small>na parede clara</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{hibisco}{concha}{estrela}{coracao_branco}{sol}{laco}</span><span class="k-mini">2 a 4 emojis pequenos soltos em volta da frase, um pouco tortos</span></div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{hibisco}{concha}{onda}{coracao_branco}{sol}{laco}</span><span class="k-mini">2 a 4 emojis pequenos soltos em volta da frase, um pouco tortos (só praia, mar, sol e delicados)</span></div>
       <div class="k-regra">A frase entra inteira, subindo de leve · os adesivos aparecem um a um, com um pulinho</div>
     """,
     "H": """
@@ -297,10 +374,29 @@ FOLHA_KIT = {
       <div class="k-cores">
         <span><i style="background:#F2C14E"></i>Sol<br><small>letra</small></span>
         <span><i style="background:#3A1F0E"></i>Cacau<br><small>contorno fino</small></span>
-        <span><i style="background:#64A6C9"></i>Azul Solara<br><small>estrelinhas</small></span>
+        <span><i style="background:#64A6C9"></i>Azul Solara<br><small>estrelas-do-mar</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">frase inteira em amarelo, de preferência sobre o tecido da peça · 2 ou 3 estrelinhas azuis cheias</span></div>
-      <div class="k-regra">A frase aparece de uma vez, crescendo de leve · as estrelinhas surgem uma a uma</div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-mini">frase inteira em amarelo, de preferência sobre o tecido da peça · 2 ou 3 estrelas-do-mar azuis com pontinhos</span></div>
+      <div class="k-regra">A frase aparece de uma vez, crescendo de leve · as estrelas-do-mar surgem uma a uma</div>
+    """,
+    "J": """
+      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:600 56px 'Instrument Sans'">Instrument Sans</span></div>
+      <div class="k-cores">
+        <span><i style="background:#2F5D74"></i>Azul Fundo<br><small>balão da loja</small></span>
+        <span><i style="background:#64A6C9"></i>Azul Solara<br><small>balão da cliente</small></span>
+        <span><i style="background:#FCFDF5"></i>Creme<br><small>bolinha da reação</small></span>
+      </div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}{hibisco}</span><span class="k-mini">balão de canto arredondado · emoji no fim da frase · reação pequena embaixo do balão</span></div>
+      <div class="k-regra">O balão sobe e aparece como mensagem chegando · a reação surge depois, com um pulinho</div>
+    """,
+    "J2": """
+      <div class="k-linha"><span class="k-t">Fonte</span><span style="font:700 56px 'Instrument Sans'">Instrument Sans</span></div>
+      <div class="k-cores">
+        <span><i style="background:#F2C14E"></i>Sol<br><small>balão</small></span>
+        <span><i style="background:#3A1F0E"></i>Cacau<br><small>letra e contorno</small></span>
+      </div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{concha}{sol}</span><span class="k-mini">balão arredondado com pontinha virada para a peça · 1 emoji ao lado</span></div>
+      <div class="k-regra">O balão cresce a partir da pontinha · a frase aparece junto</div>
     """,
 }
 
@@ -351,12 +447,12 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 /* C: etiquetas */
 .c-grupo { filter:drop-shadow(0 10px 18px rgba(0,0,0,.25)); position:absolute; left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:18px; }
 .tag { position:relative; display:inline-block; font:600 66px/1 "Instrument Sans"; letter-spacing:-.01em;
-       color:#FCFDF5; background:#2F5D74; padding:28px 48px 30px 92px;
-       clip-path:polygon(40px 0, 100% 0, 100% 100%, 40px 100%, 0 50%); transform:rotate(-2deg); }
-.tag::before { content:""; position:absolute; left:40px; top:50%; width:24px; height:24px; margin-top:-12px;
-       border-radius:50%; background:#FCFDF5; box-shadow:inset 0 2px 3px rgba(0,0,0,.35); }
+       color:#FCFDF5; background:#2F5D74; padding:28px 48px 30px 108px; border-radius:18px; transform:rotate(-2deg); }
+.tag::before { content:""; position:absolute; left:34px; top:50%; width:54px; height:54px; margin-top:-27px;
+       background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cg fill='none' stroke='%23FCFDF5' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='26' cy='26' r='9'/%3E%3Cpath d='M40.0 26.0L47.0 26.0'/%3E%3Cpath d='M35.9 35.9L40.8 40.8'/%3E%3Cpath d='M26.0 40.0L26.0 47.0'/%3E%3Cpath d='M16.1 35.9L11.2 40.8'/%3E%3Cpath d='M12.0 26.0L5.0 26.0'/%3E%3Cpath d='M16.1 16.1L11.2 11.2'/%3E%3Cpath d='M26.0 12.0L26.0 5.0'/%3E%3Cpath d='M35.9 16.1L40.8 11.2'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat; }
 .tag2 { background:#64A6C9; color:#17323F; transform:rotate(1.5deg); font-weight:700; }
-.tag2::before { background:#FCFDF5; }
+.tag2::before { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cg fill='none' stroke='%2317323F' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='26' cy='26' r='9'/%3E%3Cpath d='M40.0 26.0L47.0 26.0'/%3E%3Cpath d='M35.9 35.9L40.8 40.8'/%3E%3Cpath d='M26.0 40.0L26.0 47.0'/%3E%3Cpath d='M16.1 35.9L11.2 40.8'/%3E%3Cpath d='M12.0 26.0L5.0 26.0'/%3E%3Cpath d='M16.1 16.1L11.2 11.2'/%3E%3Cpath d='M26.0 12.0L26.0 5.0'/%3E%3Cpath d='M35.9 16.1L40.8 11.2'/%3E%3C/g%3E%3C/svg%3E"); }
+.tag.cacau::before, .v-poente .tag2::before { background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 52 52'%3E%3Cg fill='none' stroke='%233A1F0E' stroke-width='4' stroke-linecap='round'%3E%3Ccircle cx='26' cy='26' r='9'/%3E%3Cpath d='M40.0 26.0L47.0 26.0'/%3E%3Cpath d='M35.9 35.9L40.8 40.8'/%3E%3Cpath d='M26.0 40.0L26.0 47.0'/%3E%3Cpath d='M16.1 35.9L11.2 40.8'/%3E%3Cpath d='M12.0 26.0L5.0 26.0'/%3E%3Cpath d='M16.1 16.1L11.2 11.2'/%3E%3Cpath d='M26.0 12.0L26.0 5.0'/%3E%3Cpath d='M35.9 16.1L40.8 11.2'/%3E%3C/g%3E%3C/svg%3E"); }
 .c-sticker { position:absolute; font-size:150px; filter:drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
 
 
@@ -397,6 +493,27 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 .f-nome.h-nome .h-mao { display:inline; font-size:96px; }
 .f-nome.h-nome .h-serif { display:inline; font-size:112px; }
 .f-nome.i-nome { font:600 92px/1.05 "Poppins"; color:#F2C14E; -webkit-text-stroke:7px #3A1F0E; paint-order:stroke fill; letter-spacing:-.01em; }
+
+
+/* J: balãozinho de mensagem */
+.j-dm { position:absolute; right:70px; max-width:800px; font:600 62px/1.18 "Instrument Sans"; letter-spacing:-.01em;
+        color:#FCFDF5; background:#2F5D74; padding:30px 46px 34px; border-radius:58px 58px 16px 58px;
+        box-shadow:0 10px 24px rgba(0,0,0,.2); }
+.j-dm.esq { right:auto; left:70px; background:#64A6C9; color:#17323F; border-radius:58px 58px 58px 16px; }
+.j-dm .emo { height:1em; }
+.j-reacao { position:absolute; left:36px; bottom:-40px; width:76px; height:76px; border-radius:50%; background:#FCFDF5;
+            display:flex; align-items:center; justify-content:center; box-shadow:0 4px 10px rgba(0,0,0,.2); }
+.j-reacao img { width:50px; height:50px; }
+.j-fala { position:absolute; font:700 64px/1.14 "Instrument Sans"; letter-spacing:-.01em; color:#3A1F0E; background:#F2C14E;
+          border:5px solid #3A1F0E; border-radius:64px; padding:30px 52px 34px; text-align:center;
+          box-shadow:0 10px 22px rgba(0,0,0,.18); }
+.j-fala::after { content:""; position:absolute; left:var(--cauda, 50%); bottom:-27px; width:44px; height:44px; margin-left:-22px;
+          background:#F2C14E; border-right:5px solid #3A1F0E; border-bottom:5px solid #3A1F0E; transform:rotate(45deg); }
+.j-fala.cima::after { bottom:auto; top:-27px; border:none; border-left:5px solid #3A1F0E; border-top:5px solid #3A1F0E; }
+.j-titulo { position:relative !important; display:inline-block; right:auto; top:auto; left:auto; font-size:84px; }
+.j-fala.j-titulo { font-size:84px; padding:20px 50px 26px; }
+.j-dm.j-titulo { padding:20px 50px 26px; }
+.j-fala.j-titulo::after { left:22%; }
 
 /* folhas */
 .folha { background:#FCFDF5; color:#3A1F0E; font-family:"Instrument Sans"; padding:100px 50px 0; }
@@ -459,4 +576,5 @@ def main():
     print("ok", t, "s")
 
 
-main()
+if __name__ == "__main__":
+    main()

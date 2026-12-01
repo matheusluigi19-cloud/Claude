@@ -22,6 +22,7 @@ _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
 
 - 2026-11-30, cardápio de estilos dos Reels (A a F): **todo elemento tem que ser de praia, mar, luz, sol ou do universo feminino** ("os elementos tem que ser todos relacionados a praia, mar, luz, sol e femino, alguns ai fugiram totalmente do tema da marca"). Vale para emojis, adesivos, desenhos e formas.
 - 2026-11-30, mesmo cardápio: **gostou da etiqueta** (estilo C) e quis ver a frase num **balãozinho de mensagem** ("gosta da ideia da etiqueta e queria ver como ficaria um balçaozinho de mensagem").
+- 2026-11-30, mesmo cardápio: para escolher, quer **tudo num PDF só, com variantes e números** ("junte tudo num PDF, com os estilos e várias variantes, pra ela poder escolher, numere para ficar mais fácil"). Ela responde dizendo os números (por exemplo 2.1 e 5.3). Bom jeito de mostrar muitas opções de uma vez.
 - 2026-11-30, mesmo cardápio: mandou 5 prints de Reels (estilo Usee Sirena) e pediu mais estilos nesse jeito: frase branca no meio da tela com sombra suave, fonte alta e estreita, palavra manuscrita, emojis pequenos de praia em volta.
 
 ## Texto
