@@ -24,6 +24,7 @@ _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
 - 2026-11-30, mesmo cardápio: **gostou da etiqueta** (estilo C) e quis ver a frase num **balãozinho de mensagem** ("gosta da ideia da etiqueta e queria ver como ficaria um balçaozinho de mensagem").
 - 2026-11-30, mesmo cardápio: para escolher, quer **tudo num PDF só, com variantes e números** ("junte tudo num PDF, com os estilos e várias variantes, pra ela poder escolher, numere para ficar mais fácil"). Ela responde dizendo os números (por exemplo 2.1 e 5.3). Bom jeito de mostrar muitas opções de uma vez.
 - 2026-11-30, PDF do cardápio (13 estilos, 1.1 a 13.3): **escolheu 2.2 (editorial nas cores do mar, mas com todo o texto em minúsculo), 6.2 (rabisco à mão em azul do mar), 8.3 (serifa pequena em cima e palavra grande à mão), 7.1 (letra alta e estreita com emojis de praia em volta) e 13.1 (faixas azuis)**. O 13.1 tem cor atrás das palavras: ela escolheu mesmo assim. Pediu o 7.1 com a frase **curvada**, como nos prints da Usee Sirena.
+- 2026-11-30, PDF seguinte: quer que **o PDF novo traga juntos os que ela já escolheu e os novos** ("O pdf que vai vir tem que estar com os modelos que escolhe e as novas"), com os números de antes para os escolhidos. Vale para as próximas rodadas de escolha.
 - 2026-11-30, mesmo cardápio: mandou 5 prints de Reels (estilo Usee Sirena) e pediu mais estilos nesse jeito: frase branca no meio da tela com sombra suave, fonte alta e estreita, palavra manuscrita, emojis pequenos de praia em volta.
 
 ## Texto

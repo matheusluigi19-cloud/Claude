@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de 13 estilos (A a M) com rodízio; a Stephanie aprovou 2.2 (em minúsculo), 6.2, 7.1, 8.3 e 13.1 em 2026-11-30; demonstrações do 7 curvado (7.4 a 7.9) esperando os números dela
+situacao: rascunho; banco de 13 estilos (A a M) com rodízio; a Stephanie aprovou 2.2 (em minúsculo), 6.2, 7.1, 8.3 e 13.1 em 2026-11-30; demonstrações do 7 curvado (7.4 a 7.9) esperando os números dela, no `_previa/cardapio-escolhidos-e-novos.pdf` (escolhidas + novas)
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -266,5 +266,7 @@ Os dois programas escrevem o mesmo `trabalho/reels/index.html`: rode um de cada 
 **PDF do cardápio:** de dentro de `trabalho/`, `python gerar-cardapio.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,156.5 -o ../../_previa/cardapio-quadros` (157 quadros: cenas das variantes 0 a 116, três por variante na ordem 1.1 a 13.3; capa no 117; páginas 118 a 156). Por fim, `python montar-pdf.py` corta o pedaço de cima (1080 × 1080) da capa e das páginas e salva `_previa/cardapio-estilos-reels.pdf`.
 
 **PDF do 7 curvado e do 2.2 em minúsculo:** de dentro de `trabalho/`, `python gerar-curvado.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,28.5 -o ../../_previa/curvado-quadros` (29 quadros: cenas 0 a 20, três por página na ordem 7.4 a 7.9 e 2.2; capa no 21; páginas 22 a 28). Por fim, de dentro de `trabalho/`, `python montar-pdf.py ../_previa/curvado-quadros ../_previa/estilo-7-curvado.pdf`. O `montar-pdf.py` serve para qualquer PDF com essa estrutura (P páginas = 4P+1 quadros).
+
+**PDF dos escolhidos e novos (o que vai para ela):** de dentro de `trabalho/`, `python gerar-escolhidos.py` (junta as 5 escolhidas, com os números do cardápio, e as curvas 7.4 a 7.9; a capa separa "Já escolhidos" de "Novos" e cada página tem o selo); depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,44.5 -o ../../_previa/escolhidos-quadros` (45 quadros: cenas 0 a 32, capa no 33, páginas 34 a 44); por fim, `python montar-pdf.py ../_previa/escolhidos-quadros ../_previa/cardapio-escolhidos-e-novos.pdf`. Ela pediu que o PDF de cada rodada traga juntos os já escolhidos e os novos.
 
 Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.
