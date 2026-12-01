@@ -23,14 +23,14 @@ window.__solara = {
   esperar(ms) { return new Promise(r => setTimeout(r, ms)); },
 
   numero(txt) {
-    // "1.234" / "1,2 mil" / "12,5 mi" / "1.2M" / "12.3K" -> número
-    if (!txt) return null;
-    let t = String(txt).trim().toLowerCase().replace(/\s/g, '');
-    let mult = 1;
-    if (/(mi|m)$/.test(t) && !/mil$/.test(t)) { mult = 1e6; t = t.replace(/(mi|m)$/, ''); }
-    else if (/(mil|k)$/.test(t)) { mult = 1e3; t = t.replace(/(mil|k)$/, ''); }
-    if (mult > 1) t = t.replace(',', '.');
-    else t = t.replace(/[.,]/g, '');
+    // "1.234" / "1,2 mil" / "12,5 mi" / "6,36 milhões de inscritos" / "1.2M" / "12.3K views" -> número
+    // (pega o primeiro número do texto e a unidade logo depois; o resto da frase é ignorado)
+    if (txt == null) return null;
+    const m = String(txt).toLowerCase().replace(/ /g, ' ').match(/(\d[\d.,]*)\s*(milh[õo]es|milh[ãa]o|mil|mi|bi|k|m)?(?![a-z])/);
+    if (!m) return null;
+    const u = m[2] || '';
+    const mult = /^(milh|mi$|m$)/.test(u) ? 1e6 : /^(mil|k)$/.test(u) ? 1e3 : u === 'bi' ? 1e9 : 1;
+    const t = mult > 1 ? m[1].replace(',', '.') : m[1].replace(/[.,]/g, '');
     const n = parseFloat(t);
     return isNaN(n) ? null : Math.round(n * mult);
   },
@@ -68,9 +68,81 @@ window.__solara = {
     return { descricao: limpa(pega('og:description')), titulo: limpa(pega('og:title')) };
   },
 
+  async tiktok(href) {
+    // TikTok: na página pública do vídeo (/@perfil/video/<n>) vêm views, curtidas, seguidores do perfil, duração e áudio.
+    const h = await (await fetch(href)).text();
+    const m = h.match(/<script id="__UNIVERSAL_DATA_FOR_REHYDRATION__"[^>]*>([\s\S]*?)<\/script>/);
+    if (!m) return { href, erro: 'página sem dados (bloqueio ou login): abra o vídeo no navegador e leia na tela' };
+    const vd = JSON.parse(m[1]).__DEFAULT_SCOPE__['webapp.video-detail'];
+    const it = vd && vd.itemInfo && vd.itemInfo.itemStruct;
+    if (!it) return { href, erro: 'vídeo removido ou privado' };
+    const seg = it.authorStats && it.authorStats.followerCount, v = +it.stats.playCount;
+    return { href, autor: it.author.uniqueId, views: v, curtidas: +it.stats.diggCount,
+      curtidasPct: v ? +(100 * it.stats.diggCount / v).toFixed(1) : null, seguidores: seg,
+      xSeguidores: seg ? +(v / seg).toFixed(1) : null, duracao: it.video.duration,
+      data: new Date(it.createTime * 1000).toISOString().slice(0, 10), texto: (it.desc || '').slice(0, 120),
+      audio: it.music && (it.music.title + ' / ' + it.music.authorName) };
+  },
+
+  async tiktokLista(hrefs, pausa = 300) {
+    // mede uma lista de vídeos do TikTok (links juntados de /discover/<tema>). Rode SEM await e leia window.__lista depois.
+    window.__lista = []; window.__listaPronta = false;
+    for (const h of hrefs) { try { window.__lista.push(await this.tiktok(h)); } catch (e) { window.__lista.push({ href: h, erro: String(e).slice(0, 60) }); } await this.esperar(pausa); }
+    window.__listaPronta = true; return window.__lista;
+  },
+
+  async youtube(id) {
+    // YouTube: a página pública /watch?v=<id> traz views, duração, canal, data e inscritos.
+    const h = await (await fetch('/watch?v=' + id)).text();
+    const pr = h.match(/ytInitialPlayerResponse\s*=\s*(\{.+?\});(?:var|<\/script)/s);
+    const vd = pr ? JSON.parse(pr[1]).videoDetails : null;
+    if (!vd) return { id, erro: 'página sem dados: abra o Short no navegador e leia na tela' };
+    const ins = (h.match(/"subscriberCountText":\{"accessibility":\{"accessibilityData":\{"label":"([^"]+)"/) || h.match(/"subscriberCountText":\{"simpleText":"([^"]+)"/) || [])[1];
+    const nIns = ins ? this.numero(ins) : null;
+    const v = +vd.viewCount;
+    // menos de 1% de curtidas por view = provável anúncio pago (o YouTube conta a view do anúncio)
+    const curt = +((h.match(/"likeCount":"(\d+)"/) || [])[1] || 0) || null;
+    return { id, link: 'https://www.youtube.com/shorts/' + id, canal: vd.author,
+      perfil: (h.match(/"canonicalBaseUrl":"(\/@[^"]+)"/) || [])[1], views: v, curtidas: curt,
+      curtidasPct: curt && v ? +(100 * curt / v).toFixed(1) : null, inscritos: nIns,
+      xInscritos: nIns ? +(v / nIns).toFixed(1) : null, duracao: +vd.lengthSeconds,
+      data: (h.match(/"publishDate":"([^"]+)"/) || [])[1], titulo: vd.title.slice(0, 120) };
+  },
+
+  async youtubeCanal(perfil) {
+    // mediana de views dos Shorts mais recentes do canal (/@canal/shorts, uns 48): para ver se o viral é fora da curva
+    const h = await (await fetch(perfil + '/shorts')).text();
+    const ns = (h.match(/"secondaryText":\{"content":"([^"]+)"/g) || []).map(x => this.numero(x.match(/"content":"([^"]+)"/)[1])).filter(n => n != null).sort((a, b) => a - b);
+    return { perfil, n: ns.length, mediana: ns.length ? ns[Math.floor(ns.length / 2)] : null, maiores: ns.slice(-3) };
+  },
+
+  async youtubeLista(ids, pausa = 200) {
+    // mede uma lista de Shorts. Rode SEM await e leia window.__lista depois.
+    window.__lista = []; window.__listaPronta = false;
+    for (const id of ids) { try { window.__lista.push(await this.youtube(id)); } catch (e) { window.__lista.push({ id, erro: String(e).slice(0, 60) }); } await this.esperar(pausa); }
+    window.__listaPronta = true; return window.__lista;
+  },
+
+  async youtubeBusca(termos) {
+    // ids de Shorts das buscas públicas do YouTube (filtro "Shorts"), uma por termo
+    const ids = new Set();
+    for (const q of termos) {
+      const h = await (await fetch('/results?search_query=' + encodeURIComponent(q) + '&sp=EgIYAQ%253D%253D')).text();
+      (h.match(/"\/shorts\/([\w-]{11})"/g) || []).forEach(x => ids.add(x.slice(9, 20)));
+    }
+    return [...ids];
+  },
+
+  linksTiktok() {
+    // na página /discover/<tema> do TikTok (role antes): links dos vídeos que aparecem
+    return [...new Set([...document.querySelectorAll('a[href*="/video/"]')].map(a => a.getAttribute('href').replace(/^https:\/\/www\.tiktok\.com/, '').split('?')[0]))];
+  },
+
   video() {
-    const v = [...document.querySelectorAll('video')].sort((a, b) => b.clientHeight - a.clientHeight)[0];
-    if (!v) throw new Error('Nenhum vídeo na página. Abra a página do Reels (/reel/<id>/) e espere carregar.');
+    // o vídeo mais visível na tela (TikTok e YouTube deixam o próximo vídeo já carregado embaixo)
+    const vis = el => { const r = el.getBoundingClientRect(); return Math.max(0, Math.min(r.bottom, innerHeight) - Math.max(r.top, 0)) * Math.max(0, Math.min(r.right, innerWidth) - Math.max(r.left, 0)); };
+    const v = [...document.querySelectorAll('video')].filter(el => el.duration).sort((a, b) => vis(b) - vis(a))[0];
+    if (!v) throw new Error('Nenhum vídeo na página. Abra a página do vídeo (Reels, TikTok ou Short) e espere carregar.');
     v.pause(); v.muted = true; return v;
   },
 

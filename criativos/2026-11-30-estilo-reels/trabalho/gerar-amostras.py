@@ -7,7 +7,7 @@ Linha do tempo: 1 s por quadro, sem animação (é só para tirar as fotos).
   9     folha A              10    folha B      11    folha C
 Uso (de dentro de trabalho/):  python gerar-amostras.py
 Depois, de dentro de trabalho/reels/:
-  npx --yes hyperframes@0.10.2 snapshot --at 0.5,1.5,...,11.5 -o ../amostras
+  npx --yes hyperframes@0.10.2 snapshot --at 0.5,1.5,...,11.5 -o ../../_previa/amostras
 """
 from pathlib import Path
 
@@ -24,10 +24,25 @@ SETA_BAIXO = """<svg class="seta" viewBox="0 0 200 220" width="{w}" style="{st}"
   <path d="M86 178 L 110 202 L 132 172" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>"""
 
+import math
+
+
+def seta(p0, c1, c2, p1, cor, sombra=False):
+    """Seta feita à mão: curva de p0 a p1 (pontos na tela de 1080x1920) e ponta em p1."""
+    ang = math.atan2(p1[1] - c2[1], p1[0] - c2[0])
+    pts = []
+    for d in (math.radians(150), math.radians(-150)):
+        pts.append((p1[0] + 38 * math.cos(ang + d), p1[1] + 38 * math.sin(ang + d)))
+    f = "filter:drop-shadow(0 2px 4px rgba(0,0,0,.5));" if sombra else ""
+    return (f'<svg class="seta" viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;{f}">'
+            f'<path d="M{p0[0]} {p0[1]} C {c1[0]} {c1[1]}, {c2[0]} {c2[1]}, {p1[0]} {p1[1]}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round"/>'
+            f'<path d="M{pts[0][0]:.0f} {pts[0][1]:.0f} L {p1[0]} {p1[1]} L {pts[1][0]:.0f} {pts[1][1]:.0f}" fill="none" stroke="{cor}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>')
+
+
 # ---------- CAMINHO A: legenda nativa ----------
 A = [
-    ("cena1", '<p class="a-frase escura" style="top:1060px">Você pediu<br>uma peça.</p>'),
-    ("cena2", f'<p class="a-frase" style="top:1170px">Tudo isso por<br>uma peça só? {EMO["brilho"]}</p>'),
+    ("cena1", '<p class="a-frase escura" style="top:1290px">Você pediu<br>uma peça.</p>'),
+    ("cena2", f'<p class="a-frase escura" style="top:1450px">Tudo isso por uma peça só? {EMO["brilho"]}</p>'),
     ("cena3", f'<p class="a-frase" style="top:1230px">Sim, madame. {EMO["coracao"]}</p>'),
 ]
 
@@ -35,11 +50,11 @@ A = [
 B = [
     ("cena1", '<h2 class="b-titulo" style="top:262px">Você pediu<br><em>uma peça.</em></h2>'),
     ("cena2", '<h2 class="b-titulo" style="top:262px">Tudo isso por<br><em>uma peça só?</em></h2>'
-              '<div class="b-nota" style="left:620px;top:1010px;transform:rotate(-4deg)">ecobag,<br>saquinho<br>e etiqueta</div>'
-              + SETA_BAIXO.format(w=120, st="position:absolute;left:820px;top:1150px;color:#FCFDF5;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45));transform:scaleX(-1) rotate(20deg)")),
+              '<div class="b-nota escura" style="left:56px;top:470px;transform:rotate(-4deg)">ecobag,<br>saquinho<br>e etiqueta</div>'
+              + seta((190, 705), (150, 960), (360, 1160), (570, 1185), "#3A1F0E")),
     ("cena3", '<h2 class="b-titulo" style="top:262px">Sim,<br><em>madame.</em></h2>'
-              '<div class="b-nota" style="left:120px;top:1300px;transform:rotate(-5deg)">a etiqueta<br>da Solara</div>'
-              + SETA_BAIXO.format(w=120, st="position:absolute;left:330px;top:1060px;color:#FCFDF5;filter:drop-shadow(0 2px 4px rgba(0,0,0,.45));transform:rotate(200deg)")),
+              '<div class="b-nota" style="left:110px;top:1150px;transform:rotate(-5deg)">a etiqueta<br>da Solara</div>'
+              + seta((330, 1135), (300, 1070), (330, 1020), (360, 975), "#FCFDF5", sombra=True)),
 ]
 
 # ---------- CAMINHO C: etiquetas ----------
@@ -66,7 +81,7 @@ FOLHA_TOPO = {
     "A": '<div class="f-rotulo">Caminho A</div><div class="f-nome a-nome">Legenda nativa</div>'
          '<div class="f-desc">Como as lojas que viralizam: frase curta no meio da tela, letra do próprio Instagram, emoji do iPhone.</div>',
     "B": '<div class="f-rotulo">Caminho B</div><div class="f-nome b-nome">Editorial <em>quente</em></div>'
-         '<div class="f-desc">Como os carrosséis que você guardou: título grande, palavra em itálico e nota escrita à mão.</div>',
+         '<div class="f-desc">Como os carrosséis da pasta de TikToks salvos: título grande, palavra em itálico e nota escrita à mão.</div>',
     "C": '<div class="f-rotulo">Caminho C</div><div class="f-nome"><span class="tag">Etiquetas</span></div>'
          '<div class="f-desc">A frase vira uma etiqueta, igual à que vai presa na peça. Emoji do iPhone como adesivo.</div>',
 }
@@ -82,7 +97,7 @@ FOLHA_KIT = {
       <div class="k-regra">Texto entra palavra por palavra · fica no meio da tela · nada de cartão nem escurecido</div>
     """,
     "B": """
-      <div class="k-linha"><span class="k-t">Fontes</span><span style="font:800 50px 'Inter Tight';letter-spacing:-.04em">Inter Tight</span><span style="font:italic 400 58px 'Instrument Serif'">Instrument Serif</span><span style="font:600 54px 'Caveat'">Caveat</span></div>
+      <div class="k-linha"><span class="k-t">Fontes</span><span style="font:800 50px 'Inter Tight';letter-spacing:-.04em">Inter Tight</span><span style="font:italic 600 56px 'Fraunces';font-variation-settings:'SOFT' 100">Fraunces itálico</span><span style="font:600 54px 'Caveat'">Caveat</span></div>
       <div class="k-cores">
         <span><i style="background:#3A1F0E"></i>Cacau<br><small>título</small></span>
         <span><i style="background:#B4532A"></i>Terracota<br><small>palavra em itálico</small></span>
@@ -95,10 +110,10 @@ FOLHA_KIT = {
       <div class="k-linha"><span class="k-t">Fonte</span><span style="font:600 50px 'Instrument Sans'">Instrument Sans</span></div>
       <div class="k-cores">
         <span><i style="background:#2F5D74"></i>Azul Fundo<br><small>etiqueta</small></span>
-        <span><i style="background:#64A6C9"></i>Azul Solara<br><small>palavra-chave</small></span>
-        <span><i style="background:#17323F"></i>Marinho<br><small>texto no azul</small></span>
+        <span><i style="background:#64A6C9"></i>Azul Solara<br><small>destaque</small></span>
+        <span><i style="background:#17323F"></i>Marinho<br><small>letra no azul</small></span>
       </div>
-      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}</span><span class="k-mini">etiqueta com furinho e cordão · emoji grande como adesivo</span></div>
+      <div class="k-linha"><span class="k-t">Elementos</span><span class="k-emos">{brilho}{coracao}</span><span class="k-mini">etiqueta com furinho, como a que vai presa na peça · emoji grande como adesivo</span></div>
       <div class="k-regra">Etiqueta entra pendurada, com um balanço leve · uma etiqueta por ideia</div>
     """,
 }
@@ -109,7 +124,9 @@ def folha(letra, classe, cenas):
         f'<div class="mini"><b class="num">{i+1}</b>{tela(classe, foto, miolo)}</div>'
         for i, (foto, miolo) in enumerate(cenas)
     )
-    kit = FOLHA_KIT[letra].format(**EMO)
+    kit = FOLHA_KIT[letra].format(**EMO) + (
+        '<div class="k-regra"><b>Cortes e enquadramento (nos três):</b> câmera parada, peça no centro e na mesma escala; '
+        'corte só quando a mão sai do quadro, sem escurecer a tela.</div>')
     return (f'<div class="topo">{FOLHA_TOPO[letra]}</div>'
             f'<div class="minis">{minis}</div>'
             f'<div class="kit">{kit}</div>')
@@ -120,6 +137,7 @@ CSS = """
 @font-face { font-family:"Inter Tight"; src:url("assets/fontes/InterTight-VF.ttf"); font-weight:100 900; }
 @font-face { font-family:"Instrument Serif"; src:url("assets/fontes/InstrumentSerif-Italic.ttf"); font-style:italic; }
 @font-face { font-family:"Instrument Serif"; src:url("assets/fontes/InstrumentSerif-Regular.ttf"); font-style:normal; }
+@font-face { font-family:"Fraunces"; src:url("assets/fontes/Fraunces-Italic-VF.ttf"); font-style:italic; font-weight:100 900; }
 @font-face { font-family:"Caveat"; src:url("assets/fontes/Caveat-VF.ttf"); font-weight:400 700; }
 * { margin:0; padding:0; box-sizing:border-box; }
 html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
@@ -136,42 +154,44 @@ html, body { width:1080px; height:1920px; overflow:hidden; background:#FCFDF5; }
 /* B: editorial */
 .b-titulo { position:absolute; left:60px; right:60px; text-align:center; font:800 122px/.92 "Inter Tight";
             letter-spacing:-.05em; color:#3A1F0E; }
-.b-titulo em { font:italic 400 142px/.9 "Instrument Serif"; letter-spacing:-.015em; color:#B4532A; }
-.b-nota { position:absolute; font:600 64px/1 "Caveat"; color:#FCFDF5; text-shadow:0 2px 5px rgba(0,0,0,.55); }
+.b-titulo em { font:italic 600 128px/.95 "Fraunces"; font-variation-settings:"SOFT" 100, "WONK" 0; letter-spacing:-.03em; color:#B4532A; }
+.b-nota { position:absolute; font:700 76px/.95 "Caveat"; color:#FCFDF5; text-shadow:0 2px 5px rgba(0,0,0,.55); }
+.b-nota.escura { color:#3A1F0E; text-shadow:none; }
 
 /* C: etiquetas */
-.c-grupo { position:absolute; left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:18px; }
-.tag { position:relative; display:inline-block; font:600 62px/1 "Instrument Sans"; letter-spacing:-.01em;
-       color:#FCFDF5; background:#2F5D74; padding:26px 44px 28px 86px; border-radius:16px;
-       box-shadow:0 10px 24px rgba(0,0,0,.22); transform:rotate(-2deg); }
-.tag::before { content:""; position:absolute; left:32px; top:50%; width:22px; height:22px; margin-top:-11px;
+.c-grupo { filter:drop-shadow(0 10px 18px rgba(0,0,0,.25)); position:absolute; left:0; right:0; display:flex; flex-direction:column; align-items:center; gap:18px; }
+.tag { position:relative; display:inline-block; font:600 66px/1 "Instrument Sans"; letter-spacing:-.01em;
+       color:#FCFDF5; background:#2F5D74; padding:28px 48px 30px 92px;
+       clip-path:polygon(40px 0, 100% 0, 100% 100%, 40px 100%, 0 50%); transform:rotate(-2deg); }
+.tag::before { content:""; position:absolute; left:40px; top:50%; width:24px; height:24px; margin-top:-12px;
        border-radius:50%; background:#FCFDF5; box-shadow:inset 0 2px 3px rgba(0,0,0,.35); }
 .tag2 { background:#64A6C9; color:#17323F; transform:rotate(1.5deg); font-weight:700; }
 .tag2::before { background:#FCFDF5; }
 .c-sticker { position:absolute; font-size:150px; filter:drop-shadow(0 8px 14px rgba(0,0,0,.25)); }
 
 /* folhas */
-.folha { background:#FCFDF5; color:#3A1F0E; font-family:"Instrument Sans"; padding:110px 60px 0; }
+.folha { background:#FCFDF5; color:#3A1F0E; font-family:"Instrument Sans"; padding:100px 50px 0; }
 .folha.fb { background:#F4ECE1; }
-.topo { height:330px; }
+.topo { height:320px; }
 .f-rotulo { font:600 30px "Instrument Sans"; letter-spacing:.2em; text-transform:uppercase; color:#7A5A44; }
 .f-nome { font:600 104px/1.05 "Instrument Sans"; letter-spacing:-.02em; margin:14px 0 16px; }
 .b-nome { font:800 104px/1.05 "Inter Tight"; letter-spacing:-.05em; }
-.b-nome em { font:italic 400 120px "Instrument Serif"; color:#B4532A; letter-spacing:-.01em; }
-.f-nome .tag { font-size:76px; transform:rotate(-2deg); }
+.b-nome em { font:italic 600 112px "Fraunces"; font-variation-settings:"SOFT" 100, "WONK" 0; color:#B4532A; letter-spacing:-.03em; }
+.f-nome .tag { font-size:76px; transform:rotate(-2deg); } .f-nome { filter:drop-shadow(0 8px 14px rgba(0,0,0,.15)); }
 .f-desc { font:500 34px/1.3 "Instrument Sans"; color:#5E3416; max-width:940px; }
-.minis { display:flex; gap:18px; justify-content:center; margin-top:40px; }
-.mini { position:relative; width:312px; height:555px; border-radius:18px; overflow:hidden; box-shadow:0 8px 24px rgba(58,31,14,.18); }
-.mini .tela { transform:scale(.28889); transform-origin:0 0; }
+.minis { display:flex; gap:14px; justify-content:center; margin-top:30px; }
+.mini { position:relative; width:324px; height:576px; border-radius:18px; overflow:hidden; box-shadow:0 8px 24px rgba(58,31,14,.18); }
+.mini .tela { transform:scale(.3); transform-origin:0 0; }
 .num { position:absolute; z-index:5; left:12px; top:12px; width:54px; height:54px; border-radius:50%; background:#3A1F0E;
        color:#FCFDF5; font:700 32px/54px "Instrument Sans"; text-align:center; }
-.kit { margin-top:56px; display:flex; flex-direction:column; gap:34px; }
+.kit { margin-top:50px; display:flex; flex-direction:column; gap:30px; }
 .k-linha { display:flex; align-items:baseline; gap:30px; flex-wrap:wrap; }
 .k-t { font:600 26px "Instrument Sans"; letter-spacing:.2em; text-transform:uppercase; color:#7A5A44; width:100%; }
 .k-cores { display:flex; gap:40px; }
-.k-cores span { display:flex; align-items:center; gap:16px; font:600 30px/1.15 "Instrument Sans"; }
+.k-cores span { display:flex; flex-direction:column; align-items:flex-start; gap:6px; font:600 30px/1.15 "Instrument Sans"; padding-left:86px; position:relative; min-height:70px; justify-content:center; }
 .k-cores small { font-weight:400; font-size:24px; color:#7A5A44; }
-.k-cores i { width:70px; height:70px; border-radius:50%; border:2px solid rgba(58,31,14,.25); flex:none; }
+.k-cores i { position:absolute; left:0; top:0; width:70px; height:70px; border-radius:50%; border:2px solid rgba(58,31,14,.25); }
+.k-cores br { display:none; }
 .k-emos .emo { height:72px; margin-right:12px; vertical-align:middle; }
 .k-mini { font:400 30px/1.3 "Instrument Sans"; color:#5E3416; }
 .k-regra { font:500 30px/1.35 "Instrument Sans"; color:#3A1F0E; border-top:2px solid rgba(58,31,14,.2); padding-top:26px; }

@@ -2,7 +2,7 @@
 import sys
 from PIL import Image, ImageDraw
 from pathlib import Path
-A = Path(__file__).parent / "amostras"
+A = Path(__file__).parent.parent / "_previa" / "amostras"
 out = sys.argv[1]
 W, H = 480, 853
 im = Image.new("RGB", (W * 3, H * 3), "white")

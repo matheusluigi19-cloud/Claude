@@ -23,6 +23,7 @@ _(vêm dos planos em `Campanhas/`)_
 - [ ] Magnific: **decisão de 2026-11-30: só assinar quando surgir um pedido que precise de imagem ou vídeo gerado por IA** (peça em cena nova, vídeo a partir da foto). Até lá, nada de assinatura. Quando chegar a hora: plano Premium (o mais barato com conector), conferir antes quantas imagens os créditos rendem, ligar o conector `https://mcp.magnific.com/mcp`. Para só aumentar a resolução de uma foto pequena, o Clarity AI por uso (clarityai.co, cerca de US$ 0,02 a imagem) resolve sem assinatura.
 
 - [ ] Estilo próprio dos Reels montado a partir de referências que a Stephanie gosta (fontes, cores, elementos, folha de amostra para ela aprovar); depois o `reels-solara` passa a seguir ele (de "Aprendizados de vídeos (2026-11-30)")
+  - 2026-11-30: guia e 3 caminhos prontos em `criativos/2026-11-30-estilo-reels/` (prévia em `_previa/contact-sheet.jpg`). Falta a Stephanie escolher A, B ou C; depois levar o escolhido para o `reels-solara`, o kit `ferramentas/reels/` e a exceção dos Reels no `checklist-marca.md`, e refazer os 3 testes.
 - [ ] No `reels-solara`: prévia das 2 ou 3 primeiras cenas antes do vídeo inteiro, cenas numeradas, plano de edição para vídeo gravado e conferência de texto e cortes no meio de palavra (de "Aprendizados de vídeos (2026-11-30)")
 - [ ] Carrossel vivo: versão com movimento leve do carrossel aprovado, um vídeo curto por slide (de "Aprendizados de vídeos (2026-11-30)")
 - [ ] Acervo visual das peças aprovadas, para as skills olharem antes de criar opções (de "Aprendizados de vídeos (2026-11-30)")

@@ -32,6 +32,7 @@ _(ritmo, duração, transições)_
   - a **fonte muito fina e engessada** (Italiana);
   - **cortes bruscos e malfeitos**;
   - **vídeos descentralizados** (enquadramento torto ou fora do centro).
+- 2026-11-30, estilo próprio dos Reels (3 caminhos de amostra: legenda simples, editorial, etiquetas): **não quer um estilo único**. "Ela não quer de uma forma só, ela quer coisas diferentes toda vez, ideias novas, mas boas." Cada Reels deve trazer um visual diferente dos anteriores; o que se repete é só o acabamento (centro, cortes, leitura). É a terceira vez que pede novidade ("procure inovar", "coisas diferentes como na Usee Sirena", agora isto): perguntar se vira regra do `reels-solara`.
 
 ## Exceções às regras da marca que ela autorizou
 _(data, peça, qual regra e o que ela decidiu)_
