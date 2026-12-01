@@ -29,6 +29,8 @@ Perfis já olhados, com o que renderam. Comece pelos de "rende bem". Números do
 | Perfil | O que é | Visto em | Melhor resultado |
 |---|---|---|---|
 | @brasilmodapraia | loja de moda praia num centro de compras do Rio | 2026-11-30 | "como chegar na nossa loja", caminhada numa tomada, 54,7 mil views com 448 seguidores (122×); "talvez você precise de mim", 27,7 mil (62×) |
+| @_nyedsstore | loja pequena, embalagem rosa | 2026-11-30 | "embalando pedido" com tripé fixo, 165,8 mil views com 880 seguidores (188×), 4,8% de curtidas |
+| @sissiconfeccoes | loja de roupa num shopping | 2026-11-30 | a dona caminha até a loja falando, numa tomada, 33,1 mil com 700 seguidores (47×), 5,8% de curtidas |
 
 Páginas `/discover/` que existem (sem login): `moda-praia`, `moda-resort`, `look-de-praia`, `embalando-pedidos`. Caem no feed geral (`/explore`): `loja-de-biquini`, `biquini-viral`, `loja-de-roupas-femininas`, `embalando-pedidos-loja-de-roupa`.
 

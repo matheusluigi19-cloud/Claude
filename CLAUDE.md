@@ -66,7 +66,7 @@ Skill nova para a marca: escreva na descrição as frases que a Stephanie costum
 | "Reels", "vídeo", "story em vídeo", "animar essa arte", "bastidores", "vídeo da loja" | `reels-solara` |
 | "anúncio", "impulsionar", "tráfego pago", "criativo", "em todos os tamanhos", "variações para testar" | `anuncio-solara` |
 | "legenda", "texto", "hashtags", "bio", "responder cliente", "mensagem de DM", "revisa esse texto" | `legenda-solara` |
-| "pesquisa referências", "o que está viralizando", "Reels virais de moda", "analisa esse perfil", "me traz ideias de outros perfis", "trend de moda", "referência para o Reels" | `referencias-solara` |
+| "pesquisa referências", "o que está viralizando", "Reels virais de moda", "vídeos virais do TikTok", "Shorts de moda", "analisa esse perfil", "me traz ideias de outros perfis", "trend de moda", "referência para o Reels" | `referencias-solara` |
 
 ### As da marca vêm primeiro
 Há skills genéricas instaladas que parecem servir para os mesmos pedidos. **Não use no lugar das skills da Solara:**

@@ -27,7 +27,7 @@ Só inspiração: nada de copiar arte, frase, música ou marca de ninguém. Folh
 |---|---|---|---|---|---|---|
 
 ### 1. @perfil: <nome curto do formato>
-Link: https://www.instagram.com/<perfil>/reel/<id>/ · <data> · <views> views, <seguidores> seguidores (<x>×) · folha: `quadros/<arquivo>.jpg`
+Plataforma: <Instagram, TikTok ou YouTube Shorts> · Link: <link do vídeo> · <data> · <views> views, <seguidores ou inscritos> (<x>×), <curtidas>% de curtidas · folha: `quadros/<arquivo>.jpg`
 
 | Ponto | Como é |
 |---|---|

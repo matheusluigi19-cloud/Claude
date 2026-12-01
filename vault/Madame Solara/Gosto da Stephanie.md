@@ -20,6 +20,9 @@ Quando um gosto aparecer três vezes, o Claude pergunta a ela se pode virar regr
 _(cores, fundos, fotos, tamanho de título, layouts preferidos ou recusados)_
 - 2026-11-30, três testes de Reels com o vídeo da embalagem: **recusou o cartão creme atrás das frases** ("Não gostei desse fundo branco nas fontes"). Quer algo mais inovador, com coisas diferentes como na referência da Usee Sirena ("procure inovar").
 
+- 2026-11-30, cardápio de estilos dos Reels (A a F): **todo elemento tem que ser de praia, mar, luz, sol ou do universo feminino** ("os elementos tem que ser todos relacionados a praia, mar, luz, sol e femino, alguns ai fugiram totalmente do tema da marca"). Vale para emojis, adesivos, desenhos e formas.
+- 2026-11-30, mesmo cardápio: mandou 5 prints de Reels (estilo Usee Sirena) e pediu mais estilos nesse jeito: frase branca no meio da tela com sombra suave, fonte alta e estreita, palavra manuscrita, emojis pequenos de praia em volta.
+
 ## Texto
 _(palavras, aberturas, chamadas, emojis que ela gosta ou corta)_
 - 2026-11-30, pedido direto, vale para todas as peças: **emoji sempre no estilo do iPhone** ("Quando usar emojis use emojis estilo iphone"). O emoji do teste de Natal saiu em outro estilo. Avisada de que o desenho é da Apple e não tem permissão oficial para uso em vídeo, autorizou baixar a imagem do emoji ("Pode baixar").
