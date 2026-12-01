@@ -1,0 +1,4 @@
+A a mão abre a ecobag deitada (câmera lenta)	original 1.20-2.90 s	velocidade 0.5	base 0.00-3.40 s	câmera: dx -5..-0 dy -0..+10 px	medidas fracas 0/102
+B o zíper do saquinho abrindo (câmera lenta)	original 7.20-8.40 s	velocidade 0.5	base 3.40-5.83 s	câmera: dx -1..+20 dy -28..-24 px	medidas fracas 0/73
+C a peça sai, amarrações à mostra (câmera lenta)	original 10.40-12.30 s	velocidade 0.5	base 5.83-9.67 s	câmera: dx +52..+131 dy -9..+27 px	medidas fracas 54/115
+total 9.67 s
