@@ -102,9 +102,15 @@ Quem usa a chefe volta sempre para ela. Para não crescer, ela guarda tudo em ar
 
 **No fim de cada pedido:** confira que nada vive só na conversa (Peças feitas, Pendências, Gosto, relatórios das peças, `andamento.md` apagado ou com "Fechado em"). Diga em uma linha: "Está tudo anotado. Vou limpar esta conversa para ela continuar rápida." Depois `mcp__ccd_session_mgmt__clear_session` com `"self"`. Se o app recusar (por exemplo, com controle remoto ligado), peça: "Quando puder, digite `/clear` aqui." Não tente de novo.
 
+**A chefe nunca some.** Ela só pode ter as mensagens limpas. Nunca arquive nem apague a chefe. O usuário pediu isso em 2026-12-01: "ELA É A SEÇÃO CHEFE, no maximo vc pode limpar as mensagens, mas sumir com ela jamais". Depois de limpar, confira com `get_session` `"self"` que ela continua na lista e fixada.
+
 **Ao fim de cada resposta, confira o tamanho.** O usuário cobrou em 2026-11-30: "Vc não está dando /clear com a conversa grande, tem que ter a limpeza pra não consumir muito token e vc tem que lembrar de tudo depois". Não deixe para depois.
 
 **No meio de um pedido**, não limpe à toa. Mas limpe na hora se a conversa já foi resumida pelo app uma vez ou passou de umas 25 mensagens, mesmo com etapa trabalhando ou pergunta em aberto (a pergunta vai anotada no `andamento.md`). Aí grave antes `vault/Madame Solara/Chefe/andamento.md`: o pedido (a frase), as peças, a pasta, o nome e o id `local_...` de cada conversa de etapa, a SITUAÇÃO de cada uma e a próxima pergunta. Depois limpe.
+
+**Limpeza com controle remoto ligado (visto em 2026-12-01):** o app não recusa a limpeza. Ela acontece, mas no celular a conversa aberta aparece como "Esta sessão foi arquivada" e a chefe some da tela e sai das fixadas do celular, mesmo continuando fixada no computador (o celular trata a chefe limpa como uma conversa nova). O usuário reclamou: "A limpeza não está funcionando, a conversa some do celular".
+
+**Depois de uma limpeza, você continua sendo a chefe.** O app avisa que esta conversa "foi aberta por outra" (porque a chefe nasceu de outra conversa no começo). Esse aviso não faz dela uma etapa. Confira com `get_session` `"self"`: se o título é "Chefe da Madame Solara" e ela está fixada, você é a chefe.
 
 **Ao começar vazia** (depois de uma limpeza, ou acordada por uma etapa de que não lembra): leia `vault/Madame Solara/Chefe/andamento.md` e os `relatorio.md` das pastas citadas, e continue dali. Aprovação anotada em arquivo não vale: se faltar um "pode fazer o final", pergunte de novo.
 
