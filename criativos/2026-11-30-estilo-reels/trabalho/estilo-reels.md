@@ -2,7 +2,7 @@
 tipo: guia
 data: 2026-11-30
 tags: [reels, estilo, design-system]
-situacao: rascunho; banco de 13 estilos (A a M, numerados de 1 a 13 no PDF) com rodízio, esperando a Stephanie escolher os números
+situacao: rascunho; banco de 13 estilos (A a M) com rodízio; a Stephanie aprovou 2.2 (em minúsculo), 6.2, 7.1, 8.3 e 13.1 em 2026-11-30; demonstrações do 7 curvado (7.4 a 7.9) esperando os números dela
 ---
 
 # Banco de estilos dos Reels da Madame Solara (rascunho)
@@ -107,6 +107,33 @@ Cada estilo tem um número e cada variante um subnúmero. A variante .1 é o est
 
 Quem gera: `trabalho/gerar-cardapio.py` (usa as cenas e o visual do `gerar-amostras.py`; ver seção 6).
 
+### Escolhas da Stephanie no PDF (2026-11-30)
+Palavras dela: "2.2 mas texto todo em minusculo / 6.2 / 8.3 / 7.1 / 13.1 tbm".
+
+| Nº | O que ela aprovou | Observação |
+|---|---|---|
+| 2.2 | Editorial quente nas cores do mar | **com todo o texto em minúsculo** (título, itálico e nota). Página refeita assim no `_previa/estilo-7-curvado.pdf` |
+| 6.2 | Rabisco à mão em Azul Fundo | como está |
+| 7.1 | Adesivos de verão (letra alta e estreita, emojis de praia) | como está; pediu também a frase **curvada** (ver 7.4 a 7.9, abaixo) |
+| 8.3 | Bilhete e serifa invertido: serifa pequena em cima, linha à mão grande | como está |
+| 13.1 | Faixas de maré azuis | **exceção escolhida por ela:** tem cor atrás de cada palavra, e ela tinha recusado fundo atrás da frase. Aprovou mesmo assim. Vale só para as faixas do 13.1; o cartão creme atrás da frase continua recusado |
+
+Os outros números do PDF continuam no cardápio para o rodízio, mas sem aprovação dela.
+
+### Demonstrações do 7 curvado (7.4 a 7.9)
+Pedido dela: "o estilo 7.1 faça algumas demonstrações dele curvado", como nos prints da Usee Sirena (`referencias-stephanie/ref-1.png` e `ref-2.png`), em que a frase segue uma curva suave. Tudo igual ao 7.1 (Libre Caslon Condensed 500, 116 px, minúscula, Creme com sombra ou Cacau na parede, emojis de praia em volta), só muda o caminho da frase:
+
+| Nº | Curva |
+|---|---|
+| 7.4 | arco para cima: as duas linhas sobem no meio |
+| 7.5 | arco para baixo: as linhas fazem um sorriso |
+| 7.6 | onda leve: a frase sobe e desce, como o mar |
+| 7.7 | só a linha de cima curvada; a de baixo fica reta |
+| 7.8 | arco-íris: curvas mais fortes, uma linha dentro da outra |
+| 7.9 | subindo em curva, da esquerda para a direita |
+
+Como se faz: cada linha é um texto SVG que corre sobre um caminho (`<textPath>` com `startOffset="50%"` e `text-anchor="middle"`), num SVG do tamanho da tela; a sombra vai no próprio SVG (`filter: drop-shadow`). Arco é uma curva quadrática (`M x0 y Q cx y-2h x1 y`; h positivo sobe, negativo desce); onda e subida são curvas cúbicas. Curvatura que fica visível sem cansar: altura de 55 a 65 px por linha (até 115 px no arco-íris). Com arco para cima, a linha de cima precisa começar abaixo de 400 px de base, senão o meio da frase entra nos 250 px de cima. Quem gera: `trabalho/gerar-curvado.py`.
+
 ### A. Legenda nativa
 Parece o texto do próprio Instagram. O mais discreto: o vídeo manda. Bom para vídeos bonitos por si (praia, peça no corpo).
 - Fonte: Instrument Sans 600, 64 px, letra normal.
@@ -196,6 +223,7 @@ Uma palavra por linha, cada uma numa faixa justa de cor, um pouco desalinhadas c
 - Cores: faixa Azul Solara `#64A6C9` com letra Marinho `#17323F`, ou faixa Sol `#F2C14E` com letra Cacau; ou as duas alternadas.
 - **Atenção:** tem cor atrás de cada palavra, e a Stephanie recusou fundo atrás da frase. Vai no PDF como opção, com esse aviso na página. Nunca faixa creme ou branca.
 - Entrada: uma faixa por vez, entrando de lado como onda.
+- **13.1 aprovado em 2026-11-30, como exceção que ela escolheu** (ver "Escolhas da Stephanie", na seção 3).
 
 ## 4. Como o rodízio funciona (para o `reels-solara`, depois da aprovação)
 1. Antes das opções de um Reels novo, olhar a tabela "Onde cada estilo já foi usado" (abaixo).
@@ -236,5 +264,7 @@ Os dois programas escrevem o mesmo `trabalho/reels/index.html`: rode um de cada 
 **Folhas (amostras):** de dentro de `trabalho/`, `python gerar-amostras.py`; depois, de dentro de `trabalho/reels/`, `npx --yes hyperframes@0.10.2 snapshot --no-end --at 0.5,1.5,...,43.5 -o ../../_previa/amostras` (44 quadros: cenas 0 a 32, folhas 33 a 43, na ordem A, B, C, D, E, F, G, H, I, J, J2). Cada folha é o pedaço de cima (1080 × 1080) do quadro. `python revisar.py <saída.jpg> 0` (ou `9`, ou `18`) junta 9 cenas com as linhas das áreas seguras.
 
 **PDF do cardápio:** de dentro de `trabalho/`, `python gerar-cardapio.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,156.5 -o ../../_previa/cardapio-quadros` (157 quadros: cenas das variantes 0 a 116, três por variante na ordem 1.1 a 13.3; capa no 117; páginas 118 a 156). Por fim, `python montar-pdf.py` corta o pedaço de cima (1080 × 1080) da capa e das páginas e salva `_previa/cardapio-estilos-reels.pdf`.
+
+**PDF do 7 curvado e do 2.2 em minúsculo:** de dentro de `trabalho/`, `python gerar-curvado.py`; depois, de dentro de `trabalho/reels/`, snapshot com `--at 0.5,1.5,...,28.5 -o ../../_previa/curvado-quadros` (29 quadros: cenas 0 a 20, três por página na ordem 7.4 a 7.9 e 2.2; capa no 21; páginas 22 a 28). Por fim, de dentro de `trabalho/`, `python montar-pdf.py ../_previa/curvado-quadros ../_previa/estilo-7-curvado.pdf`. O `montar-pdf.py` serve para qualquer PDF com essa estrutura (P páginas = 4P+1 quadros).
 
 Os quadros de cena estão em `trabalho/quadros/` (telefone da ecobag já borrado nas cenas 1 e 2; a cena 4 é o segundo 19,0, sem telefone). Emojis em `trabalho/emoji/`.
