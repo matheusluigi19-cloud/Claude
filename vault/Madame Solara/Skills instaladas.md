@@ -20,6 +20,7 @@ São as principais: já carregam a marca, o tom, os formatos e o fluxo de prévi
 | `reels-solara` | Reels, vídeo, story em vídeo | Roteiro em tabela → hyperframes → quadros de prévia → MP4 1080×1920 + capa + legenda |
 | `anuncio-solara` | Anúncio, impulsionar, "em todos os tamanhos" | 3 a 5 variações de texto + arte em 9:16, 4:5 e 1:1 |
 | `legenda-solara` | Legenda, hashtags, bio, DM, revisão de texto | Voz da marca + lista do que não escrever (regras da marca e cara de IA) |
+| `referencias-solara` | "Pesquisa referências", "o que está viralizando", "analisa esse perfil", trend, referência para o Reels | Acha Reels virais de moda praia e lojas pequenas pelo navegador embutido, sem login (páginas "Popular", áudios, perfis-semente), mede views × seguidores, faz folha de quadros e ficha de cada um, e fecha com a "Receita para a Solara". Nota em `Referências/`; folhas de quadros em `Referências/quadros/`, só no computador. Criada em 2026-11-30 |
 
 **Kit em `ferramentas/`:** `marca.css` (cores e fontes), `peca.js`, `modelos/` (story, carrossel, anúncio), `renderizar.py` (HTML → PNG no tamanho certo, com prévia e guias das áreas seguras), `reels/` (modelo hyperframes e `novo-reels.py`), `checklist-marca.md`.
 

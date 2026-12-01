@@ -36,7 +36,7 @@ Prioridade: **moda praia, moda resort e lojas pequenas que vendem pelo Instagram
 
 ## Passo 2. Saber se viralizou de verdade
 
-Carregue o ajudante (`ajudante-navegador.js`; o cabeçalho do arquivo diz como, em duas linhas) e, na grade de Reels do perfil, rode `await __solara.perfil()`. Ele devolve seguidores, mediana de views e, para cada Reels, `xSeguidores` (views ÷ seguidores) e `xMediana` (views ÷ mediana do perfil).
+Carregue o ajudante (`ajudante-navegador.js`; o cabeçalho do arquivo diz como, em duas linhas) e, na grade de Reels do perfil, rode `await __solara.perfil()`. Ele devolve seguidores, mediana de views e, para cada Reels, `xSeguidores` (views ÷ seguidores) e `xMediana` (views ÷ mediana do perfil). Se vier `total: 0`, a grade ainda não carregou ou a página pediu login: espere, role e rode de novo antes de concluir que o perfil não tem Reels.
 
 - **Viralizou** = 3× os seguidores ou mais. Em marca grande (mais de 200 mil seguidores), vale 5× a mediana do próprio perfil.
 - Para um Reels achado na página Popular, pegue o dono e a legenda com `await __solara.legenda('<id>')` e os seguidores com o `og:description` de `fetch('/<perfil>/')`.

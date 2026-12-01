@@ -17,9 +17,13 @@ Decisão (2026-11-30): antes de refazer, criar uma skill de pesquisa de referên
 | Trabalho | Conversa | Situação |
 |---|---|---|
 | Pesquisa de skills (vídeo, Instagram, foto; depois roteiro) | pesquisa-skills, `local_1fe3fca6-62ad-455f-9272-78180cfadbe9` | pronta (vídeo e roteiro) em `vault/Madame Solara/Pesquisa de skills (2026-11-30).md`; mostrada; as 13 recomendadas foram instaladas em 2026-11-30 ("Instala as recomendadas") e anotadas em "Skills instaladas" |
+| Estilo próprio dos Reels a partir de referências (pedido: "Pode abrir") | estilo-reels, `local_7f7e0760-0689-448d-9e49-523a50a1e107`, pasta `criativos/2026-11-30-estilo-reels/` | trabalhando; vai parar com 2 ou 3 caminhos de estilo em `_previa/contact-sheet.jpg` para a Stephanie escolher |
 | Skill de pesquisa de referências virais (`referencias-solara`) + primeiro uso | skill-referencias, `local_b7453196-e1b8-4a33-baed-cc24ae17bd21` | criando; relatório em `vault/Madame Solara/Chefe/relatorio-skill-referencias.md` |
 
 Também em 2026-11-30: a pasta `Material para criação/` saiu da sincronização com o GitHub (o vídeo tem 185 MB, acima do limite).
+
+## Estudo de vídeos (2026-11-30)
+Cinco vídeos do YouTube sobre criar com o Claude, assistidos (por engano, dentro da própria chefe; regra corrigida no CLAUDE.md). Resultado em `vault/Madame Solara/Aprendizados de vídeos (2026-11-30).md`; ideias que sobraram foram para "Pendências da Solara". A mais forte: montar um estilo próprio dos Reels a partir de referências que a Stephanie gosta, antes de refazer os 3 testes.
 
 ## Próximos passos (gravado antes de limpar a chefe, 2026-11-30)
 1. **Quando a skill-referencias avisar:** ler `vault/Madame Solara/Chefe/relatorio-skill-referencias.md` e a nota de referências em `vault/Madame Solara/Referências/`, abrir as imagens e conferir. Mostrar ao usuário as 3 lições mais fortes e a "Receita para a Solara". Já foi mandado para ela (na fila): a skill tem que buscar no Instagram, no TikTok e no YouTube ("a skill de referencias virais tem que buscar no instagram, tiktok e youtube"), 3 ou 4 referências de cada.

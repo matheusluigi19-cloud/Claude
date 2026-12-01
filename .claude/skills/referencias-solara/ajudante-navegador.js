@@ -36,6 +36,8 @@ window.__solara = {
   },
 
   async perfil(rolagens = 4) {
+    // a grade demora a aparecer: espera até 15 s pelos primeiros Reels antes de rolar
+    for (let i = 0; i < 15 && !document.querySelector('a[href*="/reel/"]'); i++) await this.esperar(1000);
     for (let i = 0; i < rolagens; i++) { window.scrollTo(0, document.body.scrollHeight); await this.esperar(1500); }
     const meta = document.querySelector('meta[property="og:description"]')?.content
       || document.querySelector('meta[name="description"]')?.content || '';
