@@ -97,9 +97,8 @@ Ficaram de fora (ela viu e não escolheu): 1.x, 2.1, 2.3, 3.x, 4.x, 5.x, 6.1, 6.
 ### Onde cada estilo já foi usado
 | Data | Reels | Estilo | Situação |
 |---|---|---|---|
-| 2026-11-30 | Teste 1, "Como chega pra você" (`criativos/2026-11-30-reels-como-chega/`) | 7.4 | refação em prévia |
-| 2026-11-30 | Teste 2, "Regras da madame" (`criativos/2026-11-30-reels-detalhes/`) | 8.3 | refação em prévia |
-| 2026-11-30 | Teste 3, "Presente de Natal" (`criativos/2026-11-30-reels-presente/`) | 6.2 | refação em prévia |
+| 2026-11-30 | Teste 1, "Você pediu uma peça... Sim, madame." (`criativos/2026-11-30-reels-como-chega/`) | 7.4 | refação em prévia |
+| 2026-11-30 | Teste 3, "Recado de Natal" (`criativos/2026-11-30-reels-presente/`) | 6.2 | refação em prévia |
 
 ## 4. Fontes (gratuitas, uso comercial liberado)
 Em `modelo/assets/fontes/`, com a licença de cada uma: Inter Tight, Fraunces itálico, Caveat, Libre Caslon Condensed, Dancing Script, DM Serif Display, Courier Prime Bold e Instrument Sans (SIL Open Font License). Italiana e Work Sans continuam para as outras peças e para o logo.

@@ -20,13 +20,13 @@
 </style>
 </head>
 <body>
-<div id="root" data-composition-id="main" data-start="0" data-duration="7.8" data-width="1080" data-height="1920">
+<div id="root" data-composition-id="main" data-start="0" data-duration="7.83" data-width="1080" data-height="1920">
 
-  <video id="base" class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="7.8" data-track-index="0"
+  <video id="base" class="clip" src="assets/fotos/base.mp4" data-start="0" data-duration="7.83" data-track-index="0"
          muted playsinline style="position:absolute;inset:0;width:1080px;height:1920px;object-fit:cover"></video>
 
   <!-- CENA 1 (0 a 4,4 s): o recado e a lista do que ela não quer, um item por vez, riscado -->
-  <div id="c1" class="camada e6-2 clip" data-start="0" data-duration="4.4" data-track-index="1">
+  <div id="c1" class="camada e6-2 clip" data-start="0" data-duration="4.43" data-track-index="1">
     <div id="t1" class="f-mao titulo" style="top:262px">recado para quem vai<br>me dar presente de natal:</div>
     <div style="position:absolute;left:0;right:0;top:424px">
       <div id="i1" class="f-mao item"><span class="palavra">meia<svg class="risco" viewBox="0 0 100 20" preserveAspectRatio="none"><path d="M0 15 L18 12 L36 13.5 L54 10 L72 9.5 L100 5" stroke="#2F5D74" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></svg></span></div>
@@ -36,7 +36,7 @@
   </div>
 
   <!-- CENA 2 (4,4 a 7,8 s): este ano, só aceito madame solara, no meu tamanho -->
-  <div id="c2" class="camada e6-2 clip" data-start="4.4" data-duration="3.4" data-track-index="2">
+  <div id="c2" class="camada e6-2 clip" data-start="4.43" data-duration="3.4" data-track-index="2">
     <div id="a1" class="f-mao" style="top:268px;font-size:86px">este ano, só aceito</div>
     <div id="a2" class="f-mao" style="top:370px;font-size:122px">madame solara</div>
     <svg viewBox="0 0 1080 1920" style="position:absolute;inset:0;width:1080px;height:1920px;" id="a2-c"><path class="traco" pathLength="1" stroke-dasharray="1" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M468 370 C 1044 367, 1068 499, 540 502 C 12 502, -12 377, 660 365" stroke="#2F5D74" stroke-width="8"/></svg>
@@ -56,12 +56,12 @@
     .from("#i2", entra, 1.95).from("#i2 .risco", risca, 2.65).to("#i2", sai, 3.2)
     .from("#i3", entra, 3.3).from("#i3 .risco", risca, 3.9);
   // cena 2: a frase, o nome circulado à mão com brilhos, e o pedido final
-  tl.from("#a1", entra, 4.4)
-    .from("#a2", entra, 4.8500000000000005)
-    .fromTo("#a2-c .traco", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .7, ease: "power2.inOut" }, 5.300000000000001)
-    .from("#a2-b .brilho", { scale: 0, opacity: 0, transformOrigin: "50% 50%", duration: .4, stagger: .1, ease: "back.out(2)" }, 5.9)
-    .to(["#a1", "#a2", "#a2-c", "#a2-b"], sai, 6.5)
-    .from("#a3", entra, 6.7);
+  tl.from("#a1", entra, 4.43)
+    .from("#a2", entra, 4.88)
+    .fromTo("#a2-c .traco", { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: .7, ease: "power2.inOut" }, 5.33)
+    .from("#a2-b .brilho", { scale: 0, opacity: 0, transformOrigin: "50% 50%", duration: .4, stagger: .1, ease: "back.out(2)" }, 5.93)
+    .to(["#a1", "#a2", "#a2-c", "#a2-b"], sai, 6.529999999999999)
+    .from("#a3", entra, 6.7299999999999995);
   window.__timelines["main"] = tl;
   tl.seek(0);
 </script>

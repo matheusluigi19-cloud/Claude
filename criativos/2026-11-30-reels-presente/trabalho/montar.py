@@ -1,7 +1,7 @@
 """Monta o index.html do Reels "Recado de Natal" (refação v3, estilo 6.2: rabisco à mão em azul do mar).
 Rodar da raiz do vault:  python criativos/2026-11-30-reels-presente/trabalho/montar.py
 A base (assets/fotos/base.mp4) sai de trabalho/base.json com ferramentas/reels/montar-base.py.
-Cortes da base: 0 a 4,4 s (ecobag, a mão pega a alça), 4,4 a 7,8 s (a peça sai do saquinho).
+Base: 0 a 4,83 s ecobag, a mão pega a alça (lenta); fusão de 4,43 a 4,83 s; a peça sai do saquinho até 7,83 s.
 O espaço livre na parede vai de 262 px até ~515 px (onde começam as alças da ecobag): por isso a lista
 troca um item por vez no mesmo lugar, cada um riscado à mão antes de sair.
 """
@@ -12,8 +12,8 @@ RAIZ = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(RAIZ / "ferramentas" / "reels"))
 import desenhos as d  # noqa: E402
 
-DUR = 7.8
-CORTE2 = 4.4
+DUR = 7.83
+CORTE2 = 4.43
 AZUL = "#2F5D74"
 
 

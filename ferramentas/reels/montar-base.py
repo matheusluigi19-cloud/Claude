@@ -19,6 +19,7 @@ Formato do base.json (coordenadas em pixels do vídeo original reduzido para 108
   "centro_x": 490,               # ponto do original que fica no meio da tela, na horizontal
   "topo": 40,                    # linha do original que fica no alto da tela (deixe 30 a 50 de folga para travar)
   "referencia": 1.0,             # instante do original usado como quadro fixo
+  "fusao": 0.4,                  # segundos de fusão entre uma tomada e a seguinte, sem escurecer (0 = corte seco)
   "faixa_fundo": [80, 900],      # faixa (y de cima, y de baixo) do original com fundo parado, para seguir a câmera
   "tomadas": [{"de": 0.0, "ate": 2.9, "velocidade": 1.0, "nome": "ecobag"}],
   "borroes": [{"de": 0.0, "ate": 1.9, "caixa": [870, 1120, 970, 1370]}]   # caixa = x0, y0, x1, y1

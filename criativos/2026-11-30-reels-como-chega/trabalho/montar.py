@@ -1,5 +1,5 @@
 """Monta o index.html do Reels "Você pediu uma peça... Sim, madame." (refação v3, estilo 7.4: frase em arco para cima).
-Roteiro mantido da v2 (aprovado por ela): "você pediu uma peça." / "chegou:" com a lista que cresce /
+Roteiro mantido da v2 (aprovado por ela): "você pediu uma peça." / "chegou: uma ecobag," e a lista que cresce /
 "tudo isso por uma peça só?" / "sim, madame." / fecho (o fecho entra depois da aprovação das primeiras cenas).
 Rodar da raiz do vault:  python criativos/2026-11-30-reels-como-chega/trabalho/montar.py
 A base (assets/fotos/base.mp4) sai de trabalho/base.json com ferramentas/reels/montar-base.py.
@@ -25,10 +25,10 @@ def curva(linhas, ident, tam=None):
 
 # Cena 1: "você pediu / uma peça."
 c1 = curva([("você pediu", d.arco(540, 402, 600, 62)), ("uma peça.", d.arco(540, 512, 560, 58))], "f1")
-# Cena 2: "chegou:" e a lista que cresce, um item por linha, cada um no seu arco
-c2a = curva([("chegou:", d.arco(540, 330, 300, 20))], "f2a", 66)
-itens = [("uma ecobag,", "i1", 402, 380, 24, 68), ("saquinho com zíper,", "i2", 474, 620, 26, 68),
-         ("e a sua peça.", "i3", 548, 500, 26, 76)]
+# Cena 2: a lista que cresce, um item por linha, cada um no seu arco ("chegou:" abre a primeira linha).
+# Linhas a 88 px uma da outra: mais juntas, o "g" de "ecobag" cobria o acento de "zíper".
+itens = [("chegou: uma ecobag,", "i1", 372, 640, 26, 68), ("saquinho com zíper,", "i2", 460, 640, 26, 68),
+         ("e a sua peça.", "i3", 548, 480, 24, 76)]
 c2b = "".join(curva([(t, d.arco(540, y, w, h))], i, tam) for t, i, y, w, h, tam in itens)
 # Cena 3: "tudo isso / por uma peça só?" e depois "sim, madame."
 c3a = curva([("tudo isso", d.arco(540, 402, 520, 58)), ("por uma peça só?", d.arco(540, 512, 760, 58))], "f3a", 96)
@@ -49,7 +49,7 @@ html = f"""<!doctype html>
   #root {{ position:relative; width:100%; height:100%; }}
   .camada {{ position:absolute; inset:0; }}
   /* letra mais cheia: ela achou a fonte da v2 fina e engessada */
-  .e7 .g-curva {{ font-weight:600; font-feature-settings:"ccmp" 0; }}
+  .e7 .g-curva {{ font-weight:600; }}
 </style>
 </head>
 <body>
@@ -67,10 +67,9 @@ html = f"""<!doctype html>
 
   <!-- CENA 2 (2,6 a 7,75 s): chegou: uma ecobag, saquinho com zíper, e a sua peça. -->
   <div id="c2" class="camada e7 clip" data-start="2.6" data-duration="5.15" data-track-index="2">
-    {c2a}
     {c2b}
-    {d.adesivo("onda", 236, 262, 70, -8, "c2-e1")}
-    {d.adesivo("brilho", 900, 470, 66, 12, "c2-e2")}
+    {d.adesivo("onda", 84, 286, 70, -8, "c2-e1")}
+    {d.adesivo("brilho", 868, 476, 66, 12, "c2-e2")}
   </div>
 
   <!-- CENA 3 (7,6 a 10,63 s): tudo isso por uma peça só? sim, madame. -->
@@ -92,8 +91,7 @@ html = f"""<!doctype html>
     .from("#c1-e2", pulo, .8)
     .to("#c1 > *", sai, 2.45);
   // cena 2: a lista cresce no ritmo do vídeo
-  tl.from("#f2a", entra, 2.75)
-    .from("#i1", entra, 2.95)
+  tl.from("#i1", entra, 2.8)
     .from("#c2-e1", pulo, 3.3)
     .from("#i2", entra, 4.4)
     .from("#i3", entra, 6.3)
