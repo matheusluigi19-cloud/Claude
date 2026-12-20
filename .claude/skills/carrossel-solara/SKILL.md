@@ -8,7 +8,7 @@ description: Carrosséis e posts de feed do Instagram (1080x1350, 4:5, PNG) da M
 Slides de 1080 × 1350 (4:5), PNG, um por slide. Também serve para post de imagem única. As referências que inspiraram esta estrutura estão em `vault/Madame Solara/Referências de criativos (TikTok).md`, e ideias de posts prontos em `vault/Madame Solara/Plano de lançamento do Instagram.md`.
 
 ## Antes de começar
-1. Leia o `CLAUDE.md`, `.agents/product-marketing.md` (voz) e `ferramentas/checklist-marca.md`.
+1. Leia o `CLAUDE.md`, `.agents/product-marketing.md` (voz), `DESIGN.md` (cores e fontes) e `ferramentas/checklist-marca.md`.
 2. Descubra o tema e o objetivo (ensinar, mostrar peças, apresentar a loja). Se faltar dado real (medidas, nomes das peças, preço), pergunte; não invente.
 
 ## 1. Roteiro primeiro (texto, sem arte)

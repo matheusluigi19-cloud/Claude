@@ -8,7 +8,7 @@ description: Criativos de anúncio da Madame Solara (Meta Ads, impulsionar no In
 Um criativo sai sempre em três tamanhos: **story/reels 1080 × 1920**, **feed 1080 × 1350** e **quadrado 1080 × 1080**, adaptando o layout (não só cortando). Para anúncio em vídeo, monte o vídeo com `reels-solara` e use este fluxo para os textos.
 
 ## Antes de começar
-1. Leia o `CLAUDE.md`, `.agents/product-marketing.md` e `ferramentas/checklist-marca.md`.
+1. Leia o `CLAUDE.md`, `.agents/product-marketing.md`, `DESIGN.md` (cores e fontes) e `ferramentas/checklist-marca.md`.
 2. Pergunte o que falta: qual peça (com foto da Stephanie), o objetivo (mensagens na DM, visitas à loja, seguidoras) e o público (padrão: mulheres de Salvador e região). Preço só se ela informar.
 3. Para estratégia de anúncio mais a fundo (ângulos, hipóteses de teste, quando trocar o criativo), use também a skill `ad-creative`, mas sempre com as regras da marca deste projeto.
 

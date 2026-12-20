@@ -6,7 +6,7 @@ description: Legendas, textos de post e de story, bio, respostas de DM e hashtag
 # Legenda e textos da Madame Solara
 
 ## Antes de escrever
-1. Leia `.agents/product-marketing.md` (voz, palavras a usar e a evitar) e a parte "Tom dos textos" do `CLAUDE.md`.
+1. Leia `.agents/product-marketing.md` (voz, palavras a usar e a evitar) e as "Regras da marca que valem para tudo" do `CLAUDE.md`.
 2. Saiba o que o post mostra (peça, loja, dica) e qual é a ação esperada (chamar na DM, visitar a loja, salvar o post). Se faltar dado real (nome da peça, cor, tamanho, preço), pergunte.
 
 ## A voz
@@ -64,11 +64,11 @@ Releia e corte:
 - Todas as frases do mesmo tamanho.
 - "Perfeito", "incrível", "arrasar" ou qualquer palavra da lista de propaganda.
 - Travessão (—) em qualquer lugar.
-- Endereço ou horário diferente do `CLAUDE.md`.
+- Endereço ou horário diferente do `.agents/product-marketing.md`.
 
 ## Conferência final (só marque com a prova na mão)
 - [ ] Reli o texto procurando cada item de "Proibido (cara de texto de IA)".
 - [ ] Passei a parte "Texto" do `ferramentas/checklist-marca.md`.
-- [ ] Cada fato da legenda (cor, peça, endereço, horário) veio da Stephanie, da foto ou do `CLAUDE.md`.
+- [ ] Cada fato da legenda (cor, peça, endereço, horário) veio da Stephanie, da foto ou do `.agents/product-marketing.md`.
 - [ ] Entre 3 e 5 hashtags e no máximo 3 emojis.
 - [ ] Se é de uma peça em `criativos/`, `legenda.txt` está salva lá.

@@ -99,6 +99,8 @@ As peças aparecem como croquis técnicos de moda (desenho plano, traço fino na
 ### Named Rules
 - **Regra do texto sobre azul:** texto sobre Azul Solara ou Azul Logo é Marinho; texto claro só sobre Azul Fundo ou Marinho.
 - **Ouro é filete:** o dourado desenha bordas, trilhos e pontos; não preenche botões nem fundos.
+- **Clima:** calmo e elegante, com bastante respiro. Nada de visual de liquidação.
+- **Sem Madame Dress:** a identidade da marca parceira (roxo e dourado, fonte Outfit) não entra em peça da Solara.
 
 ## Typography
 

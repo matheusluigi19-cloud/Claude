@@ -82,5 +82,17 @@ As skills do repositório social-media-skills mandam ler arquivos de marca próp
 ## Já existiam no projeto
 `impeccable`, `design-taste-frontend`, `frontend-design`, `emil-design-eng` (site e interface), `brandkit` (pranchas de identidade), `find-skills` (achar skills novas).
 
+## Quando usar as skills de apoio
+Saiu do `CLAUDE.md` em 2026-12-20, para ele ficar enxuto. Fora destes casos, use as skills da marca.
+- `ad-creative`: dentro do `anuncio-solara`, quando ela pedir estratégia ("qual anúncio deixo rodando?", "esse cansou, e agora?").
+- `marketing-psychology`: conferir se um argumento de venda é honesto e funciona.
+- `influencer-marketing`: parceria com criadora de conteúdo.
+- `product-marketing`: só para atualizar `.agents/product-marketing.md` quando um dado da marca mudar (endereço, horário, política).
+- `image`: decidir entre fotografar ou gerar uma imagem, e escrever o prompt.
+- **Magnific** (`magnific-essentials`, `product-imagery`, `precise-image-edits`, `consistent-characters`, `video-finishing`, e `ad-campaign`/`video-ad` só neste caso): apenas quando ela pedir imagem ou vídeo **gerado por IA** e o conector Magnific estiver ligado. Comece sempre por `magnific-essentials` (mostrar o custo antes). Sem o conector, diga que essa parte precisa do plano pago.
+- `impeccable`, `frontend-design`, `design-taste-frontend`, `emil-design-eng`: só para o site ou a futura loja online (`madame-solara/site/`).
+- `remotion-*`: só se ela pedir um efeito de vídeo que o `reels-solara` não consegue fazer.
+- `find-skills`: quando nenhuma skill cobre o pedido.
+
 ## Ainda falta criar (próprias da marca)
 Fica em [[Pendências da Solara]], a lista única do que falta.

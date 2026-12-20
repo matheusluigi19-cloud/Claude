@@ -30,7 +30,7 @@ Estrutura adaptada à Solara, sem o tom de urgência dos perfis de "viral":
 Próximo passo: virar uma skill própria (`carrossel-solara`) que já leia o contexto da marca.
 
 ### 2. Uma peça em todos os formatos
-Cada criativo aprovado sai em 9:16 (story e Reels), 4:5 (feed) e 1:1, adaptando o layout em vez de só cortar. Já está como regra no `CLAUDE.md`, na tabela de formatos.
+Cada criativo aprovado sai em 9:16 (story e Reels), 4:5 (feed) e 1:1, adaptando o layout em vez de só cortar. Já está como regra na skill `anuncio-solara`.
 
 ### 3. Variações de anúncio
 Para anúncio, gerar de 3 a 5 variações de título e texto da mesma peça, para testar qual traz mais DM. A skill `ad-creative` já faz isso.

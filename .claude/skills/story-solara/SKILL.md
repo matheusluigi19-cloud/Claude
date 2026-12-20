@@ -8,7 +8,7 @@ description: Stories de imagem (1080x1920, PNG) da Madame Solara. Use quando a S
 Story de imagem, 1080 × 1920, PNG. Para story em vídeo, use `reels-solara`. Para a legenda ou o texto de um story com enquete, combine com `legenda-solara`.
 
 ## Antes de começar
-1. Leia o `CLAUDE.md` (marca, tom, dados da loja) e `ferramentas/checklist-marca.md`.
+1. Leia o `CLAUDE.md`, `.agents/product-marketing.md` (tom e dados da loja), `DESIGN.md` (cores e fontes) e `ferramentas/checklist-marca.md`.
 2. Confirme o que falta, em uma pergunta curta e simples: o texto principal, a data, e se tem foto. Não invente preço, prazo nem promoção.
 3. Se houver foto, ela vem da Stephanie. Peça o arquivo se não estiver na conversa.
 
